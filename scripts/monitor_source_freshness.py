@@ -7,7 +7,8 @@ that date falls behind the expected publication cadence plus a grace period.
 Nothing implemented that check, so a source could go dark while its workflow
 stayed green - which is exactly what a scraper that tolerates outages will do.
 
-For each registered source this script reads the newest run summary under
+For each source in config/windowed_sources.json, and each permanent-archive source in
+config/archive_sources.json, this script reads the newest run summary under
 `data/<path>/run_logs/`, plus the newest observation date it can find in that
 source's committed data, and compares both against
 `publication_cadence_hours * STALE_CADENCE_FACTOR + max_schedule_gap_hours` -
@@ -39,6 +40,9 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "config" / "windowed_sources.json"
+# Permanent-archive sources that are watched too. Read from the registry's own
+# directory, so a test that points REGISTRY elsewhere does not pick up this file.
+ARCHIVE_REGISTRY_NAME = "archive_sources.json"
 
 # How many publication cycles a source may miss before it counts as stale.
 STALE_CADENCE_FACTOR = 3.0
@@ -290,10 +294,14 @@ def main() -> int:
         print(f"[ERROR] registry not found: {REGISTRY}", file=sys.stderr)
         return 2
     registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    sources = list(registry.get("sources", []))
+    archive_registry = REGISTRY.parent / ARCHIVE_REGISTRY_NAME
+    if archive_registry.is_file():
+        sources += json.loads(archive_registry.read_text(encoding="utf-8")).get("sources", [])
     now = datetime.now(timezone.utc)
 
     rows: list[dict] = []
-    for source in registry.get("sources", []):
+    for source in sources:
         sid = source["source_id"]
         if source.get("deployment_status") != "active":
             rows.append({"source_id": sid, "state": "not_active",
@@ -319,7 +327,8 @@ def main() -> int:
             weekdays_only = bool(target.get("publication_weekdays_only"))
             if obs_dt and weekdays_only:
                 obs_age_h = weekday_hours(obs_dt, now)
-            run_dt = parse_iso(str(run.get("finished_at") or run.get("started_at") or ""))
+            run_dt = parse_iso(str(run.get("finished_at") or run.get("finished_utc")
+                                   or run.get("started_at") or run.get("started_utc") or ""))
             run_age_h = (now - run_dt).total_seconds() / 3600 if run_dt else None
 
             stale = obs_age_h is not None and obs_age_h > budget_h

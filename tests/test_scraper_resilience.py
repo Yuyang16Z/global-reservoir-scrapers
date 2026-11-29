@@ -934,6 +934,55 @@ class FreshnessWeekdayTests(unittest.TestCase):
                          {"daily": "stale", "weekdays": "fresh"})
 
 
+class FreshnessArchiveSourceTests(unittest.TestCase):
+    """Permanent-archive sources (turkey/izsu) are watched from config/archive_sources.json."""
+
+    class Now(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 11, 29, 12, tzinfo=timezone.utc)
+
+    def run_monitor(self, archive_days: dict[str, str] | None):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            registry = root / "config" / "windowed_sources.json"
+            registry.parent.mkdir()
+            registry.write_text(json.dumps({"sources": []}), encoding="utf-8")
+            if archive_days is not None:
+                sources = [{"source_id": sid, "data_path": f"data/{sid}", "deployment_status": "active",
+                            "timezone": "Europe/Istanbul", "publication_cadence_hours": 24,
+                            "max_schedule_gap_hours": 24} for sid in archive_days]
+                (registry.parent / "archive_sources.json").write_text(json.dumps({"sources": sources}),
+                                                                      encoding="utf-8")
+                for sid, day in archive_days.items():
+                    data_dir = root / "data" / sid / "run_logs"
+                    data_dir.mkdir(parents=True)
+                    (data_dir.parent / "series.csv").write_text(f"date,value\n{day},1\n", encoding="utf-8")
+                    (data_dir / "2026-11-29T021046Z_summary.json").write_text(
+                        json.dumps({"status": "ok", "finished_utc": "2026-11-29T02:13:02+00:00"}),
+                        encoding="utf-8")
+            report_path = root / "report.json"
+            with mock.patch.object(freshness, "ROOT", root), \
+                    mock.patch.object(freshness, "REGISTRY", registry), \
+                    mock.patch.object(freshness, "datetime", self.Now), \
+                    mock.patch.object(sys, "argv", ["monitor", "--quiet", "--json", str(report_path)]):
+                code = freshness.main()
+            return code, json.loads(report_path.read_text(encoding="utf-8"))
+
+    def test_an_archive_source_is_reported_and_can_turn_the_run_red(self):
+        code, report = self.run_monitor({"fresh": "2026-11-27", "stopped": "2026-11-24"})
+        self.assertEqual(code, 1)
+        rows = {r["source_id"]: r for r in report["sources"]}
+        self.assertEqual({sid: r["state"] for sid, r in rows.items()}, {"fresh": "fresh", "stopped": "stale"})
+        self.assertEqual(rows["fresh"]["stale_after_hours"], 96.0)
+        self.assertEqual(rows["fresh"]["latest_run_age_hours"], 9.8)   # read from finished_utc
+        self.assertEqual(report["problems"], ["stopped"])
+
+    def test_without_the_file_nothing_changes(self):
+        code, report = self.run_monitor(None)
+        self.assertEqual((code, report["sources"]), (0, []))
+
+
 class FreshnessFutureDateTests(unittest.TestCase):
     """CNDC Bolivia serves programmed values for coming days; they are not fresh data."""
 

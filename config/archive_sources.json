@@ -1,0 +1,19 @@
+{
+  "purpose": "Sources with a permanent official archive that are still watched by scripts/monitor_source_freshness.py. They are not windowed sources, so they are not in windowed_sources.json and scripts/audit_windowed_sources.py does not check them; entries use the same freshness fields as that registry.",
+  "sources": [
+    {
+      "source_id": "turkey/izsu",
+      "country": "Turkey",
+      "retention_class": "permanent_archive",
+      "publication_cadence_hours": 24,
+      "timezone": "Europe/Istanbul",
+      "cron": ["23 13 * * *"],
+      "max_schedule_gap_hours": 24,
+      "freshness_rationale": "The API serves one record per facility per day. On 2026-11-29 the newest date was 2026-11-27, two days back, so a lag of a day or two is normal; 3 x 24 h plus the 24 h schedule gap flags it after four days without a new date. Nothing is lost while it is stale (every year stays queryable), so stale means 'look at it', not 'data is disappearing'.",
+      "workflow": ".github/workflows/turkey_izsu.yml",
+      "scraper": "scrapers/turkey/izsu/turkey_izsu_scraper.py",
+      "data_path": "data/turkey/izsu",
+      "deployment_status": "active"
+    }
+  ]
+}
