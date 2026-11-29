@@ -1,0 +1,358 @@
+{
+ "source": "turkey/izsu",
+ "agency": "İZSU (İzmir Su ve Kanalizasyon İdaresi Genel Müdürlüğü), İzmir, Turkey",
+ "started_utc": "2026-11-29T02:10:41+00:00",
+ "endpoint": "https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus",
+ "reread_all_years": false,
+ "years_answered": 21,
+ "year_requests": [
+  {
+   "year": 2026,
+   "http_status": 200,
+   "bytes": 424881,
+   "records": 1717,
+   "dates": 331,
+   "first_date": "2026-01-01",
+   "last_date": "2026-11-27",
+   "changed_dates": 331,
+   "result": "years/2026_20261129T021046Z__994fec286fff.json.gz"
+  },
+  {
+   "year": 2025,
+   "http_status": 200,
+   "bytes": 623220,
+   "records": 2541,
+   "dates": 363,
+   "first_date": "2025-01-01",
+   "last_date": "2025-12-31",
+   "changed_dates": 363,
+   "result": "years/2025_20261129T021053Z__a3f0d07015d1.json.gz"
+  },
+  {
+   "year": 2024,
+   "http_status": 200,
+   "bytes": 626495,
+   "records": 2548,
+   "dates": 364,
+   "first_date": "2024-01-01",
+   "last_date": "2024-12-31",
+   "changed_dates": 364,
+   "result": "years/2024_20261129T021101Z__3c5f26926791.json.gz"
+  },
+  {
+   "year": 2023,
+   "http_status": 200,
+   "bytes": 577854,
+   "records": 2342,
+   "dates": 365,
+   "first_date": "2023-01-01",
+   "last_date": "2023-12-31",
+   "changed_dates": 365,
+   "result": "years/2023_20261129T021113Z__3baeb53116e3.json.gz"
+  },
+  {
+   "year": 2022,
+   "http_status": 200,
+   "bytes": 539509,
+   "records": 2178,
+   "dates": 363,
+   "first_date": "2022-01-01",
+   "last_date": "2022-12-31",
+   "changed_dates": 363,
+   "result": "years/2022_20261129T021118Z__ea050f850f9d.json.gz"
+  },
+  {
+   "year": 2021,
+   "http_status": 200,
+   "bytes": 542379,
+   "records": 2190,
+   "dates": 365,
+   "first_date": "2021-01-01",
+   "last_date": "2021-12-31",
+   "changed_dates": 365,
+   "result": "years/2021_20261129T021126Z__fdcf640a45f2.json.gz"
+  },
+  {
+   "year": 2020,
+   "http_status": 200,
+   "bytes": 543452,
+   "records": 2196,
+   "dates": 365,
+   "first_date": "2020-01-01",
+   "last_date": "2020-12-31",
+   "changed_dates": 365,
+   "result": "years/2020_20261129T021131Z__5cf23eeb2a8c.json.gz"
+  },
+  {
+   "year": 2019,
+   "http_status": 200,
+   "bytes": 511332,
+   "records": 2064,
+   "dates": 340,
+   "first_date": "2019-01-02",
+   "last_date": "2019-12-31",
+   "changed_dates": 340,
+   "result": "years/2019_20261129T021139Z__cd21ba5319c0.json.gz"
+  },
+  {
+   "year": 2018,
+   "http_status": 200,
+   "bytes": 537983,
+   "records": 2172,
+   "dates": 351,
+   "first_date": "2018-01-01",
+   "last_date": "2018-12-31",
+   "changed_dates": 351,
+   "result": "years/2018_20261129T021150Z__ddddbf671af4.json.gz"
+  },
+  {
+   "year": 2017,
+   "http_status": 200,
+   "bytes": 581495,
+   "records": 2349,
+   "dates": 362,
+   "first_date": "2017-01-01",
+   "last_date": "2017-12-30",
+   "changed_dates": 362,
+   "result": "years/2017_20261129T021155Z__321913dcf49c.json.gz"
+  },
+  {
+   "year": 2016,
+   "http_status": 200,
+   "bytes": 576480,
+   "records": 2328,
+   "dates": 365,
+   "first_date": "2016-01-01",
+   "last_date": "2016-12-31",
+   "changed_dates": 365,
+   "result": "years/2016_20261129T021202Z__a4efaae1fc6d.json.gz"
+  },
+  {
+   "year": 2015,
+   "http_status": 200,
+   "bytes": 558752,
+   "records": 2256,
+   "dates": 365,
+   "first_date": "2015-01-01",
+   "last_date": "2015-12-31",
+   "changed_dates": 365,
+   "result": "years/2015_20261129T021208Z__efb1aaf8ebb5.json.gz"
+  },
+  {
+   "year": 2014,
+   "http_status": 200,
+   "bytes": 487201,
+   "records": 1981,
+   "dates": 362,
+   "first_date": "2014-01-01",
+   "last_date": "2014-12-31",
+   "changed_dates": 362,
+   "result": "years/2014_20261129T021215Z__c84c70fde706.json.gz"
+  },
+  {
+   "year": 2013,
+   "http_status": 200,
+   "bytes": 468889,
+   "records": 1908,
+   "dates": 353,
+   "first_date": "2013-01-01",
+   "last_date": "2013-12-31",
+   "changed_dates": 353,
+   "result": "years/2013_20261129T021222Z__fc673e17f460.json.gz"
+  },
+  {
+   "year": 2012,
+   "http_status": 200,
+   "bytes": 423494,
+   "records": 1722,
+   "dates": 366,
+   "first_date": "2012-01-01",
+   "last_date": "2012-12-31",
+   "changed_dates": 366,
+   "result": "years/2012_20261129T021227Z__be24110dcec1.json.gz"
+  },
+  {
+   "year": 2011,
+   "http_status": 200,
+   "bytes": 334054,
+   "records": 1360,
+   "dates": 355,
+   "first_date": "2011-01-01",
+   "last_date": "2011-12-30",
+   "changed_dates": 355,
+   "result": "years/2011_20261129T021234Z__ce5b33b81a31.json.gz"
+  },
+  {
+   "year": 2010,
+   "http_status": 200,
+   "bytes": 371024,
+   "records": 1508,
+   "dates": 355,
+   "first_date": "2010-01-01",
+   "last_date": "2010-12-31",
+   "changed_dates": 355,
+   "result": "years/2010_20261129T021240Z__a45338a8ab09.json.gz"
+  },
+  {
+   "year": 2009,
+   "http_status": 200,
+   "bytes": 292251,
+   "records": 1189,
+   "dates": 293,
+   "first_date": "2009-03-12",
+   "last_date": "2009-12-31",
+   "changed_dates": 293,
+   "result": "years/2009_20261129T021245Z__6ccb645026a4.json.gz"
+  },
+  {
+   "year": 2008,
+   "http_status": 200,
+   "bytes": 58,
+   "records": 0,
+   "dates": 0,
+   "first_date": null,
+   "last_date": null,
+   "changed_dates": 0,
+   "result": "years/2008_20261129T021251Z__5ee52e6ba7e4.json.gz"
+  },
+  {
+   "year": 2007,
+   "http_status": 200,
+   "bytes": 58,
+   "records": 0,
+   "dates": 0,
+   "first_date": null,
+   "last_date": null,
+   "changed_dates": 0,
+   "result": "years/2007_20261129T021255Z__5ee52e6ba7e4.json.gz"
+  },
+  {
+   "year": 2006,
+   "http_status": 200,
+   "bytes": 58,
+   "records": 0,
+   "dates": 0,
+   "first_date": null,
+   "last_date": null,
+   "changed_dates": 0,
+   "result": "years/2006_20261129T021259Z__5ee52e6ba7e4.json.gz"
+  }
+ ],
+ "date_requests": [],
+ "new_raw_files": [
+  "years/2026_20261129T021046Z__994fec286fff.json.gz",
+  "years/2025_20261129T021053Z__a3f0d07015d1.json.gz",
+  "years/2024_20261129T021101Z__3c5f26926791.json.gz",
+  "years/2023_20261129T021113Z__3baeb53116e3.json.gz",
+  "years/2022_20261129T021118Z__ea050f850f9d.json.gz",
+  "years/2021_20261129T021126Z__fdcf640a45f2.json.gz",
+  "years/2020_20261129T021131Z__5cf23eeb2a8c.json.gz",
+  "years/2019_20261129T021139Z__cd21ba5319c0.json.gz",
+  "years/2018_20261129T021150Z__ddddbf671af4.json.gz",
+  "years/2017_20261129T021155Z__321913dcf49c.json.gz",
+  "years/2016_20261129T021202Z__a4efaae1fc6d.json.gz",
+  "years/2015_20261129T021208Z__efb1aaf8ebb5.json.gz",
+  "years/2014_20261129T021215Z__c84c70fde706.json.gz",
+  "years/2013_20261129T021222Z__fc673e17f460.json.gz",
+  "years/2012_20261129T021227Z__be24110dcec1.json.gz",
+  "years/2011_20261129T021234Z__ce5b33b81a31.json.gz",
+  "years/2010_20261129T021240Z__a45338a8ab09.json.gz",
+  "years/2009_20261129T021245Z__6ccb645026a4.json.gz",
+  "years/2008_20261129T021251Z__5ee52e6ba7e4.json.gz",
+  "years/2007_20261129T021255Z__5ee52e6ba7e4.json.gz",
+  "years/2006_20261129T021259Z__5ee52e6ba7e4.json.gz",
+  "static/izsu-baraj-doluluk-oranlari_20261129T021302Z__b5fe17b175c6.csv"
+ ],
+ "undated_records": 0,
+ "date_mismatches": [],
+ "dates_no_longer_served": [],
+ "endpoint_differences": [],
+ "errors": [],
+ "blocked": false,
+ "static_csv": "static/izsu-baraj-doluluk-oranlari_20261129T021302Z__b5fe17b175c6.csv",
+ "stored_answers": 21,
+ "unreadable_answers": [],
+ "record_dates": 6383,
+ "earliest_record_date": "2009-03-12",
+ "latest_record_date": "2026-11-27",
+ "rows": 36549,
+ "facilities": 8,
+ "dates_with_revisions": [],
+ "dates_after_capture": [],
+ "years": {
+  "2009": {
+   "dates": 293,
+   "rows": 1189
+  },
+  "2010": {
+   "dates": 355,
+   "rows": 1508
+  },
+  "2011": {
+   "dates": 355,
+   "rows": 1360
+  },
+  "2012": {
+   "dates": 366,
+   "rows": 1722
+  },
+  "2013": {
+   "dates": 353,
+   "rows": 1908
+  },
+  "2014": {
+   "dates": 362,
+   "rows": 1981
+  },
+  "2015": {
+   "dates": 365,
+   "rows": 2256
+  },
+  "2016": {
+   "dates": 365,
+   "rows": 2328
+  },
+  "2017": {
+   "dates": 362,
+   "rows": 2349
+  },
+  "2018": {
+   "dates": 351,
+   "rows": 2172
+  },
+  "2019": {
+   "dates": 340,
+   "rows": 2064
+  },
+  "2020": {
+   "dates": 365,
+   "rows": 2196
+  },
+  "2021": {
+   "dates": 365,
+   "rows": 2190
+  },
+  "2022": {
+   "dates": 363,
+   "rows": 2178
+  },
+  "2023": {
+   "dates": 365,
+   "rows": 2342
+  },
+  "2024": {
+   "dates": 364,
+   "rows": 2548
+  },
+  "2025": {
+   "dates": 363,
+   "rows": 2541
+  },
+  "2026": {
+   "dates": 331,
+   "rows": 1717
+  }
+ },
+ "finished_utc": "2026-11-29T02:13:02+00:00",
+ "status": "ok"
+}
