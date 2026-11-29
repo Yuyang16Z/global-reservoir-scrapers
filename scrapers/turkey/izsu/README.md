@@ -15,7 +15,8 @@ delivery layer does that.
 
 **Retention:** `permanent_archive`, as far as observed: on 2026-11-27 every year from 2009 to 2026 was served on
 request and 2006, 2007 and 2008 came back empty. Older dates can be queried directly, so the source is not in
-`config/windowed_sources.json` and a missed run loses nothing. The copy is kept because the portal's licence page says
+`config/windowed_sources.json` and a missed run loses nothing. It is watched by the freshness monitor through
+`config/archive_sources.json` (stale after four days without a new date). The copy is kept because the portal's licence page says
 "Data providers do not guarantee the continuity of data", and the API this one replaced
 (`openapi.izmir.bel.tr/api/izsu/barajdurum`) answers HTTP 500 since November 2026.
 
