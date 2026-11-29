@@ -12,13 +12,14 @@ Known quirks:
   answered HTTP 403 on 2026-11-15..19 and refuses the TLS handshake since
   2026-11-20 ("tlsv1 alert internal error" for that server name), so `www.vra.com`
   is the only host that answers at all.
-- NOT YET WORKING AGAIN (2026-11-20): from one GitHub runner, `www.vra.com` served
-  both pages (layout unchanged, lake level of 2026-11-19) to a request that carried
-  User-Agent, Accept and Accept-Language, and answered this scraper's own request
-  (User-Agent only) with HTTP 403 (561 bytes) one minute later. Which of the two
-  differences the site acts on was not established, and the request headers here
-  are unchanged: whether to send more than a User-Agent to a host that refuses the
-  scraper is the repository owner's decision. Until then a run fails with the 403
+- NOT YET WORKING AGAIN. On 2026-11-20, from one GitHub runner, `www.vra.com` served
+  both pages (layout unchanged, lake level of 2026-11-19) to one request and
+  answered this scraper's request with HTTP 403 (561 bytes) one minute later. The
+  two requests differed in their headers, but the freshness monitor's ghana/vra
+  note (PR #46) records that on 2026-11-27 `www.vra.com` refused eight runner
+  requests whatever the Accept / Accept-Language headers, so the 403 is not about
+  request headers; whether it refuses runner addresses or everyone is not
+  established. The request headers here are unchanged. A run fails with the 403
   recorded and the refused page saved.
 - The page is a CURRENT-VALUE SNAPSHOT with no archive, so anything not
   captured is lost; only continuous polling builds a series.
