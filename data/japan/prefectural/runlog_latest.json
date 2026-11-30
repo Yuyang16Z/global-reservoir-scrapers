@@ -1,9 +1,9 @@
 {
-  "run_at": "20261130T101823Z",
+  "run_at": "20261130T233238Z",
   "per_site": [
     {
       "prefecture": "Niigata",
-      "rows": 20,
+      "rows": 19,
       "header_found": true,
       "skipped_no_time": 0,
       "mapped_columns": {
@@ -83,5 +83,5 @@
       "error": "fetch failed"
     }
   ],
-  "rows": 81
+  "rows": 80
 }
