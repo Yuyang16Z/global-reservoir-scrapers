@@ -114,17 +114,15 @@ EXCUSED: dict[str, str] = {
         "2026-12-26."
     ),
     "taiwan/wra": (
-        "opendata.wra.gov.tw has refused every request from GitHub runners since "
-        "2026-11-28 (last good run 2026-11-27 18:09 UTC; daily table to 2026-11-26, "
-        "intraday to 2026-11-27). Probed from a runner on 2026-12-01: all three dataset "
-        "endpoints and the site's home page answer HTTP 200 with a 246-byte HTML page "
-        "'Request Rejected ... Please contact: webroot@ms2.wra.gov.tw' and a support ID; "
-        "fhy.wra.gov.tw answers 403; data.gov.tw's dataset 45501 lists only the same "
-        "opendata.wra.gov.tw URLs. The source keeps no history, so readings missed "
-        "while refused are lost. Whether it refuses only runners is not established. "
-        "The twice-daily run keeps probing, so a returning source shows up here as a "
-        "fresh date. Reported but not failed. Excused 2026-12-01 (owner decision). "
-        "Review by 2026-12-31."
+        "Newest daily table 2026-11-26, newest intraday 2026-11-27. From the run of "
+        "2026-11-28 06:22 Taiwan time, opendata.wra.gov.tw answers every request from a "
+        "GitHub runner, site root included, with its firewall's 'Request Rejected' page "
+        "(HTTP 200). A 2026-12-01 probe got it for every dataset, format and User-Agent, "
+        "so it is the runner's address, not the request. As the page asks, WRA is being "
+        "asked at webroot@ms2.wra.gov.tw to lift it. The dataset holds one day, so each day "
+        "the block lasts is lost. The twice-daily run keeps trying, so a lifted block "
+        "shows up here as a fresh date. Reported but not failed. Excused 2026-12-01. "
+        "Review by 2026-12-31 (owner decision 2026-12-01, moved from 2026-12-15)."
     ),
 }
 
