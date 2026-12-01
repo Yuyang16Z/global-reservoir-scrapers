@@ -1,0 +1,68 @@
+name: Morocco Maa Dialna dam situation
+
+on:
+  # Maa Dialna publishes no terms of use or reuse (reuse_status
+  # `undeclared_review`, see DATA_LICENCE_NOTICE.md). Presence in this
+  # repository is not permission to republish.
+  schedule:
+    # 13:47 and 22:47 Africa/Casablanca (UTC+1). The day's state was posted
+    # around 11:40 local time on 2026-11-30 (PDF Last-Modified 10:42 UTC). The
+    # page and its JSON show one day and are overwritten, so the evening run is
+    # the recovery for a missed or delayed afternoon run.
+    - cron: "47 12 * * *"
+    - cron: "47 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: morocco-maadialna
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Run scraper
+        env:
+          OUTPUT_DIR: ${{ github.workspace }}/data/morocco/maadialna
+        run: python scrapers/morocco/maadialna/morocco_maadialna_scraper.py
+
+      - name: Commit & push new data
+        run: |
+          set -e
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/morocco/maadialna
+          git add scrapers/morocco/maadialna
+          # Every run writes a run summary; commit only when a new capture or a
+          # changed table was stored.
+          if git diff --cached --quiet -- data/morocco/maadialna/raw data/morocco/maadialna/timeseries; then
+            echo "No new data; not committing."
+            exit 0
+          fi
+          ts=$(date -u +"%Y-%m-%d %H:%M UTC")
+          git commit -m "data(morocco/maadialna): scheduled scrape ${ts}"
+          # Several scrapers can finish at once and race for the ref, so retry
+          # the rebase-and-push instead of failing a run whose data is fine.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "push attempt ${attempt} lost the race; retrying"
+            sleep $((attempt * 10))
+          done
+          echo "Push failed after 5 attempts." >&2
+          exit 1

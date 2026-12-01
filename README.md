@@ -79,6 +79,7 @@ subfolders. Output formats follow [`schema.md`](./schema.md).
 | Malaysia (Selangor) | LUAS IWRIMS JSON API (8 dams + 1 barrage) | daily snapshot, 2× per day | `scrapers/malaysia/luas/malaysia_luas_scraper.py` | ✅ v1 (2026-04-21) |
 | Malaysia (nationwide) | MyWater Portal — JPS dams (16 static metadata) | **manual trigger only** (source static) | `scrapers/malaysia/mywater/mywater_jps_scraper.py` | ✅ v1 (2026-04-22) |
 | Morocco (Souss-Massa) | ABHSM daily barrage situation PDF (9 dams) | daily snapshot + raw PDF, 2× per day | `scrapers/morocco/abhsm/morocco_abhsm_scraper.py` | ✅ v1 (2026-04-29) |
+| Morocco (nationwide) | Maa Dialna (Ministry of Equipment and Water) dam situation: page + get-bassin JSON (national, 9 basins, 69 dams: fill ratio, last year's, storage) | daily snapshot, 2× per day | `scrapers/morocco/maadialna/morocco_maadialna_scraper.py` | ✅ v1 (2026-12-01) |
 | South Africa (nationwide) | DWS Weekly State of the Reservoirs PDF (~222 reservoirs) | weekly snapshot, every Tuesday | `scrapers/southafrica/dws_weekly/dws_weekly_scraper.py` | ✅ v1 (2026-04-28) |
 | Taiwan (nationwide) | WRA open data (one-day daily-operations snapshot) | daily snapshot, 2× per day (history API retired 2026-06) | `scrapers/taiwan/wra/taiwan_wra_scraper.py` | ✅ v1 (2026-04-22) |
 | Thailand (nationwide) | RID Royal Irrigation Dept JSON API (35 large + 448 medium) | weekly run, rolling 15-day backfill | `scrapers/thailand/rid/thailand_rid_scraper.py` | ✅ v1 (2026-04-22) |
