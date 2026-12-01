@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import re
 import sys
 import time
 import traceback
@@ -210,13 +211,43 @@ def try_float(v: Any) -> Any:
         return v
 
 
+class FirewallRejected(Exception):
+    """opendata.wra.gov.tw's firewall answered with its 'Request Rejected' page.
+
+    The page comes with HTTP 200 and names a support ID for webroot@ms2.wra.gov.tw.
+    Since 2026-11-28 it is all GitHub runners get, the site root included.
+    """
+
+    def __init__(self, support_id: str | None):
+        self.support_id = support_id
+        super().__init__(
+            "WRA firewall rejected the request (page 'Request Rejected', support ID "
+            f"{support_id or 'not given'}); WRA asks for webroot@ms2.wra.gov.tw to be contacted"
+        )
+
+
+def parse_json_response(resp: requests.Response) -> Any:
+    text = resp.text
+    if "<title>Request Rejected</title>" in text:
+        match = re.search(r"support ID is:\s*(\d+)", text)
+        raise FirewallRejected(match.group(1) if match else None)
+    try:
+        return resp.json()
+    except ValueError:
+        snippet = " ".join(text[:160].split())
+        raise ValueError(
+            f"not JSON (HTTP {resp.status_code}, {resp.headers.get('Content-Type', 'no content type')}): "
+            f"{snippet!r}"
+        ) from None
+
+
 def get_json(session: requests.Session, url: str, timeout: int = 60) -> Any:
     last_exc: Exception | None = None
     for attempt in range(1, REQUEST_ATTEMPTS + 1):
         try:
             resp = session.get(url, headers=HEADERS, timeout=timeout)
             resp.raise_for_status()
-            return resp.json()
+            return parse_json_response(resp)
         except requests.RequestException as exc:
             last_exc = exc
             if attempt < REQUEST_ATTEMPTS:
@@ -225,6 +256,15 @@ def get_json(session: requests.Session, url: str, timeout: int = 60) -> Any:
             raise
     assert last_exc is not None
     raise last_exc
+
+
+def record_fetch_failure(summary: dict[str, Any], dataset: str, exc: Exception) -> None:
+    print(f"[WARN] {dataset} dataset unavailable: {exc}", file=sys.stderr)
+    summary["errors"].append({f"{dataset}_warning": str(exc)})
+    if isinstance(exc, FirewallRejected):
+        summary.setdefault("firewall_rejections", []).append(
+            {"dataset": dataset, "support_id": exc.support_id}
+        )
 
 
 def emit_workflow_warning(message: str, title: str = "Taiwan WRA source availability") -> None:
@@ -771,8 +811,7 @@ def main() -> int:
                 save_json(dirs["raw"] / "basic_info.json", basic_rows)
                 summary["files_written"].append(str(dirs["raw"] / "basic_info.json"))
         except Exception as e:
-            print(f"[WARN] basic info dataset unavailable: {e}", file=sys.stderr)
-            summary["errors"].append({"basic_info_warning": str(e)})
+            record_fetch_failure(summary, "basic_info", e)
 
         current_daily_rows: list[dict] = []
         current_daily_ops_map: dict[str, dict] = {}
@@ -803,8 +842,7 @@ def main() -> int:
                 save_json(current_daily_path, current_daily_rows)
                 summary["files_written"].append(str(current_daily_path))
         except Exception as e:
-            print(f"[WARN] current daily ops dataset unavailable: {e}", file=sys.stderr)
-            summary["errors"].append({"current_daily_ops_warning": str(e)})
+            record_fetch_failure(summary, "current_daily_ops", e)
 
         try:
             water_level_rows = get_json(session, CURRENT_WATER_LEVEL_URL)
@@ -832,8 +870,7 @@ def main() -> int:
             write_intraday_csv(intraday_path, intraday_rows)
             summary["files_written"].append(str(intraday_path))
         except Exception as e:
-            print(f"[WARN] current water level dataset unavailable: {e}", file=sys.stderr)
-            summary["errors"].append({"current_water_level_warning": str(e)})
+            record_fetch_failure(summary, "current_water_level", e)
 
         recovered = backfill_archived_current_daily(
             dirs, basic_info_map, manual_overrides
@@ -873,6 +910,15 @@ def main() -> int:
                     "The open-data snapshot holds one day, so they cannot be fetched now.",
                     title="Taiwan WRA missed days",
                 )
+        elif summary.get("firewall_rejections"):
+            summary["daily_snapshot_status"] = "unavailable"
+            ids = ", ".join(r["support_id"] or "none" for r in summary["firewall_rejections"])
+            emit_workflow_warning(
+                "The WRA firewall answered 'Request Rejected' instead of data "
+                f"(support IDs {ids}). Retrying will not help; WRA has to lift the block "
+                "(webroot@ms2.wra.gov.tw). Each day it lasts is lost, as the dataset "
+                "holds one day."
+            )
         else:
             summary["daily_snapshot_status"] = "unavailable"
             emit_workflow_warning(
