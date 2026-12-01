@@ -91,7 +91,7 @@ EXCUSED: dict[str, str] = {
         "path. The scraper keeps reading it twice daily, so a new workbook shows up here "
         "as a fresh date. Owner decision 2026-10-12: mark as known-stale. Reported but "
         "not failed. Excused 2026-10-12. Reviewed 2026-10-22 and 2026-11-20. "
-        "Review by 2026-12-21."
+        "Review by 2026-12-21 (owner decision 2026-12-01)."
     ),
     "japan/opengov": (
         "opengov.jp has not updated since 2026-11-03: the list page still reads 'Last "
