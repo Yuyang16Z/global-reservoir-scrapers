@@ -18,6 +18,3 @@
 #   @scraper scrapers/ghana/bui/ghana_bui_scraper.py
 #
 # Keep this list empty on main.
-
-# Taiwan WRA: where data.gov.tw says the dataset's files are
-https://data.gov.tw/api/v2/rest/dataset/45501 snippet=80 grep="(resourceDownloadUrl|resourceDescription|resourceFormat|resourceModifiedDate|updateFrequency)":"[^"]{0,200}" max=40
