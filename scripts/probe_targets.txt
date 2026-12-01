@@ -19,5 +19,5 @@
 #
 # Keep this list empty on main.
 
-# One-off: Maa Dialna dam publication and its terms
-@scraper scripts/inspect_maadialna.py
+# Dry-run the Maa Dialna scraper
+@scraper scrapers/morocco/maadialna/morocco_maadialna_scraper.py
