@@ -113,6 +113,19 @@ EXCUSED: dict[str, str] = {
         "up here as a fresh date. Reported but not failed. Excused 2026-11-26. Review by "
         "2026-12-26."
     ),
+    "taiwan/wra": (
+        "opendata.wra.gov.tw has refused every request from GitHub runners since "
+        "2026-11-28 (last good run 2026-11-27 18:09 UTC; daily table to 2026-11-26, "
+        "intraday to 2026-11-27). Probed from a runner on 2026-12-01: all three dataset "
+        "endpoints and the site's home page answer HTTP 200 with a 246-byte HTML page "
+        "'Request Rejected ... Please contact: webroot@ms2.wra.gov.tw' and a support ID; "
+        "fhy.wra.gov.tw answers 403; data.gov.tw's dataset 45501 lists only the same "
+        "opendata.wra.gov.tw URLs. The source keeps no history, so readings missed "
+        "while refused are lost. Whether it refuses only runners is not established. "
+        "The twice-daily run keeps probing, so a returning source shows up here as a "
+        "fresh date. Reported but not failed. Excused 2026-12-01 (owner decision). "
+        "Review by 2026-12-31."
+    ),
 }
 
 DATE_RE = re.compile(r"(20\d{2}-\d{2}-\d{2})")
