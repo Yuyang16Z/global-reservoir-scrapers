@@ -17,8 +17,10 @@ print("Last-Modified:", r.headers.get("Last-Modified"), "Cache-Control:", r.head
 d = r.json()
 for b in d:
     m = b.get("field_modal_content_barrage") or ""
+    tags = Counter(re.findall(r"<(\w+)", m)).most_common(8)
+    other = [k for k in b if k not in ("title", "field_modal_content_barrage")]
     print(f"basin {b['field_id_region_hydraulique']} {b['title']}: fill={b['field_taux_de_remplissage']} vol={b['field_volume']} "
-          f"modal={len(m)}B tags={Counter(re.findall(r'<(\w+)', m)).most_common(8)} other_keys={[k for k in b if k not in ('title','field_modal_content_barrage')]}")
+          f"modal={len(m)}B tags={tags} other_keys={other}")
 ss = next(b for b in d if "ماسة" in b["title"])
 m = ss["field_modal_content_barrage"]
 print("=== Souss-Massa modal, raw HTML head (3500) ===")
