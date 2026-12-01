@@ -27,4 +27,5 @@ stored and listed in the run log but adds no rows, so the JSON is never given a 
 HTTP 403/412/429 stops the run.
 
 **Licence:** the site publishes no terms of use or reuse (none found on 2026-12-01): `undeclared_review`.
-See `DATA_LICENCE_NOTICE.md`. Presence in this repository is not permission to republish.
+Collected here by the owner's decision of 2026-12-01; see `DATA_LICENCE_NOTICE.md`. Presence in this repository is not
+permission to republish.

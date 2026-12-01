@@ -168,6 +168,19 @@ KOSKİ publishes no reuse or redistribution terms and its footer reads
 exposure. This covers this source only and is not permission to republish
 KOSKİ data.
 
+## Owner decision 2026-12-01: Morocco Maa Dialna collected here
+
+`morocco/maadialna` captures the dam situation published by the Ministry of
+Equipment and Water on its Maa Dialna platform: the national figures, nine
+basins and every dam of each basin (69 on 2026-11-30), read from the home
+page's dam block and the `/ar/get-bassin` JSON behind its basin map. The page
+shows one day and is overwritten, so days not captured are lost. The site
+publishes no terms of use or reuse; no legal or terms page was found
+(`undeclared_review`, checked 2026-12-01). The repository owner decided on
+2026-12-01 to collect it here, with the PI managing the repository's public
+exposure. This covers this source only and is not permission to republish
+Maa Dialna data.
+
 ## Added 2026-11-27: İzmir İZSU (open licence)
 
 `turkey/izsu` reads the dam water status API of İzmir Büyükşehir Belediyesi's
@@ -193,7 +206,7 @@ registry.
 - İzmir: "Source: İzmir Büyükşehir Belediyesi Açık Veri Portalı / İZSU,
   CC BY 4.0 (https://acikveri.bizizmir.com/en/license)."
 
-Last reviewed: 2026-11-27 (turkey/izsu row added; turkey/koski row and owner decision 2026-10-15;
+Last reviewed: 2026-12-01 (morocco/maadialna row and owner decision added; turkey/izsu row 2026-11-27; turkey/koski row and owner decision 2026-10-15;
 bolivia/cndc_datos_hidrologicos 2026-10-14;
 jamaica/nwc_reservoirs 2026-10-04; costarica/cence_embalses 2026-10-01; argentina/cammesa_hidro 2026-09-28; owner decision
 of 2026-08-04 unchanged).

@@ -803,7 +803,7 @@
       "scraper": "scrapers/morocco/maadialna/morocco_maadialna_scraper.py",
       "data_path": "data/morocco/maadialna",
       "deployment_status": "active",
-      "licence_gate": "Maa Dialna publishes no terms of use or reuse; no legal or terms page was found on 2026-12-01 (`undeclared_review`). Collection in this public repository needs the repository owner's decision, as for the other undeclared sources (see DATA_LICENCE_NOTICE.md); pending on 2026-12-01. Presence in this repository is not permission to republish."
+      "licence_gate": "Maa Dialna publishes no terms of use or reuse; no legal or terms page was found on 2026-12-01 (`undeclared_review`). Owner decision 2026-12-01: collect in this repository like turkey/koski and the other undeclared sources; the PI manages the repository's public exposure and any release. Presence in this repository is not permission to republish; see DATA_LICENCE_NOTICE.md."
     }
   ]
 }
