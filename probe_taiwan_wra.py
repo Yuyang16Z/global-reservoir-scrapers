@@ -1,22 +1,43 @@
-"""Throwaway probe: does www.vra.com answer 200 only when Accept / Accept-Language are sent?"""
-import time, requests
+"""Throwaway probe: what do the WRA open-data endpoints return instead of JSON?"""
+import requests
+
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36")
-SETS = {
-    "ua_only": {"User-Agent": UA},
-    "ua_accept": {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"},
-    "ua_lang": {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"},
-    "ua_accept_lang": {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                       "Accept-Language": "en-US,en;q=0.9"},
+H = {"User-Agent": UA, "Accept": "application/json, text/plain, */*"}
+IDS = {
+    "daily_ops": "51023e88-4c76-4dbc-bbb9-470da690d539",
+    "water_level": "2be9044c-6e44-4856-aad5-dd108c2e6679",
+    "basic_info": "708a43b0-24dc-40b7-9ed2-fca6a291e7ae",
 }
-for rnd in range(2):
-    for name, h in SETS.items():
-        for url in ("https://www.vra.com/resources/facts.php",):
-            try:
-                r = requests.get(url, headers=h, timeout=60)
-                i = r.text.find("Lake Level")
-                print(f"round{rnd} {name:15s} {url}: HTTP {r.status_code} {len(r.content)}B "
-                      f"{r.text[i:i+90].split(chr(10))[0] if i >= 0 else ''}")
-            except Exception as exc:
-                print(f"round{rnd} {name:15s}: {type(exc).__name__}: {exc}")
-            time.sleep(5)
+BASE = "https://opendata.wra.gov.tw/api/v2/"
+
+
+def show(label, url, headers=H):
+    print("=" * 100)
+    print(label, url)
+    try:
+        r = requests.get(url, headers=headers, timeout=60, allow_redirects=True)
+    except Exception as exc:
+        print("  EXC", type(exc).__name__, exc)
+        return
+    print("  status", r.status_code, "final", r.url, "history", [h.status_code for h in r.history])
+    for k in ("Content-Type", "Content-Length", "Server", "Location", "Retry-After", "Date", "Set-Cookie"):
+        if k in r.headers:
+            print(f"  {k}: {r.headers[k][:200]}")
+    body = r.content
+    print("  bytes", len(body))
+    print("  head:", body[:700].decode("utf-8", "replace").replace("\n", " ")[:700])
+    if len(body) > 700:
+        print("  tail:", body[-300:].decode("utf-8", "replace").replace("\n", " "))
+
+
+for name, ds in IDS.items():
+    show(f"{name} (as scraper)", f"{BASE}{ds}?format=JSON&sort=_importdate+asc")
+show("daily_ops no sort", f"{BASE}{IDS['daily_ops']}?format=JSON")
+show("daily_ops lowercase json", f"{BASE}{IDS['daily_ops']}?format=json")
+show("daily_ops csv", f"{BASE}{IDS['daily_ops']}?format=CSV")
+show("daily_ops paged", f"{BASE}{IDS['daily_ops']}?format=JSON&page=1&size=5")
+show("daily_ops plain requests UA", f"{BASE}{IDS['daily_ops']}?format=JSON&sort=_importdate+asc", headers={})
+show("site root", "https://opendata.wra.gov.tw/")
+show("dataset page", f"https://opendata.wra.gov.tw/openapi/swagger/index.html")
+show("data.gov.tw dataset", "https://data.gov.tw/api/v2/rest/dataset/45501")
