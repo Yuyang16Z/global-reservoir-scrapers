@@ -113,6 +113,17 @@ EXCUSED: dict[str, str] = {
         "up here as a fresh date. Reported but not failed. Excused 2026-11-26. Review by "
         "2026-12-26."
     ),
+    "taiwan/wra": (
+        "Newest daily table 2026-11-26, newest intraday 2026-11-27. From the run of "
+        "2026-11-28 06:22 Taiwan time, opendata.wra.gov.tw answers every request from a "
+        "GitHub runner, site root included, with its firewall's 'Request Rejected' page "
+        "(HTTP 200). A 2026-12-01 probe got it for every dataset, format and User-Agent, "
+        "so it is the runner's address, not the request. As the page asks, WRA is being "
+        "asked at webroot@ms2.wra.gov.tw to lift it. The dataset holds one day, so each day "
+        "the block lasts is lost. The twice-daily run keeps trying, so a lifted block "
+        "shows up here as a fresh date. Reported but not failed. Excused 2026-12-01. "
+        "Review by 2026-12-15."
+    ),
 }
 
 DATE_RE = re.compile(r"(20\d{2}-\d{2}-\d{2})")

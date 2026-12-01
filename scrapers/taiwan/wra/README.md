@@ -49,6 +49,13 @@ API-first scraper for Taiwan reservoir data from the Water Resources Agency (WRA
   later.
 - `status` in the run summary is `ok` when a snapshot was filed or was already
   archived, and `source_unavailable` when the dataset gave no usable snapshot.
+- Since 2026-11-28 the site's firewall answers every request from a GitHub
+  runner, the site root included, with an HTTP 200 "Request Rejected" page that
+  names a support ID and asks for `webroot@ms2.wra.gov.tw` to be contacted. A
+  2026-12-01 probe got it for every dataset, format and User-Agent. The run
+  lists such answers as `firewall_rejections` (dataset, support ID) and says so
+  in its workflow warning. Retrying does not help, and the scraper does not try
+  to get around the block: it waits for WRA to lift it.
 - Existing `raw/current_daily_ops_*.json` snapshots are used to recover missing
   daily CSVs under their dominant source-reported date. This recovers only
   observations actually archived by the project and does not invent gaps.

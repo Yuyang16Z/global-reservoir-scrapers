@@ -358,6 +358,55 @@ class TaiwanFallbackTests(unittest.TestCase):
         second_warn.assert_not_called()
 
 
+class TaiwanFirewallTests(unittest.TestCase):
+    """From 2026-11-28 every request from a runner got WRA's 'Request Rejected' page."""
+
+    PAGE = (b"<html><head><title>Request Rejected</title></head><body>The requested URL was "
+            b"rejected. Please contact:webroot@ms2.wra.gov.tw.<br><br>Your support ID is: "
+            b"15695137223945904109<br><br><a href='javascript:history.back();'>[Go Back]</a>"
+            b"</body></html>")
+
+    @staticmethod
+    def response(body, content_type):
+        resp = taiwan.requests.Response()
+        resp.status_code = 200
+        resp._content = body
+        resp.headers["Content-Type"] = content_type
+        resp.encoding = "utf-8"
+        return resp
+
+    def test_rejection_page_is_named_with_its_support_id(self):
+        with self.assertRaises(taiwan.FirewallRejected) as caught:
+            taiwan.parse_json_response(self.response(self.PAGE, "text/html; charset=utf-8"))
+        self.assertEqual(caught.exception.support_id, "15695137223945904109")
+        self.assertIn("Request Rejected", str(caught.exception))
+
+    def test_other_non_json_body_is_described(self):
+        with self.assertRaisesRegex(ValueError, r"not JSON \(HTTP 200, text/html\): '<html>Down"):
+            taiwan.parse_json_response(self.response(b"<html>Down for maintenance</html>", "text/html"))
+        self.assertEqual(taiwan.parse_json_response(self.response(b"[1]", "application/json")), [1])
+
+    def test_run_reports_the_rejection(self):
+        def get_json(session, url, timeout=60):
+            raise taiwan.FirewallRejected("123")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with mock.patch.dict(taiwan.os.environ, {"OUTPUT_DIR": tmp}), \
+                    mock.patch.object(taiwan, "get_json", side_effect=get_json), \
+                    mock.patch.object(taiwan, "emit_workflow_warning") as warn:
+                self.assertEqual(taiwan.main(), 0)
+            (summary_path,) = (Path(tmp) / "run_logs").glob("*_summary.json")
+            summary = json.loads(summary_path.read_text())
+
+        self.assertEqual(summary["status"], "source_unavailable")
+        self.assertEqual(
+            [r["dataset"] for r in summary["firewall_rejections"]],
+            ["basic_info", "current_daily_ops", "current_water_level"],
+        )
+        self.assertIn("Request Rejected", warn.call_args.args[0])
+        self.assertIn("123", warn.call_args.args[0])
+
+
 class TaiwanFutureReadingTests(unittest.TestCase):
     """The 2026-09-10 14:39 fetch carried a reading stamped 2026-09-13T13:00."""
 
