@@ -1,35 +1,33 @@
 #!/usr/bin/env python3
-"""One-off, round 2: the per-basin / per-dam part of Maa Dialna's dam block. Temporary."""
-import html, json, os, re
-from pathlib import Path
+"""One-off, round 3: where the per-dam data behind Maa Dialna's basin map comes from. Temporary."""
+import html, json, re, time
 import requests
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; global-reservoir-scrapers/1.0; "
                     "+https://github.com/Yuyang16Z/global-reservoir-scrapers)"}
-r = requests.get("https://www.maadialna.ma/ar", headers=UA, timeout=90)
-h = r.text
-i = h.find("entete-etat-barrage")
-j = h.find("block-views-block-barrages-block-1")
-raw = h[i - 400: (j if j > i else i + 120000)]
-out = Path(os.environ.get("OUTPUT_DIR", "outputs")); (out / "run_logs").mkdir(parents=True, exist_ok=True)
-print("bytes of block:", len(raw), "page bytes:", len(h))
-print("scripts in block:", len(re.findall(r"<script", raw)), "json-ish:", re.findall(r"(data-[a-z\-]+)=", raw)[:40])
-tags = re.findall(r"<(table|tr|td|th|details|summary|button|li|ul|div)\b([^>]*)>", raw)
-from collections import Counter
-print("tag counts:", Counter(t for t, _ in tags).most_common(12))
-print("classes:", Counter(c for _, a in tags for c in re.findall(r'class="([^"]+)"', a)).most_common(30))
-# show the raw HTML structure near the basin ranking, compacted
-k = raw.find("ترتيب")
-print("=== RAW HTML from basin ranking (6000 chars) ===")
-print(re.sub(r"\s+", " ", raw[k - 200: k + 6000]))
-txt = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", raw)
-txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " | ", txt)))
-txt = re.sub(r"(\s*\|\s*)+", " | ", txt)
-print("=== TEXT of the whole block ===")
-print(txt[:14000])
-print("=== tail ===")
-print(txt[-2500:])
-for m in re.finditer(r"<script[^>]*>(.*?)</script>", raw, re.S):
-    print("SCRIPT:", re.sub(r"\s+", " ", m.group(1))[:1500])
-links = sorted(set(re.findall(r'href="([^"#]+)"', raw)))
-print("links in block:", links[:60])
+B = "https://www.maadialna.ma"
+h = requests.get(B + "/ar", headers=UA, timeout=90).text
+i = h.find("block-hydraulique-map-block")
+print("=== map block raw (first 3000) ===")
+print(re.sub(r"\s+", " ", h[i - 100: i + 3000]))
+m = re.search(r'data-drupal-selector="drupal-settings-json"[^>]*>(.*?)</script>', h, re.S)
+if m:
+    s = json.loads(m.group(1))
+    print("=== drupalSettings keys ===", list(s.keys()))
+    for k, v in s.items():
+        t = json.dumps(v, ensure_ascii=False)
+        if re.search(r"(?i)barrage|hydrau|dam|سد|map", k + t[:4000]):
+            print(f"--- {k} ({len(t)} chars) ---"); print(t[:3000])
+js = sorted(set(re.findall(r'src="([^"]+\.js[^"]*)"', h)))
+print("=== js files ===", js)
+for src in js:
+    if re.search(r"(?i)hydrau|barrage|map|custom|maadialna", src) or src.startswith("/sites/default/files/js/"):
+        time.sleep(2)
+        t = requests.get(B + src if src.startswith("/") else src, headers=UA, timeout=90).text
+        hits = sorted(set(re.findall(r"""["'](/[A-Za-z0-9_\-/]*(?:api|ajax|json|barrage|hydrau|dam)[A-Za-z0-9_\-/.?=&{}]*)["']""", t)))
+        ctx = [re.sub(r"\s+", " ", t[max(0, x.start() - 200): x.end() + 300])
+               for x in re.finditer(r"(?i)map_hydrolique|data-region|hydraulique", t)][:4]
+        print(f"--- {src[:90]} ({len(t)} bytes) urls={hits[:30]}")
+        for c in ctx: print("   ctx:", c[:600])
+for tok in ("سد الوحدة", "الوحدة", "Al Wahda", "wahda", "سد بين الويدان"):
+    k = h.find(tok); print("token", tok, "at", k, re.sub(r"\s+", " ", h[max(0, k - 300): k + 300]) if k >= 0 else "")
