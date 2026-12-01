@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-01 07:07:37Z",
+  "source": "morocco/abht",
+  "url": "https://abht.ma/?nocache=4972de02890a4e66afe96e84bb5a96b3",
+  "output_dir": "/home/runner/work/global-reservoir-scrapers/global-reservoir-scrapers/data/morocco/abht",
+  "status": "ok",
+  "errors": [],
+  "last_modified": null,
+  "observation_date": "2026-11-27",
+  "dams_parsed": 7,
+  "rows_added": 0,
+  "rows_updated": 0,
+  "raw_file": "abht_home_20261201_070739Z.html",
+  "finished_at": "2026-12-01 07:07:39Z"
+}
