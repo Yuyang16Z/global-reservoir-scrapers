@@ -18,6 +18,3 @@
 #   @scraper scrapers/ghana/bui/ghana_bui_scraper.py
 #
 # Keep this list empty on main.
-
-# Dry-run the Maa Dialna scraper
-@scraper scrapers/morocco/maadialna/morocco_maadialna_scraper.py

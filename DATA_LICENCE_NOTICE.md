@@ -58,6 +58,7 @@ delivery layer). The governing rule is `SCHEMA_DELIVERY.md` §11:
 | `jamaica/nwc_reservoirs` | NWC Jamaica (Dam & Reservoir Levels page) | `attribution_required_review` - personal and non-commercial reproduction allowed with NWC named as the source; commercial redistribution needs written permission | **No** (non-commercial copies citing NWC only) |
 | `bolivia/cndc_datos_hidrologicos` | CNDC Bolivia (daily hydrological data of the hydro reservoirs) | `restricted_use` - "(c) 2026 CNDC ... Todos los derechos reservados", no reuse permission | **No** |
 | `turkey/koski` | KOSKİ Konya (dam readings pages of Altınapa, Bağbaşı, Bozkır, Afşar) | `undeclared_review` - no reuse terms; footer "Tüm Hakları Saklıdır" (all rights reserved) | **No** |
+| `morocco/maadialna` | Maa Dialna (Ministry of Equipment and Water, Morocco; national dam situation) | `undeclared_review` - no terms of use or reuse published (checked 2026-12-01) | **No** |
 
 Counting the nine African deployments listed further down, most data paths
 in this repository are in the "no" column, and the repository carries no

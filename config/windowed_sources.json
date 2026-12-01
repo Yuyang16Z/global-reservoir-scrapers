@@ -783,6 +783,27 @@
       "data_path": "data/turkey/koski",
       "deployment_status": "active",
       "licence_gate": "KOSKİ publishes no reuse or redistribution terms; the site footer reads '© 2026 | www.koski.gov.tr Tüm Hakları Saklıdır' (All Rights Reserved) (`undeclared_review`; https://www.koski.gov.tr/koski/altinapa-baraj-degerleri, checked 2026-09-08). Owner decision 2026-10-15: collect in this repository like argentina/cammesa_hidro, costarica/cence_embalses, jamaica/nwc_reservoirs and bolivia/cndc_datos_hidrologicos; the PI (Prof. Ximing Cai) manages the repository's public exposure and any release. Presence in this repository is not permission to republish; see DATA_LICENCE_NOTICE.md."
+    },
+    {
+      "source_id": "morocco/maadialna",
+      "country": "Morocco",
+      "retention_class": "current_snapshot",
+      "retention_window_hours": null,
+      "publication_cadence_hours": 24,
+      "timezone": "Africa/Casablanca",
+      "cron": [
+        "47 12 * * *",
+        "47 21 * * *"
+      ],
+      "max_schedule_gap_hours": 15,
+      "minimum_capture_opportunities": 2,
+      "overlap_strategy": "Every run reads the home page's dam block and /ar/get-bassin together and stores both, once per distinct content of the parsed figures, under the page's own printed date. Tables are rebuilt from every stored capture keyed on (date, basin, dam); a later capture of a date wins and changed values go to the revisions table. A capture whose page and JSON disagree on the basin figures is stored but adds no rows.",
+      "schedule_rationale": "13:47 and 22:47 Africa/Casablanca. The page shows one day (2026-11-30 on 2026-12-01 at 21:27 local time) and get-bassin is overwritten with it; the dated PDF of an earlier day answers 404, so a day not captured is lost. The day's PDF was posted at 10:42 UTC on 2026-11-30, so the afternoon run lands after a normal posting even with a five-hour cron delay and the evening run recovers a missed one. Covers 69 dams in nine basins (2026-11-30), including the nine Souss-Massa dams the dormant morocco/abhsm source used to report.",
+      "workflow": ".github/workflows/morocco_maadialna.yml",
+      "scraper": "scrapers/morocco/maadialna/morocco_maadialna_scraper.py",
+      "data_path": "data/morocco/maadialna",
+      "deployment_status": "active",
+      "licence_gate": "Maa Dialna publishes no terms of use or reuse; no legal or terms page was found on 2026-12-01 (`undeclared_review`). Collection in this public repository needs the repository owner's decision, as for the other undeclared sources (see DATA_LICENCE_NOTICE.md); pending on 2026-12-01. Presence in this repository is not permission to republish."
     }
   ]
 }
