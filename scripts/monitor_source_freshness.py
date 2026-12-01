@@ -122,7 +122,7 @@ EXCUSED: dict[str, str] = {
         "asked at webroot@ms2.wra.gov.tw to lift it. The dataset holds one day, so each day "
         "the block lasts is lost. The twice-daily run keeps trying, so a lifted block "
         "shows up here as a fresh date. Reported but not failed. Excused 2026-12-01. "
-        "Review by 2026-12-15."
+        "Review by 2026-12-31 (owner decision 2026-12-01, moved from 2026-12-15)."
     ),
 }
 
