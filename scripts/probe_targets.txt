@@ -18,3 +18,13 @@
 #   @scraper scrapers/ghana/bui/ghana_bui_scraper.py
 #
 # Keep this list empty on main.
+
+# Taiwan WRA: every endpoint answers non-JSON since 2026-11-28
+https://opendata.wra.gov.tw/api/v2/51023e88-4c76-4dbc-bbb9-470da690d539?format=JSON&sort=_importdate+asc snippet=1200
+https://opendata.wra.gov.tw/api/v2/51023e88-4c76-4dbc-bbb9-470da690d539?format=JSON snippet=600
+https://opendata.wra.gov.tw/api/v2/51023e88-4c76-4dbc-bbb9-470da690d539 snippet=600
+https://opendata.wra.gov.tw/api/v2/2be9044c-6e44-4856-aad5-dd108c2e6679?format=JSON&sort=_importdate+asc snippet=600
+https://opendata.wra.gov.tw/ snippet=1500 links=api|swagger|v2|v3|json max=40
+https://data.gov.tw/api/v2/rest/dataset/45501 snippet=3000
+https://data.gov.tw/en/datasets/45501 snippet=1500 grep=(?i)(opendata\.wra\.gov\.tw|resource|download)[^<]{0,200} max=12
+https://fhy.wra.gov.tw/WraApi/v1/Reservoir/Daily snippet=600
