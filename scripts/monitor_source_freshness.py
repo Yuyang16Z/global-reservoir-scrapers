@@ -72,13 +72,14 @@ EXCUSED: dict[str, str] = {
     "morocco/abhsm": (
         "The daily barrage PDF stopped changing after the 2026-06-18 issue (every run "
         "to 2026-07-24 re-read that report), and since 2026-08-04 www.abhsm.ma has "
-        "timed out on every run from GitHub-hosted runners. The scraper keeps probing "
-        "twice daily and logs source_unavailable, so a resumed bulletin shows up here "
-        "as a fresh date. Left unexcused it held this monitor red every day, which hid "
-        "new failures (luxembourg/age from 2026-09-15). Reported but not failed. "
-        "Excused 2026-09-24. Reviewed 2026-10-22: all 19 runs since 2026-10-12 still "
-        "timed out (last readable run 2026-07-24); owner kept the excuse. "
-        "Review by 2026-11-24."
+        "timed out on every run from GitHub-hosted runners (TCP connect timeout on ports "
+        "80 and 443, probed from a runner 2026-11-20; still source_unavailable "
+        "2026-12-02). Its nine Souss-Massa dams are now collected by morocco/maadialna "
+        "(from 2026-11-30: fill ratio, last year's fill ratio, storage), which is watched "
+        "here; what only this bulletin gave is each dam's capacity and 24-hour inflow. "
+        "The scraper keeps probing twice daily, so a resumed bulletin shows up here as a "
+        "fresh date. Reported but not failed. Excused 2026-09-24; reviewed 2026-10-22; "
+        "pointed to morocco/maadialna 2026-12-02 (owner decision). Review by 2027-01-04."
     ),
     "ghana/bui": (
         "Bui Power Authority publishes its Operations Centre workbook irregularly. The "
