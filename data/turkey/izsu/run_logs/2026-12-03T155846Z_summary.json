@@ -1,0 +1,134 @@
+{
+ "source": "turkey/izsu",
+ "agency": "İZSU (İzmir Su ve Kanalizasyon İdaresi Genel Müdürlüğü), İzmir, Turkey",
+ "started_utc": "2026-12-03T15:58:46+00:00",
+ "endpoint": "https://acikveriwapi.izmir.bel.tr/AcikVeriIzsuApi/DamWaterStatus",
+ "reread_all_years": false,
+ "years_answered": 1,
+ "year_requests": [
+  {
+   "year": 2026,
+   "http_status": 200,
+   "bytes": 432309,
+   "records": 1747,
+   "dates": 337,
+   "first_date": "2026-01-01",
+   "last_date": "2026-12-03",
+   "changed_dates": 2,
+   "result": "asked for the changed dates"
+  }
+ ],
+ "date_requests": [
+  {
+   "date": "2026-12-02",
+   "http_status": 200,
+   "bytes": 1295,
+   "result": "2026/20261202_20261203T155856Z__19d497362145.json"
+  },
+  {
+   "date": "2026-12-03",
+   "http_status": 200,
+   "bytes": 1295,
+   "result": "2026/20261203_20261203T155902Z__1807e820c5de.json"
+  }
+ ],
+ "new_raw_files": [
+  "2026/20261202_20261203T155856Z__19d497362145.json",
+  "2026/20261203_20261203T155902Z__1807e820c5de.json"
+ ],
+ "undated_records": 0,
+ "date_mismatches": [],
+ "dates_no_longer_served": [],
+ "endpoint_differences": [],
+ "errors": [],
+ "blocked": false,
+ "static_csv": "unchanged",
+ "stored_answers": 29,
+ "unreadable_answers": [],
+ "record_dates": 6389,
+ "earliest_record_date": "2009-03-12",
+ "latest_record_date": "2026-12-03",
+ "rows": 36579,
+ "facilities": 8,
+ "dates_with_revisions": [
+  "2026-11-27",
+  "2026-12-02"
+ ],
+ "dates_after_capture": [],
+ "years": {
+  "2009": {
+   "dates": 293,
+   "rows": 1189
+  },
+  "2010": {
+   "dates": 355,
+   "rows": 1508
+  },
+  "2011": {
+   "dates": 355,
+   "rows": 1360
+  },
+  "2012": {
+   "dates": 366,
+   "rows": 1722
+  },
+  "2013": {
+   "dates": 353,
+   "rows": 1908
+  },
+  "2014": {
+   "dates": 362,
+   "rows": 1981
+  },
+  "2015": {
+   "dates": 365,
+   "rows": 2256
+  },
+  "2016": {
+   "dates": 365,
+   "rows": 2328
+  },
+  "2017": {
+   "dates": 362,
+   "rows": 2349
+  },
+  "2018": {
+   "dates": 351,
+   "rows": 2172
+  },
+  "2019": {
+   "dates": 340,
+   "rows": 2064
+  },
+  "2020": {
+   "dates": 365,
+   "rows": 2196
+  },
+  "2021": {
+   "dates": 365,
+   "rows": 2190
+  },
+  "2022": {
+   "dates": 363,
+   "rows": 2178
+  },
+  "2023": {
+   "dates": 365,
+   "rows": 2342
+  },
+  "2024": {
+   "dates": 364,
+   "rows": 2548
+  },
+  "2025": {
+   "dates": 363,
+   "rows": 2541
+  },
+  "2026": {
+   "dates": 337,
+   "rows": 1747
+  }
+ },
+ "finished_utc": "2026-12-03T15:59:06+00:00",
+ "status": "ok"
+}
