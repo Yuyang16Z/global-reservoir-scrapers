@@ -1,0 +1,39 @@
+{
+  "started_at_utc": "2026-12-03T16:06:00.572842+00:00",
+  "output_dir": "/home/runner/work/global-reservoir-scrapers/global-reservoir-scrapers/data/taiwan/wra",
+  "files_written": [
+    "/home/runner/work/global-reservoir-scrapers/global-reservoir-scrapers/data/taiwan/wra/metadata/taiwan_wra_reservoirs.csv"
+  ],
+  "errors": [
+    {
+      "basic_info_warning": "WRA firewall rejected the request (page 'Request Rejected', support ID 15695137223964720157); WRA asks for webroot@ms2.wra.gov.tw to be contacted"
+    },
+    {
+      "current_daily_ops_warning": "WRA firewall rejected the request (page 'Request Rejected', support ID 15695137223898951948); WRA asks for webroot@ms2.wra.gov.tw to be contacted"
+    },
+    {
+      "current_water_level_warning": "WRA firewall rejected the request (page 'Request Rejected', support ID 15695137223966118713); WRA asks for webroot@ms2.wra.gov.tw to be contacted"
+    }
+  ],
+  "firewall_rejections": [
+    {
+      "dataset": "basic_info",
+      "support_id": "15695137223964720157"
+    },
+    {
+      "dataset": "current_daily_ops",
+      "support_id": "15695137223898951948"
+    },
+    {
+      "dataset": "current_water_level",
+      "support_id": "15695137223966118713"
+    }
+  ],
+  "daily_snapshot_status": "unavailable",
+  "metadata_count": 74,
+  "unresolved_name_ids": [
+    "40701"
+  ],
+  "status": "source_unavailable",
+  "finished_at_utc": "2026-12-03T16:06:03.809498+00:00"
+}
