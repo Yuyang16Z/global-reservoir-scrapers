@@ -1,0 +1,30 @@
+{
+ "source": "jamaica/nwc_reservoirs",
+ "agency": "National Water Commission (NWC), Jamaica",
+ "url": "https://www.nwcjamaica.com/reservoir.php",
+ "started_utc": "2026-12-05T21:27:49+00:00",
+ "http_status": 200,
+ "unchanged": 0,
+ "new_raw_pages": [
+  "2026/20261205T212749Z__430a0531d5bc.html.gz"
+ ],
+ "errors": [],
+ "stored_pages": 60,
+ "reading_rows": 113,
+ "revisions": 2,
+ "reservoirs": {
+  "Hermitage Dam": {
+   "readings": 56,
+   "first": "2026-10-01",
+   "last": "2026-12-05"
+  },
+  "Mona Reservoir": {
+   "readings": 57,
+   "first": "2026-10-01",
+   "last": "2026-12-05"
+  }
+ },
+ "latest_observation_date": "2026-12-05",
+ "finished_utc": "2026-12-05T21:27:50+00:00",
+ "status": "ok"
+}
