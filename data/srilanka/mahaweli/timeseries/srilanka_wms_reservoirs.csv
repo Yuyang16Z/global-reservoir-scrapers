@@ -31,7 +31,7 @@
 2026-11-27,2026-11-20,Alikotaara,Irrigation System,6.2,210.71,3.8,61,,3.77,183,mahaweli_daily_2026-11-27.pdf
 2026-12-02,2026-11-27,Alikotaara,Irrigation System,6.2,211.29,4.11,66,,21.63,183,mahaweli_daily_2026-12-02.pdf
 2026-12-03,2026-12-02,Alikotaara,Irrigation System,6.2,210.89,3.89,63,,10.7,183,mahaweli_daily_2026-12-03.pdf
-2026-12-07,2026-12-03,Alikotaara,Irrigation System,6.2,211.09,4,65,,16.71,183,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-03,Alikotaara,Irrigation System,6.2,211.09,4,65,,16.71,183,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Angamuwa,Irrigation System,15.91,61.32,5.23,33,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Angamuwa,Irrigation System,15.91,61.2,4.93,31,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Angamuwa,Irrigation System,15.91,61.14,4.78,30,,,,mahaweli_daily_2026-09-11.pdf
@@ -88,6 +88,7 @@
 2026-12-03,2026-12-03,Angamuwa,Irrigation System,15.91,64.4,16.23,102,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Angamuwa,Irrigation System,15.91,64.52,16.85,106,,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Angamuwa,Irrigation System,15.91,64.06,14.64,92,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Angamuwa,Irrigation System,15.91,64.16,15.06,95,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,Basawakkulama,Irrigation System,2.04,84.28,1.1,54,,,155,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-10,Basawakkulama,Irrigation System,2.04,84.27,1.09,53,,,155,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-11,Basawakkulama,Irrigation System,2.04,84.27,1.09,53,,,155,mahaweli_daily_2026-09-14.pdf
@@ -130,7 +131,7 @@
 2026-12-02,2026-12-01,Basawakkulama,Irrigation System,2.04,84.66,1.39,68,,,155,mahaweli_daily_2026-12-02.pdf
 2026-12-03,2026-12-02,Basawakkulama,Irrigation System,2.04,84.64,1.37,67,,,155,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-03,Basawakkulama,Irrigation System,2.04,84.66,1.39,68,,,155,mahaweli_daily_2026-12-04.pdf
-2026-12-07,2026-12-06,Basawakkulama,Irrigation System,2.04,84.71,1.43,70,,,155,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-06,Basawakkulama,Irrigation System,2.04,84.71,1.43,70,,,155,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Bowatenna,Power Stations,23.5,240.88,0.52,2,,12.6,134,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Bowatenna,Power Stations,23.5,240.85,0.51,2,,12.6,134,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Bowatenna,Power Stations,23.5,241.09,0.58,2,,12.6,134,mahaweli_daily_2026-09-11.pdf
@@ -191,6 +192,7 @@
 2026-12-03,2026-12-03,Bowatenna,Power Stations,23.5,250.57,18.03,77,54.7,,134,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Bowatenna,Power Stations,23.5,250.69,18.54,79,67.3,,134,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Bowatenna,Power Stations,23.5,251.24,20.98,89,48,169.9,134,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Bowatenna,Power Stations,23.5,251.33,21.4,91,98.2,113.27,134,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Castlereigh,Power Stations,48.3,1092.75,39.81,82,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Castlereigh,Power Stations,48.3,1092.62,39.44,82,14.5,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Castlereigh,Power Stations,48.3,1092.21,38.28,79,,,,mahaweli_daily_2026-09-11.pdf
@@ -251,6 +253,7 @@
 2026-12-03,2026-12-03,Castlereigh,Power Stations,48.3,1095,46.15,96,48,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Castlereigh,Power Stations,48.3,1095.08,46.38,96,33.8,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Castlereigh,Power Stations,48.3,1095.12,46.49,96,32,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Castlereigh,Power Stations,48.3,1094.97,46.07,95,13,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Chandrikawewa,Mahaweli System,27.71,59.19,19.62,71,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Chandrikawewa,Mahaweli System,27.71,59,18.9,68,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Chandrikawewa,Mahaweli System,27.71,58.68,17.71,64,,,,mahaweli_daily_2026-09-11.pdf
@@ -310,6 +313,7 @@
 2026-12-03,2026-12-03,Chandrikawewa,Mahaweli System,27.71,61.11,27.54,99,11.5,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Chandrikawewa,Mahaweli System,27.71,61.17,27.8,100,4.8,1.29,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Chandrikawewa,Mahaweli System,27.71,61.06,27.32,99,6.3,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Chandrikawewa,Mahaweli System,27.71,61.17,27.8,100,16.6,1.29,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-07,Dambarawa,Irrigation System,15.94,100.64,11.47,72,,,610,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Dambarawa,Irrigation System,15.94,100.64,11.47,72,,,610,mahaweli_daily_2026-09-09.pdf
 2026-09-14,2026-09-11,Dambarawa,Irrigation System,15.94,100.64,11.47,72,,,610,mahaweli_daily_2026-09-14.pdf
@@ -354,6 +358,7 @@
 2026-12-02,2026-12-02,Dambarawa,Irrigation System,15.94,100.29,10.44,65,,,610,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Dambarawa,Irrigation System,15.94,100.39,10.73,67,,,610,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Dambarawa,Irrigation System,15.94,101.41,13.88,87,,,610,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Dambarawa,Irrigation System,15.94,101.59,14.49,91,,5.41,610,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Dambuluoya,Mini Hydro,11.7,161.83,10.52,90,,,2300,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Dambuluoya,Mini Hydro,11.7,161.82,10.47,89,,,2300,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Dambuluoya,Mini Hydro,11.7,161.68,9.98,85,,,2300,mahaweli_daily_2026-09-11.pdf
@@ -414,6 +419,7 @@
 2026-12-03,2026-12-03,Dambuluoya,Mini Hydro,11.7,162.05,11.33,97,18,,2300,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Dambuluoya,Mini Hydro,11.7,161.97,11.04,94,42,,2300,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Dambuluoya,Mini Hydro,11.7,161.82,10.47,89,50,,2300,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Dambuluoya,Mini Hydro,11.7,161.76,10.24,88,115,,2300,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Dayaraba,Power Stations,0.92,970.2,0.56,61,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Dayaraba,Power Stations,0.92,970.7,0.58,63,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Dayaraba,Power Stations,0.92,965.9,0.36,39,,,,mahaweli_daily_2026-09-11.pdf
@@ -468,6 +474,7 @@
 2026-12-03,2026-12-03,Dayaraba,Power Stations,0.92,971.05,0.6,66,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Dayaraba,Power Stations,0.92,970.15,0.55,60,,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Dayaraba,Power Stations,0.92,976.35,0.96,104,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Dayaraba,Power Stations,0.92,976.2,0.94,103,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-23,2026-08-24,Diyabana,Mahaweli System,1.2,106,0.18,15,,,324,mahaweli_daily_2026-09-23.pdf
 2026-09-24,2026-09-24,Diyabana,Mahaweli System,1.2,106.25,0.24,20,,,324,mahaweli_daily_2026-09-24.pdf
 2026-09-25,2026-09-25,Diyabana,Mahaweli System,1.2,106.5,0.31,26,,,324,mahaweli_daily_2026-09-25.pdf
@@ -518,6 +525,7 @@
 2026-12-03,2026-12-03,Diyabana,Mahaweli System,1.2,108.23,1.14,95,,,324,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Diyabana,Mahaweli System,1.2,108.2,1.12,94,,,324,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Diyabana,Mahaweli System,1.2,107.95,0.97,80,,,324,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Diyabana,Mahaweli System,1.2,107.8,0.88,73,,,324,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,Giritale,Irrigation System,26.8,87.28,10.52,39,,,3500,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Giritale,Irrigation System,26.8,86.97,9.82,37,,,3500,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-14,Giritale,Irrigation System,26.8,86.97,9.82,37,84,,3500,mahaweli_daily_2026-09-14.pdf
@@ -572,6 +580,7 @@
 2026-12-03,2026-12-03,Giritale,Irrigation System,26.8,89.11,15.12,56,19.5,,3500,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Giritale,Irrigation System,26.8,89.41,15.95,60,45.7,,3500,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Giritale,Irrigation System,26.8,90.02,17.65,66,52.3,,3500,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Giritale,Irrigation System,26.8,90.63,19.42,72,90.6,,3500,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-04,Hadapanagala,Irrigation System,20.5,22.96,13.49,66,,,1173,mahaweli_daily_2026-09-09.pdf
 2026-09-14,2026-09-09,Hadapanagala,Irrigation System,20.5,22.58,13.01,63,,,1173,mahaweli_daily_2026-09-14.pdf
 2026-09-15,2026-09-11,Hadapanagala,Irrigation System,20.5,22.33,12.69,62,,,1173,mahaweli_daily_2026-09-15.pdf
@@ -604,7 +613,7 @@
 2026-11-27,2026-11-20,Hadapanagala,Irrigation System,20.5,18.58,7.74,38,,,1173,mahaweli_daily_2026-11-27.pdf
 2026-12-02,2026-11-27,Hadapanagala,Irrigation System,20.5,17.92,7.07,34,,,1173,mahaweli_daily_2026-12-02.pdf
 2026-12-03,2026-12-02,Hadapanagala,Irrigation System,20.5,17.83,7.01,34,,,1173,mahaweli_daily_2026-12-03.pdf
-2026-12-07,2026-12-03,Hadapanagala,Irrigation System,20.5,17.75,6.97,34,,,1173,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-03,Hadapanagala,Irrigation System,20.5,17.75,6.97,34,,,1173,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Hepolaoya,Mahaweli System,12.6,107.8,5.68,45,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Hepolaoya,Mahaweli System,12.6,109.2,8.38,66,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Hepolaoya,Mahaweli System,12.6,109.8,9.74,77,,,,mahaweli_daily_2026-09-11.pdf
@@ -663,6 +672,7 @@
 2026-12-03,2026-12-03,Hepolaoya,Mahaweli System,12.6,111.06,13.04,103,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Hepolaoya,Mahaweli System,12.6,111.06,13.04,103,,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Hepolaoya,Mahaweli System,12.6,111.13,13.24,105,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Hepolaoya,Mahaweli System,12.6,111.13,13.24,105,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Huruluwewa,Irrigation System,67.8,127.54,17.88,26,,,4300,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Huruluwewa,Irrigation System,67.8,127.54,17.88,26,,,4300,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Huruluwewa,Irrigation System,67.8,127.52,17.78,26,,,4300,mahaweli_daily_2026-09-11.pdf
@@ -720,6 +730,7 @@
 2026-12-03,2026-12-03,Huruluwewa,Irrigation System,67.8,128.98,28.43,42,41.3,,4300,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Huruluwewa,Irrigation System,67.8,129.09,29.33,43,12.7,,4300,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Huruluwewa,Irrigation System,67.8,129.99,37.8,56,33.5,,4300,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Huruluwewa,Irrigation System,67.8,130.98,49.13,72,166.5,,4300,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Kalawewa,Mahaweli System,104,124.51,17.74,17,,,25365,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Kalawewa,Mahaweli System,104,124.51,17.68,17,,,25365,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kalawewa,Mahaweli System,104,124.36,16.12,15,,,25365,mahaweli_daily_2026-09-11.pdf
@@ -780,6 +791,7 @@
 2026-12-03,2026-12-03,Kalawewa,Mahaweli System,104,129.22,103.82,100,10,,25365,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kalawewa,Mahaweli System,104,129.32,106.3,102,30,34.14,25365,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Kalawewa,Mahaweli System,104,129.5,110.81,107,15,355.12,25365,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Kalawewa,Mahaweli System,104,129.69,115.49,111,90,540.29,25365,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Kaluganga,Mahaweli System,248,193.88,132.39,53,,,1080,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Kaluganga,Mahaweli System,248,193.87,132.33,53,,,1080,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kaluganga,Mahaweli System,248,193.82,132.02,53,,,1080,mahaweli_daily_2026-09-11.pdf
@@ -840,6 +852,7 @@
 2026-12-03,2026-12-03,Kaluganga,Mahaweli System,248,198.22,160.15,65,69,,1278,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kaluganga,Mahaweli System,248,198.86,164.46,66,82.5,,1278,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Kaluganga,Mahaweli System,248,202.7,191.53,77,160,,1278,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Kaluganga,Mahaweli System,248,204.72,206.65,83,162.5,,1278,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Kandalama,Mahaweli System,33.8,173.13,16.23,48,,,4500,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Kandalama,Mahaweli System,33.8,173.13,16.23,48,,,4500,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kandalama,Mahaweli System,33.8,173.13,16.23,48,,,4500,mahaweli_daily_2026-09-11.pdf
@@ -900,6 +913,7 @@
 2026-12-03,2026-12-03,Kandalama,Mahaweli System,33.8,175.72,30.6,91,48.3,,4500,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kandalama,Mahaweli System,33.8,176.21,33.82,100,76.4,,4500,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Kandalama,Mahaweli System,33.8,176.51,35.91,106,66.8,25,4500,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Kandalama,Mahaweli System,33.8,176.69,37.18,110,99.5,38.02,4500,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Kantale,Irrigation System,140.6,53.85,40.84,29,,,11896,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Kantale,Irrigation System,140.6,53.84,40.68,29,,,11896,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kantale,Irrigation System,140.6,53.82,40.44,29,,,11896,mahaweli_daily_2026-09-11.pdf
@@ -952,6 +966,7 @@
 2026-12-03,2026-12-03,Kantale,Irrigation System,140.6,56.59,81.32,58,90,,11896,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kantale,Irrigation System,140.6,56.64,82.08,58,15.5,,11896,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Kantale,Irrigation System,140.6,57.44,96.07,68,85.1,,11896,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Kantale,Irrigation System,140.6,58.56,118.25,84,175.4,,11896,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,Kaudulla,Irrigation System,128.3,67.28,27.53,21,,,10642,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kaudulla,Irrigation System,128.3,67.25,27.28,21,,,10642,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-14,Kaudulla,Irrigation System,128.3,67.37,28.41,22,7,,10642,mahaweli_daily_2026-09-14.pdf
@@ -1001,7 +1016,7 @@
 2026-12-02,2026-12-01,Kaudulla,Irrigation System,128.3,69.78,59.34,46,,,10642,mahaweli_daily_2026-12-02.pdf
 2026-12-03,2026-12-03,Kaudulla,Irrigation System,128.3,69.8,59.74,47,25.4,,10642,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kaudulla,Irrigation System,128.3,69.85,60.55,47,19.6,,10642,mahaweli_daily_2026-12-04.pdf
-2026-12-07,2026-12-07,Kaudulla,Irrigation System,128.3,70.97,80.1,62,67,,10642,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-07,Kaudulla,Irrigation System,128.3,70.97,80.1,62,67,,10642,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Kotmale,Power Stations,170.9,687.42,89.24,52,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Kotmale,Power Stations,170.9,687.15,88.08,52,0.5,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Kotmale,Power Stations,170.9,686.5,85.31,50,1.2,,,mahaweli_daily_2026-09-11.pdf
@@ -1061,6 +1076,7 @@
 2026-12-03,2026-12-03,Kotmale,Power Stations,170.9,696.55,134.27,79,17.6,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Kotmale,Power Stations,170.9,696.47,133.83,78,3.8,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Kotmale,Power Stations,170.9,697.09,137.28,80,39.5,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Kotmale,Power Stations,170.9,697.82,141.41,83,10.6,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Loggaloya,Mahaweli System,48,110.35,40.82,85,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Loggaloya,Mahaweli System,48,109.83,38.38,80,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Loggaloya,Mahaweli System,48,109.8,38.24,80,,,,mahaweli_daily_2026-09-11.pdf
@@ -1119,6 +1135,7 @@
 2026-12-03,2026-12-03,Loggaloya,Mahaweli System,48,111.73,47.72,99,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Loggaloya,Mahaweli System,48,111.74,47.78,100,,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Loggaloya,Mahaweli System,48,111.77,47.93,100,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Loggaloya,Mahaweli System,48,111.72,47.67,99,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-14,2026-09-06,Lunugamwehera,Irrigation System,226.9,54.5,128.81,57,,,10728,mahaweli_daily_2026-09-14.pdf
 2026-09-15,2026-09-13,Lunugamwehera,Irrigation System,226.9,54.16,121.85,54,,,10728,mahaweli_daily_2026-09-15.pdf
 2026-09-21,2026-09-15,Lunugamwehera,Irrigation System,226.9,54.16,121.85,54,1.2,,10728,mahaweli_daily_2026-09-21.pdf
@@ -1150,7 +1167,7 @@
 2026-11-27,2026-11-26,Lunugamwehera,Irrigation System,226.9,57.36,200.56,88,,16.31,10728,mahaweli_daily_2026-11-27.pdf
 2026-11-30,2026-11-29,Lunugamwehera,Irrigation System,226.9,57.82,214.3,94,,50.46,10728,mahaweli_daily_2026-11-30.pdf
 2026-12-04,2026-11-30,Lunugamwehera,Irrigation System,226.9,57.82,214.3,94,,50.46,10728,mahaweli_daily_2026-12-04.pdf
-2026-12-07,2026-12-04,Lunugamwehera,Irrigation System,226.9,57.49,204.16,90,9.7,32.85,10728,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-04,Lunugamwehera,Irrigation System,226.9,57.49,204.16,90,9.7,32.85,10728,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Maduruoya,Mini Hydro,596.6,85.79,150.04,25,,,23424,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Maduruoya,Mini Hydro,596.6,85.77,149.52,25,,,23424,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Maduruoya,Mini Hydro,596.6,85.73,148.5,25,,,23424,mahaweli_daily_2026-09-11.pdf
@@ -1210,6 +1227,7 @@
 2026-12-03,2026-12-03,Maduruoya,Mini Hydro,596.6,89.5,267.09,45,18.5,,21416,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Maduruoya,Mini Hydro,596.6,89.69,274.33,46,20.4,,21416,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Maduruoya,Mini Hydro,596.6,91.2,336.48,56,138.1,,21416,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Maduruoya,Mini Hydro,596.6,91.64,356.19,60,66.9,,21416,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-07,Mapakada,Irrigation System,9.51,103.81,5.95,63,,,610,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Mapakada,Irrigation System,9.51,103.79,5.91,62,,,610,mahaweli_daily_2026-09-09.pdf
 2026-09-14,2026-09-11,Mapakada,Irrigation System,9.51,103.79,5.91,62,,,610,mahaweli_daily_2026-09-14.pdf
@@ -1254,6 +1272,7 @@
 2026-12-02,2026-12-02,Mapakada,Irrigation System,9.51,102.44,3.99,42,17.6,,610,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Mapakada,Irrigation System,9.51,102.47,4.02,42,38.5,,610,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Mapakada,Irrigation System,9.51,103.05,4.81,51,85.2,,610,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Mapakada,Irrigation System,9.51,103.2,5.02,53,44.4,,610,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,Minneriya,Irrigation System,135.7,89.37,50.84,37,,,9825,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Minneriya,Irrigation System,135.7,89.33,50.39,37,,,9825,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-14,Minneriya,Irrigation System,135.7,89.55,53.6,39,113.4,,9825,mahaweli_daily_2026-09-14.pdf
@@ -1308,6 +1327,7 @@
 2026-12-03,2026-12-03,Minneriya,Irrigation System,135.7,91.22,82.09,60,38.2,,9825,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Minneriya,Irrigation System,135.7,91.62,89.69,66,73.3,,9825,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Minneriya,Irrigation System,135.7,92.32,103.98,77,76.3,46.44,9825,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Minneriya,Irrigation System,135.7,92.9,116.68,86,119.1,,9825,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Moragahakanda,Mini Hydro,557.9,177.95,375.08,67,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Moragahakanda,Mini Hydro,557.9,178.05,377.39,68,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Moragahakanda,Mini Hydro,557.9,178.3,383.21,69,,,,mahaweli_daily_2026-09-11.pdf
@@ -1367,6 +1387,7 @@
 2026-12-03,2026-12-03,Moragahakanda,Mini Hydro,557.9,182.9,498.81,89,48.3,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Moragahakanda,Mini Hydro,557.9,183.15,505.57,91,76.4,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Moragahakanda,Mini Hydro,557.9,184.95,555.77,100,66.8,44.6,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Moragahakanda,Mini Hydro,557.9,184.95,555.77,100,99.5,468,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Moussakele,Power Stations,123.3,1165.14,105.32,85,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Moussakele,Power Stations,123.3,1165.01,104.33,85,22.3,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Moussakele,Power Stations,123.3,1164.69,101.9,83,0.3,,,mahaweli_daily_2026-09-11.pdf
@@ -1427,6 +1448,7 @@
 2026-12-03,2026-12-03,Moussakele,Power Stations,123.3,1165.35,106.94,87,39,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Moussakele,Power Stations,123.3,1165.4,107.33,87,23,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Moussakele,Power Stations,123.3,1165.54,108.41,88,26.5,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Moussakele,Power Stations,123.3,1165.59,108.8,88,12,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-07,NDK,Mahaweli System,19.6,67.92,3.67,19,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,NDK,Mahaweli System,19.6,67.91,3.66,19,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,NDK,Mahaweli System,19.6,67.89,3.63,19,,,,mahaweli_daily_2026-09-11.pdf
@@ -1461,7 +1483,7 @@
 2026-12-01,2026-11-30,NDK,Mahaweli System,19.6,70.24,7.62,39,,,,mahaweli_daily_2026-12-01.pdf
 2026-12-03,2026-12-02,NDK,Mahaweli System,19.6,70.3,7.75,40,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,NDK,Mahaweli System,19.6,70.59,8.37,43,,,,mahaweli_daily_2026-12-04.pdf
-2026-12-07,2026-12-07,NDK,Mahaweli System,19.6,72.48,13.12,67,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-07,NDK,Mahaweli System,19.6,72.48,13.12,67,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Nachchaduwa,Irrigation System,55.7,98.96,20.52,37,,,2970,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Nachchaduwa,Irrigation System,55.7,98.96,20.52,37,,,2970,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Nachchaduwa,Irrigation System,55.7,98.93,20.26,36,,,2970,mahaweli_daily_2026-09-11.pdf
@@ -1515,6 +1537,7 @@
 2026-12-02,2026-12-02,Nachchaduwa,Irrigation System,55.7,100.81,42.47,76,1.4,,2970,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Nachchaduwa,Irrigation System,55.7,100.84,42.82,77,24.7,,2970,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Nachchaduwa,Irrigation System,55.7,101.7,56.77,102,4.7,2.49,2970,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Nachchaduwa,Irrigation System,55.7,102.03,62.74,113,56.5,51.08,2970,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Nuwarawewa,Irrigation System,44.5,85.7,27.08,61,,,1050,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Nuwarawewa,Irrigation System,44.5,85.69,26.97,61,,,1050,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Nuwarawewa,Irrigation System,44.5,85.66,26.73,60,,,1050,mahaweli_daily_2026-09-11.pdf
@@ -1565,6 +1588,7 @@
 2026-12-02,2026-12-02,Nuwarawewa,Irrigation System,44.5,87.35,43.84,99,,,1159,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Nuwarawewa,Irrigation System,44.5,87.35,43.84,99,,,1159,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Nuwarawewa,Irrigation System,44.5,87.4,44.42,100,,3.74,1159,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Nuwarawewa,Irrigation System,44.5,87.4,44.42,100,,36.3,1159,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,PSS,Irrigation System,144.3,56.87,83.55,58,,,10365,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,PSS,Irrigation System,144.3,56.87,83.55,58,,,10365,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-14,PSS,Irrigation System,144.3,56.89,83.84,58,,,10365,mahaweli_daily_2026-09-14.pdf
@@ -1616,6 +1640,7 @@
 2026-12-02,2026-12-02,PSS,Irrigation System,144.3,57.3,92.12,64,30,,10365,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,PSS,Irrigation System,144.3,57.41,94.35,65,14,,10365,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,PSS,Irrigation System,144.3,58.37,115.76,80,95,,10365,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,PSS,Irrigation System,144.3,58.67,123.08,85,109,,10365,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Polgolla,Power Stations,4.11,440.38,3.67,89,,49.55,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Polgolla,Power Stations,4.11,440.64,3.94,96,,42.47,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Polgolla,Power Stations,4.11,440.32,3.61,88,,,,mahaweli_daily_2026-09-11.pdf
@@ -1675,6 +1700,7 @@
 2026-12-03,2026-12-03,Polgolla,Power Stations,4.11,440.11,3.41,83,16.7,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Polgolla,Power Stations,4.11,440.47,3.77,92,7.5,45.64,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Polgolla,Power Stations,4.11,440.74,4.04,98,100.5,243.41,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Polgolla,Power Stations,4.11,440.39,3.68,90,40.8,152.12,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Puhulpola,Mahaweli System,0.63,985.55,0.59,93,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Puhulpola,Mahaweli System,0.63,985.25,0.56,89,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Puhulpola,Mahaweli System,0.63,985.9,0.62,99,,,,mahaweli_daily_2026-09-11.pdf
@@ -1729,6 +1755,7 @@
 2026-12-03,2026-12-03,Puhulpola,Mahaweli System,0.63,986,0.63,100,,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Puhulpola,Mahaweli System,0.63,985.6,0.59,94,,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Puhulpola,Mahaweli System,0.63,986.35,0.67,106,,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Puhulpola,Mahaweli System,0.63,986,0.63,100,,,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Rajanganaya,Irrigation System,100.7,67.28,85.39,85,,,7214,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Rajanganaya,Irrigation System,100.7,67.28,85.39,85,,,7214,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Rajanganaya,Irrigation System,100.7,67.25,84.95,84,,,7214,mahaweli_daily_2026-09-11.pdf
@@ -1786,6 +1813,7 @@
 2026-12-03,2026-12-03,Rajanganaya,Irrigation System,100.7,68.01,96.52,96,10,17.81,7214,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Rajanganaya,Irrigation System,100.7,68.04,97.01,96,5,18.01,7214,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Rajanganaya,Irrigation System,100.7,67.62,90.38,90,,383.41,7214,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Rajanganaya,Irrigation System,100.7,67.77,92.72,92,60,427.1,7214,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Randenigala,Power Stations,801.5,217.06,489.65,61,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Randenigala,Power Stations,801.5,217.25,493.17,62,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Randenigala,Power Stations,801.5,217.69,501.35,63,,,,mahaweli_daily_2026-09-11.pdf
@@ -1846,6 +1874,7 @@
 2026-12-03,2026-12-03,Randenigala,Power Stations,801.5,231.57,792.38,99,40,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Randenigala,Power Stations,801.5,231.58,792.61,99,33.2,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Randenigala,Power Stations,801.5,232.02,802.81,100,88,525.24,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Randenigala,Power Stations,801.5,231.82,798.17,100,44.1,665.4,,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Rantambe,Power Stations,7,150.42,4.52,65,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Rantambe,Power Stations,7,150.76,4.84,69,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Rantambe,Power Stations,7,150.82,4.89,70,,,,mahaweli_daily_2026-09-11.pdf
@@ -1906,6 +1935,7 @@
 2026-12-03,2026-12-03,Rantambe,Power Stations,7,151.69,5.8,83,30,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Rantambe,Power Stations,7,150.81,4.88,70,46.3,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Rantambe,Power Stations,7,151.71,5.82,83,85.3,930,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Rantambe,Power Stations,7,151.86,5.99,86,37.9,894.36,,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-08,Ridiyagama,Irrigation System,32.1,19.51,29.16,91,,,6705,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Ridiyagama,Irrigation System,32.1,19.51,29.16,91,,,6705,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-14,Ridiyagama,Irrigation System,32.1,19.48,28.93,90,,,6705,mahaweli_daily_2026-09-14.pdf
@@ -1952,6 +1982,7 @@
 2026-12-03,2026-12-02,Ridiyagama,Irrigation System,32.1,19.55,29.56,92,,,6705,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Ridiyagama,Irrigation System,32.1,19.61,29.98,93,2.7,,6705,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Ridiyagama,Irrigation System,32.1,19.66,30.38,95,,,6705,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Ridiyagama,Irrigation System,32.1,19.76,31.24,97,0.9,,6705,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Samanalawewa,Power Stations,278,437.86,118.45,43,,,915,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Samanalawewa,Power Stations,278,437.61,117.19,42,,,915,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Samanalawewa,Power Stations,278,436.84,113.34,41,,,915,mahaweli_daily_2026-09-11.pdf
@@ -2012,6 +2043,7 @@
 2026-12-03,2026-12-03,Samanalawewa,Power Stations,278,456.76,245.37,88,4,,915,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Samanalawewa,Power Stations,278,456.84,246.06,89,6.5,,915,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Samanalawewa,Power Stations,278,457.08,248.14,89,6,,915,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Samanalawewa,Power Stations,278,457.09,248.23,89,8,,915,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-07,Sorabora,Irrigation System,20.74,94.02,12.95,62,,,810,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Sorabora,Irrigation System,20.74,94.04,13.03,63,,,810,mahaweli_daily_2026-09-09.pdf
 2026-09-14,2026-09-11,Sorabora,Irrigation System,20.74,94.02,12.95,62,,,810,mahaweli_daily_2026-09-14.pdf
@@ -2056,6 +2088,7 @@
 2026-12-02,2026-12-02,Sorabora,Irrigation System,20.74,94.75,15.42,74,,,810,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Sorabora,Irrigation System,20.74,94.83,15.69,76,,2.95,810,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Sorabora,Irrigation System,20.74,95.52,18.2,88,,12.48,810,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Sorabora,Irrigation System,20.74,95.62,18.59,90,,14.54,810,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Thuruvila,Irrigation System,10.07,102.73,5.81,58,,,190,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Thuruvila,Irrigation System,10.07,102.78,5.96,59,,,190,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Thuruvila,Irrigation System,10.07,102.78,5.96,59,,,190,mahaweli_daily_2026-09-11.pdf
@@ -2108,6 +2141,7 @@
 2026-12-01,2026-11-30,Thuruvila,Irrigation System,10.07,103.47,8.13,81,,,190,mahaweli_daily_2026-12-01.pdf
 2026-12-04,2026-12-02,Thuruvila,Irrigation System,10.07,103.42,7.97,79,,,190,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Thuruvila,Irrigation System,10.07,103.49,8.23,82,,,190,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Thuruvila,Irrigation System,10.07,103.82,9.4,93,,12.71,190,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Tissawewa,Irrigation System,4.3,90.78,3.39,79,,,365,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Tissawewa,Irrigation System,4.3,90.76,3.35,78,,,365,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Tissawewa,Irrigation System,4.3,90.73,3.31,77,,,365,mahaweli_daily_2026-09-11.pdf
@@ -2157,6 +2191,7 @@
 2026-12-02,2026-12-02,Tissawewa,Irrigation System,4.3,90.88,3.57,83,,,671,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Tissawewa,Irrigation System,4.3,90.91,3.62,84,,,671,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Tissawewa,Irrigation System,4.3,90.98,3.76,87,,,671,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Tissawewa,Irrigation System,4.3,91.14,4.05,94,,,671,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Udawalawa,Mini Hydro,278.2,85.98,196.05,70,,,23256,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Udawalawa,Mini Hydro,278.2,86.02,197.13,71,,,23256,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Udawalawa,Mini Hydro,278.2,86.1,199.31,72,,,23256,mahaweli_daily_2026-09-11.pdf
@@ -2215,6 +2250,7 @@
 2026-12-03,2026-12-03,Udawalawa,Mini Hydro,278.2,88.4,269.4,97,3.7,65.33,23256,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Udawalawa,Mini Hydro,278.2,88.45,271.09,97,7.3,65.33,23256,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Udawalawa,Mini Hydro,278.2,88.46,271.43,98,9,65.33,23256,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Udawalawa,Mini Hydro,278.2,88.39,269.07,97,59,65.33,23256,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Ulhitiya,Mahaweli System,145.3,103.21,79.5,55,,,22801,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Ulhitiya,Mahaweli System,145.3,103.2,79.34,55,,,22801,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Ulhitiya,Mahaweli System,145.3,103.19,79.19,54,,,22801,mahaweli_daily_2026-09-11.pdf
@@ -2273,6 +2309,7 @@
 2026-12-03,2026-12-03,Ulhitiya,Mahaweli System,145.3,104.73,105.18,72,45.2,,22801,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Ulhitiya,Mahaweli System,145.3,104.97,109.67,75,38.1,,22801,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Ulhitiya,Mahaweli System,145.3,106.4,138.97,96,81.8,,22801,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Ulhitiya,Mahaweli System,145.3,106.53,141.86,98,50.5,120,22801,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Upper Kotmale,Power Stations,1.6,1193,1.35,84,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Upper Kotmale,Power Stations,1.6,1192.27,1.18,74,6.3,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Upper Kotmale,Power Stations,1.6,1192.09,1.15,72,,,,mahaweli_daily_2026-09-11.pdf
@@ -2333,6 +2370,7 @@
 2026-12-03,2026-12-03,Upper Kotmale,Power Stations,1.6,1193.83,1.55,97,34.7,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Upper Kotmale,Power Stations,1.6,1194,1.6,100,9.7,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Upper Kotmale,Power Stations,1.6,1194,1.6,100,39.6,,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Upper Kotmale,Power Stations,1.6,1194,1.6,100,8.8,,,mahaweli_daily_2026-12-08.pdf
 2026-09-09,2026-09-07,Vakaneri,Irrigation System,16.67,16.33,16.73,100,,0.42,4000,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Vakaneri,Irrigation System,16.67,16.3,16.63,100,,,4000,mahaweli_daily_2026-09-11.pdf
 2026-09-14,2026-09-13,Vakaneri,Irrigation System,16.67,16.3,16.63,100,,,4000,mahaweli_daily_2026-09-14.pdf
@@ -2383,6 +2421,7 @@
 2026-12-02,2026-12-02,Vakaneri,Irrigation System,16.67,15.87,14.87,89,21.9,,4850,mahaweli_daily_2026-12-02.pdf
 2026-12-04,2026-12-03,Vakaneri,Irrigation System,16.67,15.87,14.87,89,40.3,,4850,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Vakaneri,Irrigation System,16.67,15.92,15.08,90,29.4,,4850,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Vakaneri,Irrigation System,16.67,16.07,15.7,94,104.9,,4850,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Vendrason,Irrigation System,24.7,49.65,5.97,24,,,708,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Vendrason,Irrigation System,24.7,49.63,5.91,24,,,708,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Vendrason,Irrigation System,24.7,49.63,5.91,24,,,708,mahaweli_daily_2026-09-11.pdf
@@ -2435,6 +2474,7 @@
 2026-12-03,2026-12-03,Vendrason,Irrigation System,24.7,49.55,5.71,23,,,708,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Vendrason,Irrigation System,24.7,49.57,5.78,23,,,708,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Vendrason,Irrigation System,24.7,50.11,7.21,29,,,708,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Vendrason,Irrigation System,24.7,50.49,8.32,34,,,708,mahaweli_daily_2026-12-08.pdf
 2026-09-08,2026-09-08,Victoria,Power Stations,723,428.01,506.28,70,,,,mahaweli_daily_2026-09-08.pdf
 2026-09-09,2026-09-09,Victoria,Power Stations,723,427.81,502.59,70,,,,mahaweli_daily_2026-09-09.pdf
 2026-09-11,2026-09-11,Victoria,Power Stations,723,427.32,493.64,68,,,,mahaweli_daily_2026-09-11.pdf
@@ -2495,3 +2535,4 @@
 2026-12-03,2026-12-03,Victoria,Power Stations,723,437.97,719.6,100,29,,,mahaweli_daily_2026-12-03.pdf
 2026-12-04,2026-12-04,Victoria,Power Stations,723,438.04,721.32,100,34.6,,,mahaweli_daily_2026-12-04.pdf
 2026-12-07,2026-12-07,Victoria,Power Stations,723,438.12,723.28,100,65.5,727.98,,mahaweli_daily_2026-12-07.pdf
+2026-12-08,2026-12-08,Victoria,Power Stations,723,438.06,721.81,100,27.5,332.1,,mahaweli_daily_2026-12-08.pdf
