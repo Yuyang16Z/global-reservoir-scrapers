@@ -1,0 +1,354 @@
+{
+ "source": "argentina/cammesa_hidro",
+ "agency": "CAMMESA (Compañía Administradora del Mercado Mayorista Eléctrico S.A.)",
+ "started_utc": "2026-12-08T01:54:11+00:00",
+ "requested_range": [
+  "2026-10-28",
+  "2026-12-07"
+ ],
+ "http_200": 32,
+ "http_404": 9,
+ "new_raw_pages": [
+  "20261207__7228ec719115.html"
+ ],
+ "errors": [],
+ "fetch_log": [
+  {
+   "requested_date": "2026-10-28",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:12+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-10-29",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:15+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-10-30",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:17+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-10-31",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:30+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-01",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:32+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-02",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:34+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-03",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:54:36+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-04",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:55:14+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-05",
+   "http_status": 404,
+   "bytes": 0,
+   "content_sha256": "",
+   "fetched_at_utc": "2026-12-08T01:55:17+00:00",
+   "stored_as": ""
+  },
+  {
+   "requested_date": "2026-11-06",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "7deaade6bb2f",
+   "fetched_at_utc": "2026-12-08T01:55:19+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-07",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "4a5a7dd6ee62",
+   "fetched_at_utc": "2026-12-08T01:55:22+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-08",
+   "http_status": 200,
+   "bytes": 78466,
+   "content_sha256": "faee9bb4427c",
+   "fetched_at_utc": "2026-12-08T01:55:36+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-09",
+   "http_status": 200,
+   "bytes": 78468,
+   "content_sha256": "9a9cffa08ad0",
+   "fetched_at_utc": "2026-12-08T01:56:15+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-10",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "1179850e2481",
+   "fetched_at_utc": "2026-12-08T01:56:17+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-11",
+   "http_status": 200,
+   "bytes": 78468,
+   "content_sha256": "0788362c116e",
+   "fetched_at_utc": "2026-12-08T01:56:20+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-12",
+   "http_status": 200,
+   "bytes": 78467,
+   "content_sha256": "51e782989995",
+   "fetched_at_utc": "2026-12-08T01:56:59+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-13",
+   "http_status": 200,
+   "bytes": 78467,
+   "content_sha256": "cab2a2b954f0",
+   "fetched_at_utc": "2026-12-08T01:57:02+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-14",
+   "http_status": 200,
+   "bytes": 78468,
+   "content_sha256": "ef11adc1abb3",
+   "fetched_at_utc": "2026-12-08T01:57:04+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-15",
+   "http_status": 200,
+   "bytes": 78468,
+   "content_sha256": "978d3045aefa",
+   "fetched_at_utc": "2026-12-08T01:57:07+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-16",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "eb494905e35a",
+   "fetched_at_utc": "2026-12-08T01:57:09+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-17",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "39ecf4c66d09",
+   "fetched_at_utc": "2026-12-08T01:57:48+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-18",
+   "http_status": 200,
+   "bytes": 78471,
+   "content_sha256": "d4849f2d5f85",
+   "fetched_at_utc": "2026-12-08T01:57:51+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-19",
+   "http_status": 200,
+   "bytes": 78470,
+   "content_sha256": "ab64170d7d3a",
+   "fetched_at_utc": "2026-12-08T01:57:54+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-20",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "efe980728ea5",
+   "fetched_at_utc": "2026-12-08T01:58:33+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-21",
+   "http_status": 200,
+   "bytes": 78468,
+   "content_sha256": "61eea95a8cbd",
+   "fetched_at_utc": "2026-12-08T01:58:35+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-22",
+   "http_status": 200,
+   "bytes": 78465,
+   "content_sha256": "814c4e493016",
+   "fetched_at_utc": "2026-12-08T01:58:38+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-23",
+   "http_status": 200,
+   "bytes": 78464,
+   "content_sha256": "fc73fb2be605",
+   "fetched_at_utc": "2026-12-08T01:59:16+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-24",
+   "http_status": 200,
+   "bytes": 78460,
+   "content_sha256": "111ad2b18573",
+   "fetched_at_utc": "2026-12-08T01:59:19+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-25",
+   "http_status": 200,
+   "bytes": 78464,
+   "content_sha256": "6a4dfba3dc2f",
+   "fetched_at_utc": "2026-12-08T01:59:33+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-26",
+   "http_status": 200,
+   "bytes": 78463,
+   "content_sha256": "1622f12c3f7b",
+   "fetched_at_utc": "2026-12-08T01:59:55+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-27",
+   "http_status": 200,
+   "bytes": 78461,
+   "content_sha256": "fe499cee4b81",
+   "fetched_at_utc": "2026-12-08T01:59:58+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-28",
+   "http_status": 200,
+   "bytes": 78470,
+   "content_sha256": "b8a7b4f95147",
+   "fetched_at_utc": "2026-12-08T02:00:01+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-29",
+   "http_status": 200,
+   "bytes": 78470,
+   "content_sha256": "ad27ae87225f",
+   "fetched_at_utc": "2026-12-08T02:00:03+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-11-30",
+   "http_status": 200,
+   "bytes": 78469,
+   "content_sha256": "d30b68fba051",
+   "fetched_at_utc": "2026-12-08T02:00:13+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-01",
+   "http_status": 200,
+   "bytes": 78484,
+   "content_sha256": "a1baa3dbe810",
+   "fetched_at_utc": "2026-12-08T02:00:16+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-02",
+   "http_status": 200,
+   "bytes": 78483,
+   "content_sha256": "d47e56598062",
+   "fetched_at_utc": "2026-12-08T02:00:18+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-03",
+   "http_status": 200,
+   "bytes": 78486,
+   "content_sha256": "210a327afd23",
+   "fetched_at_utc": "2026-12-08T02:00:21+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-04",
+   "http_status": 200,
+   "bytes": 78493,
+   "content_sha256": "d2e1ca9c162c",
+   "fetched_at_utc": "2026-12-08T02:00:24+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-05",
+   "http_status": 200,
+   "bytes": 78484,
+   "content_sha256": "1cf8bbe6c952",
+   "fetched_at_utc": "2026-12-08T02:00:26+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-06",
+   "http_status": 200,
+   "bytes": 78484,
+   "content_sha256": "518b35aaf785",
+   "fetched_at_utc": "2026-12-08T02:00:29+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-07",
+   "http_status": 200,
+   "bytes": 78483,
+   "content_sha256": "7228ec719115",
+   "fetched_at_utc": "2026-12-08T02:01:07+00:00",
+   "stored_as": "20261207__7228ec719115.html"
+  }
+ ],
+ "raw_pages": 100,
+ "page_dates": 100,
+ "earliest_page_date": "2026-08-28",
+ "latest_page_date": "2026-12-07",
+ "reservoir_rows": 1600,
+ "river_rows": 1300,
+ "page_date_mismatches": [],
+ "finished_utc": "2026-12-08T02:01:09+00:00",
+ "status": "ok"
+}
