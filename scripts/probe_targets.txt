@@ -18,3 +18,7 @@
 #   @scraper scrapers/ghana/bui/ghana_bui_scraper.py
 #
 # Keep this list empty on main.
+https://www.vra.com/resources/facts.php grep=Lake\sLevel.{0,120}
+https://www.vra.com/ grep=Lake\sLevel.{0,120}
+https://vra.com/resources/facts.php
+@scraper scrapers/ghana/vra/ghana_vra_scraper.py
