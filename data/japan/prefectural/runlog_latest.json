@@ -1,9 +1,9 @@
 {
-  "run_at": "20261208T161557Z",
+  "run_at": "20261209T020015Z",
   "per_site": [
     {
       "prefecture": "Niigata",
-      "rows": 20,
+      "rows": 19,
       "header_found": true,
       "skipped_no_time": 0,
       "mapped_columns": {
@@ -52,7 +52,14 @@
     },
     {
       "prefecture": "Aomori",
-      "error": "fetch failed"
+      "rows": 10,
+      "header_found": true,
+      "skipped_no_time": 0,
+      "mapped_columns": {
+        "流入量": "total_inflow_m3s",
+        "全放流量": "total_outflow_m3s",
+        "貯水位": "water_level_m"
+      }
     },
     {
       "prefecture": "Oita",
@@ -85,5 +92,5 @@
       "error": "fetch failed"
     }
   ],
-  "rows": 76
+  "rows": 85
 }
