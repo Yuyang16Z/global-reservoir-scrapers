@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-12-10 23:26:33Z",
+  "source": "ghana/vra",
+  "urls": [
+    "https://www.vra.com/resources/facts.php",
+    "https://www.vra.com/"
+  ],
+  "output_dir": "/home/runner/work/global-reservoir-scrapers/global-reservoir-scrapers/data/ghana/vra",
+  "status": "error",
+  "errors": [
+    {
+      "message": "both VRA pages unavailable after retries",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/global-reservoir-scrapers/global-reservoir-scrapers/scrapers/ghana/vra/ghana_vra_scraper.py\", line 286, in main\n    raise RuntimeError(\"both VRA pages unavailable after retries\")\nRuntimeError: both VRA pages unavailable after retries\n"
+    }
+  ],
+  "page_failures": {
+    "facts": {
+      "url": "https://www.vra.com/resources/facts.php",
+      "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.vra.com', port=443): Max retries exceeded with url: /resources/facts.php (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))\"))",
+      "other_hosts": [
+        {
+          "url": "https://vra.com/resources/facts.php",
+          "http_status": 403,
+          "bytes": 561,
+          "saved_body": "facts_20261210_232633Z_refused_host2_http403.html"
+        }
+      ]
+    },
+    "home": {
+      "url": "https://www.vra.com/",
+      "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.vra.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))\"))",
+      "other_hosts": [
+        {
+          "url": "https://vra.com/",
+          "http_status": 403,
+          "bytes": 561,
+          "saved_body": "home_20261210_232633Z_refused_host2_http403.html"
+        }
+      ]
+    }
+  },
+  "unavailable_pages": [
+    "facts",
+    "home"
+  ],
+  "finished_at": "2026-12-10 23:30:36Z"
+}
