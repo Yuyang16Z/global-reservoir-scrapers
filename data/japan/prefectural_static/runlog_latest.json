@@ -1,20 +1,20 @@
 {
-  "run_at": "2026-12-11T00:02:58Z",
+  "run_at": "2026-12-11T14:58:16Z",
   "per_site": [
     {
       "site": "Fukushima",
       "rows": 10,
-      "observed_at": "2026-12-11T08:00"
+      "observed_at": "2026-12-11T23:00"
     },
     {
       "site": "JWA_ToneArakawa",
       "rows": 13,
-      "observed_at": "2026-12-10T00:00"
+      "observed_at": "2026-12-11T00:00"
     },
     {
       "site": "Yamaguchi",
       "rows": 23,
-      "observed_at": "2026-12-11T09:02"
+      "observed_at": "2026-12-11T23:58"
     },
     {
       "site": "Hyogo",
@@ -23,6 +23,6 @@
     }
   ],
   "rows": 56,
-  "appended": 33,
+  "appended": 46,
   "reference_values": 23
 }
