@@ -1,6 +1,7 @@
 {
-  "run_at": "2026-12-15T02:53:42Z",
+  "run_at": "2026-12-15T11:45:35Z",
   "dams": [
+    "四万川ダム",
     "坂本ダム",
     "塩沢ダム",
     "大仁田ダム",
@@ -8,15 +9,11 @@
     "霧積ダム"
   ],
   "timestamps": 25,
-  "first": "2026-12-14T11:00",
-  "last": "2026-12-15T11:00",
-  "parsed": 125,
-  "appended": 80,
+  "first": "2026-12-14T20:00",
+  "last": "2026-12-15T20:00",
+  "parsed": 150,
+  "appended": 70,
   "problems": [
-    "4/m4102: parsed 0 points (markup changed?)",
-    "4/m4103: parsed 0 points (markup changed?)",
-    "4/m4104: parsed 0 points (markup changed?)",
-    "4/m4110: parsed 0 points (markup changed?)",
     "5/m4102: parsed 0 points (markup changed?)",
     "5/m4103: parsed 0 points (markup changed?)",
     "5/m4104: parsed 0 points (markup changed?)",
