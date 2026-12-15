@@ -1,9 +1,9 @@
 {
-  "run_at": "20261214T144254Z",
+  "run_at": "20261215T115202Z",
   "per_site": [
     {
       "prefecture": "Niigata",
-      "rows": 20,
+      "rows": 19,
       "header_found": true,
       "skipped_no_time": 0,
       "mapped_columns": {
@@ -52,7 +52,7 @@
     },
     {
       "prefecture": "Aomori",
-      "rows": 11,
+      "rows": 10,
       "header_found": true,
       "skipped_no_time": 0,
       "mapped_columns": {
@@ -92,5 +92,5 @@
       "error": "fetch failed"
     }
   ],
-  "rows": 87
+  "rows": 85
 }
