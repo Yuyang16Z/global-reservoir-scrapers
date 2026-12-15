@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-15T11:45:35Z",
+  "run_at": "2026-12-15T16:17:48Z",
   "dams": [
     "四万川ダム",
     "坂本ダム",
@@ -9,10 +9,10 @@
     "霧積ダム"
   ],
   "timestamps": 25,
-  "first": "2026-12-14T20:00",
-  "last": "2026-12-15T20:00",
+  "first": "2026-12-15T01:00",
+  "last": "2026-12-16T01:00",
   "parsed": 150,
-  "appended": 70,
+  "appended": 30,
   "problems": [
     "5/m4102: parsed 0 points (markup changed?)",
     "5/m4103: parsed 0 points (markup changed?)",
