@@ -1,0 +1,17 @@
+{
+  "source": "burkinafaso/dgre",
+  "started_at": "2026-12-16T181939Z",
+  "sitemap": "https://dgre.gov.bf/sitemap.xml",
+  "new_files": [
+    "Note_dinformation_hydrologique_20_oct_2026_SIEM_vf.pdf"
+  ],
+  "skipped": 14,
+  "failed": [
+    "https://dgre.gov.bf/note-de-suivi-de-la-qualit%C3%A9-des-eaux/note-hydrologique-decadaire/note-dinformation-hydrologique-d%C3%A9cadaire-du-10-octobre-2026/",
+    "https://dgre.gov.bf/note-de-suivi-de-la-qualit%C3%A9-des-eaux/note-hydrologique-decadaire/note-dinformation-hydrologique-d%C3%A9cadaire-du-18-novembre-2026/",
+    "https://dgre.gov.bf/note-de-suivi-de-la-qualit%C3%A9-des-eaux/note-hydrologique-decadaire/note-dinformation-hydrologique-d%C3%A9cadaire-du-30-octobre-2026/"
+  ],
+  "status": "partial",
+  "inventory_total": 15,
+  "finished_at": "2026-12-16T182054Z"
+}
