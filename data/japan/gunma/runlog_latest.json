@@ -1,22 +1,18 @@
 {
-  "run_at": "2026-12-17T19:26:05Z",
+  "run_at": "2026-12-18T01:50:35Z",
   "dams": [
     "四万川ダム",
     "坂本ダム",
     "塩沢ダム",
     "大仁田ダム",
     "桐生川ダム",
+    "道平川ダム",
     "霧積ダム"
   ],
   "timestamps": 25,
-  "first": "2026-12-17T04:00",
-  "last": "2026-12-18T04:00",
-  "parsed": 150,
-  "appended": 36,
-  "problems": [
-    "5/m4102: parsed 0 points (markup changed?)",
-    "5/m4103: parsed 0 points (markup changed?)",
-    "5/m4104: parsed 0 points (markup changed?)",
-    "5/m4110: parsed 0 points (markup changed?)"
-  ]
+  "first": "2026-12-17T10:00",
+  "last": "2026-12-18T10:00",
+  "parsed": 175,
+  "appended": 61,
+  "problems": []
 }
