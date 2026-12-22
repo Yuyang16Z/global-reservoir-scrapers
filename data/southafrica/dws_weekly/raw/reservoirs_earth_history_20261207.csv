@@ -1,0 +1,214 @@
+reading_date,slug,mirror_name,station_id,volume_mcm,fill_percentage,used,page_url,page_sha256
+2026-12-07,albasini-dam,Albasini Dam,A9R001,27.3,96.9,yes,https://reservoirs.earth/south-africa/reservoirs/albasini-dam,d932d0d68a9e6e7f4e745346dcb3b82f8b6d7d8d07f71227e1b2c8c566f9693c
+2026-12-07,albert-falls-dam,Albert Falls Dam,U2R003,246.3,86.2,yes,https://reservoirs.earth/south-africa/reservoirs/albert-falls-dam,42c5aae48160bdede3a14ff0c93b215b0d130c6b3936d83328f7f952e767523e
+2026-12-07,allemanskraal-dam,Allemanskraal Dam,C4R001,160.4,93,yes,https://reservoirs.earth/south-africa/reservoirs/allemanskraal-dam,06a0d755f6e43e989df1dc7b2f282a12d4df6bad7477a7cfc7dc03abaa50893d
+2026-12-07,armenia-dam,Armenia Dam,D2R002,12,91,yes,https://reservoirs.earth/south-africa/reservoirs/armenia-dam,3abb06bcb446ef6d2dd262589340767c5181244cba01532a1315ca4166357443
+2026-12-07,belfort-dam,Belfort Dam,T3R001,0.4,86.5,yes,https://reservoirs.earth/south-africa/reservoirs/belfort-dam,f3e909ff29ab356661447545c9b7a4647666ee9c3e7ded53bec1e1d03ef4a237
+2026-12-07,bellair-dam,Bellair Dam,J1R002,3.7,87.8,yes,https://reservoirs.earth/south-africa/reservoirs/bellair-dam,5454388bbe3cec23f7d12f15dd4d7adb061bd2f77cf21764322d6271e5bf33fc
+2026-12-07,berg-river-dam,Berg River Dam,G1R004,110.3,86.8,yes,https://reservoirs.earth/south-africa/reservoirs/berg-river-dam,0720aadd4869b602e8921de8e1201548309b0ca2870b20f9991d905d75ce5331
+2026-12-07,binfield-dam,Binfield Dam,R1R003,36.7,99.6,yes,https://reservoirs.earth/south-africa/reservoirs/binfield-dam,75c463ca4a3f7e00e2fc8b9b57b28c7701ec7d2e4fd27aa8dcd436afeeb9b146
+2026-12-07,bivane-dam,Bivane Dam,W4R002,115.7,101.4,yes,https://reservoirs.earth/south-africa/reservoirs/bivane-dam,6a7d25566a822f99fccacbeb84cf6831987d5c7d60e44330873a1a373921d23b
+2026-12-07,bloemhof-dam,Bloemhof Dam,C9R002,1088.9,87.6,yes,https://reservoirs.earth/south-africa/reservoirs/bloemhof-dam,5c261bdee8f291bff8a3635404758f28eb26109f437ed54f37d36a8549c5caca
+2026-12-07,blyderivierpoort-dam,Blyderivierpoort Dam,B6R003,54.5,100.1,yes,https://reservoirs.earth/south-africa/reservoirs/blyderivierpoort-dam,36036a1303119ab89d26d251e814afd1bef8cd125ba737bd6fee5c0883a0c0b7
+2026-12-07,boegoeberg-dam,Boegoeberg Dam,D7R001,28.8,122,yes,https://reservoirs.earth/south-africa/reservoirs/boegoeberg-dam,0db2f89d8f0abea2431b528d46171126e52860a5db0e7ed2820960c7f6282dff
+2026-12-07,boesmanskrantz-dam,Boesmanskrantz Dam,S3R005,3.4,69.6,yes,https://reservoirs.earth/south-africa/reservoirs/boesmanskrantz-dam,94a0d094ecde8f027a99e7a3234729f3b0dabf170a259ef3ff84ec055d5648ae
+2026-12-07,boskop-dam,Boskop Dam,C2R001,20.5,102.5,yes,https://reservoirs.earth/south-africa/reservoirs/boskop-dam,56a4f6ac3b65265e66e43e1054ece35fece367a356fa0f2ccadbc3446fab9ddf
+2026-12-07,bospoort-dam,Bospoort Dam,A2R006,16,101.2,yes,https://reservoirs.earth/south-africa/reservoirs/bospoort-dam,69a65d8611525a11f14745ccb6559ed00d68293564293c2c3a89efa1e845d9b8
+2026-12-07,brandvlei-dam,Brandvlei Dam,H1R001,174.2,60.9,yes,https://reservoirs.earth/south-africa/reservoirs/brandvlei-dam,43c1757d496f814d4018897ebc2acd259e228f918dbf211fdad1a321fc10bb22
+2026-12-07,bridle-drift-dam,Bridle Drift Dam,R2R003,95.9,97.9,yes,https://reservoirs.earth/south-africa/reservoirs/bridle-drift-dam,a13f94f13d919b0b9ef6af3a0818269afa064b74c59f6af00be04e9997f4eac9
+2026-12-07,bronkhorstspruit-dam,Bronkhorstspruit Dam,B2R001,58,101.8,yes,https://reservoirs.earth/south-africa/reservoirs/bronkhorstspruit-dam,90303e1adbd7320b2ba89ffed67cbbe1455c194f9c94ef11e2a33db2f6b4ac64
+2026-12-07,buffeljags-dam,Buffeljags Dam,H7R001,3.7,80.5,yes,https://reservoirs.earth/south-africa/reservoirs/buffeljags-dam,3368ec89adb0b937bf2b7a35f5cb19a986f2ea9ee248cc8400c3b372cf00c327
+2026-12-07,buffelskloof-dam,Buffelskloof Dam,B4R004,5.2,100.1,yes,https://reservoirs.earth/south-africa/reservoirs/buffelskloof-dam,cc94523bddb66062511f5b452e245b5df584ed87a9a8408ac26ee8c2afec3636
+2026-12-07,buffelspoort-dam,Buffelspoort Dam,A2R005,10.2,100.3,yes,https://reservoirs.earth/south-africa/reservoirs/buffelspoort-dam,125a683bd18aee70107d0e0d25e203201c61e297f03b4bafd4b1b74c84ca3f94
+2026-12-07,bulshoek-dam,Bulshoek Dam,E1R001,3.1,64.1,yes,https://reservoirs.earth/south-africa/reservoirs/bulshoek-dam,99a45efa175179b82797a7e86881d606247e681481cab3bd03e349b1da771b62
+2026-12-07,calitzdorp-dam,Calitzdorp Dam,J2R001,4.6,95.8,yes,https://reservoirs.earth/south-africa/reservoirs/calitzdorp-dam,bf6fe1b9da7f83e7325614dc2e518497a3c953ab00c24d68a25ad69a3a0ccf5c
+2026-12-07,cata-dam,Cata Dam,R1R002,11.7,96.7,yes,https://reservoirs.earth/south-africa/reservoirs/cata-dam,7c6be02e36e3ef360350f8061ac5705c9572a67cd99989851ea66801a1a32a46
+2026-12-07,ceres-dam,Ceres Dam,H1R003,18.1,104.8,yes,https://reservoirs.earth/south-africa/reservoirs/ceres-dam,243f8a66913595312f4fb6402915dc9e4dc1bfcbe3d3121c514c02335acbb1a8
+2026-12-07,clanwilliam-dam,Clanwilliam Dam,E1R002,91.1,74.4,yes,https://reservoirs.earth/south-africa/reservoirs/clanwilliam-dam,85908fd0cb10547ac6ee08d9af099f592c899bda91413b1f4035cc1072b4baf4
+2026-12-07,corana-dam,Corana Dam,T2R003,0.7,97.9,yes,https://reservoirs.earth/south-africa/reservoirs/corana-dam,dab73ea9d2d5cfcf7391de4771ef7a4b45bc78690e6924089ab1d9f495344481
+2026-12-07,craigie-burn-dam,Craigie Burn Dam,V2R001,22.6,100.5,yes,https://reservoirs.earth/south-africa/reservoirs/craigie-burn-dam,8d2d957190b5e25fc297cf7315e0702ebef48d9a4a5c144082491c7db2a703df
+2026-12-07,da-gama-dam,Da Gama Dam,X3R001,13,96,yes,https://reservoirs.earth/south-africa/reservoirs/da-gama-dam,553e862b3aa191621bc1eeb6acdf7f79dc791065f1b5cf93bd1fdb8e2065e360
+2026-12-07,dap-naude-dam,Dap Naude Dam,B8R006,1.6,80.2,yes,https://reservoirs.earth/south-africa/reservoirs/dap-naude-dam,22c075be20cf196fff78adf2ae453062f4892b9bb3a00676802f498183aa4790
+2026-12-07,darlington-dam,Darlington Dam,N2R001,79.5,44.2,yes,https://reservoirs.earth/south-africa/reservoirs/darlington-dam,29d7d74f5ea22757f9317e39e2220c0f80d549c6850c0f1994bdd798c8edf68e
+2026-12-07,de-bos-dam,De Bos Dam,G4R010,5.1,88.8,yes,https://reservoirs.earth/south-africa/reservoirs/de-bos-dam,4bd9762a6fbc01652325b6ee0d26f5f2bc5ae3f58bd96ad03912206aef124de3
+2026-12-07,de-hoop-dam,De Hoop Dam,B4R007,349.7,100.3,yes,https://reservoirs.earth/south-africa/reservoirs/de-hoop-dam,e4325c87b55a02fc809bdc889c3a041bd8cc30e433f71d0abb6d95656f5e3934
+2026-12-07,de-mistkraal-dam,De Mistkraal Dam,Q8R001,1.9,92.2,yes,https://reservoirs.earth/south-africa/reservoirs/de-mistkraal-dam,aa3c0a58d07f7f1e39c28e478c51a6f0f60c20da15774cda18595ea34e18c7b3
+2026-12-07,debe-dam,Debe Dam,R1R005,5.8,92.1,yes,https://reservoirs.earth/south-africa/reservoirs/debe-dam,0beeb2699e824a222101d58d396b4b25b830e018aaa98aa5e8f369ed6a044174
+2026-12-07,disaneng-dam,Disaneng Dam,D4R003,13.9,98.5,yes,https://reservoirs.earth/south-africa/reservoirs/disaneng-dam,96386226f84be60dc06163d4309cd739d647b643a17962c52c5b3a3bccd6a185
+2026-12-07,doorndraai-dam,Doorndraai Dam,A6R001,43.8,97.3,yes,https://reservoirs.earth/south-africa/reservoirs/doorndraai-dam,ab36fe538e90c895bb70de30597c90158596f3238a426f7f328e8a757522bd83
+2026-12-07,doornrivier-dam,Doornrivier Dam,S2R002,16.8,98,yes,https://reservoirs.earth/south-africa/reservoirs/doornrivier-dam,de7288525312f8aa2b28a8e13fa19c3954ed9095ec52a07dedf1589c1fae7576
+2026-12-07,douglas-weir-dam,Douglas Weir Dam,C9R003,20.3,124.6,yes,https://reservoirs.earth/south-africa/reservoirs/douglas-weir-dam,3c9918f78e32ef8c9c9b981055d288f2ec3b40b336b00f7e49abb141e930d140
+2026-12-07,driekoppies-dam,Driekoppies Dam,X1R004,245,97.6,yes,https://reservoirs.earth/south-africa/reservoirs/driekoppies-dam,8348fcbb747b1907965a6d78054e6d1ee6b107edfc375b9e522d265d4f698550
+2026-12-07,driel-barrage-dam,Driel Barrage Dam,V1R002,7.4,84.8,yes,https://reservoirs.earth/south-africa/reservoirs/driel-barrage-dam,90a87eaabb2a4993a49963b96d5214ec48e793968ce36e716a4fe1f91816f278
+2026-12-07,duiwenhoks-dam,Duiwenhoks Dam,H8R001,5.6,91.1,yes,https://reservoirs.earth/south-africa/reservoirs/duiwenhoks-dam,02055a17ab394c682cccc1c865881405be81eaba22cf5d46134069700eeeba62
+2026-12-07,ebenezer-dam,Ebenezer Dam,B8R001,68.6,99.1,yes,https://reservoirs.earth/south-africa/reservoirs/ebenezer-dam,b82de0b9a7d742aa4eed2dd0f2e3a08c03c932409928d6d4e648279a5cbb9d15
+2026-12-07,egmont-dam,Egmont Dam,D2R001,8,88.2,yes,https://reservoirs.earth/south-africa/reservoirs/egmont-dam,e2f29ab5f6fb68213c79fa77b708cded94b5af4c9cc69b4b49cd38603489d107
+2026-12-07,eikenhof-dam,Eikenhof Dam,G4R002,24.3,84.2,yes,https://reservoirs.earth/south-africa/reservoirs/eikenhof-dam,aa44fd1a8d4b4d9513fb0e8a40a93e6a9714ad0208ec79ac0d338f94940ea719
+2026-12-07,elandsdrift-dam,Elandsdrift Dam,Q5R001,1.5,43.2,yes,https://reservoirs.earth/south-africa/reservoirs/elandsdrift-dam,5406d8024ebfb89506ceea0a707ae7f2ad52edbb6434c26c355d9c37ccadb36e
+2026-12-07,elandskloof-dam,Elandskloof Dam,H6R002,9.1,83,yes,https://reservoirs.earth/south-africa/reservoirs/elandskloof-dam,e776a77f93d57e734aeefec3293623fb5718bd587e6b488945a10e58c8b99919
+2026-12-07,erfenis-dam,Erfenis Dam,C4R002,204.8,95.8,yes,https://reservoirs.earth/south-africa/reservoirs/erfenis-dam,23a9f1ba2723e6bdf761fe3e72e5734b6eeeed9d6962111a6a8e85fc09a903ca
+2026-12-07,ernest-robertson-dam,Ernest Robertson Dam,K2R001,0.4,97.7,yes,https://reservoirs.earth/south-africa/reservoirs/ernest-robertson-dam,13abf43c5f61ccbc354a944157526011add45c1588fe12a33e55cde7e011345e
+2026-12-07,fika-patso-dam,Fika-Patso Dam,C8R008,22.2,75.1,yes,https://reservoirs.earth/south-africa/reservoirs/fika-patso-dam,a6115eba21b8a13a33b96c9f88e325b5b68b4d60d26ea7cf45ccb0f14a4b0ee6
+2026-12-07,flag-boshielo-dam,Flag Boshielo Dam,B5R002,191.1,103.2,yes,https://reservoirs.earth/south-africa/reservoirs/flag-boshielo-dam,38fa8dc88ce1847675f0fe9a588cacc3039375f70521594bba07d1265790a189
+2026-12-07,floriskraal-dam,Floriskraal Dam,J1R003,42.4,90.8,yes,https://reservoirs.earth/south-africa/reservoirs/floriskraal-dam,1bb0929f0ffbef7e28a8de1617bbf186ee6802ee54505d1ddb8cdeba28fbbb2c
+2026-12-07,gamka-dam,Gamka Dam,J2R004,1.7,100,yes,https://reservoirs.earth/south-africa/reservoirs/gamka-dam,f314ca4fa39d574512b5be4710987e0a95f70ed980618efd725940f59494aeb4
+2026-12-07,gamkapoort-dam,Gamkapoort Dam,J2R006,33.9,94.7,yes,https://reservoirs.earth/south-africa/reservoirs/gamkapoort-dam,256a847c361a723360f8ef251c5ea2883b58918b4dc1da8829d5e2e73350a9bc
+2026-12-07,garden-route-dam,Garden Route Dam,K3R002,11.8,94.9,yes,https://reservoirs.earth/south-africa/reservoirs/garden-route-dam,a90ec23dea2dbd862b3ff7966a903e165a37468554c8e3575df137b71319d686
+2026-12-07,gariep-dam,Gariep Dam,D3R002,4722.1,96.3,yes,https://reservoirs.earth/south-africa/reservoirs/gariep-dam,8b8331f4e2a45c2d2faf20c335b78ad65b50f95300cf0aa3c95a455f5705c5c1
+2026-12-07,glen-alpine-dam,Glen Alpine Dam,A6R002,15.8,83.4,yes,https://reservoirs.earth/south-africa/reservoirs/glen-alpine-dam,03883b5bf0cf81ac94ab2188f89e8db200cd83346c5e56f7548ee09c01f49da1
+2026-12-07,glen-melville-dam,Glen Melville Dam,Q9R002,3.8,61.6,yes,https://reservoirs.earth/south-africa/reservoirs/glen-melville-dam,d7957195ea2d13a8af8b4fad5159a9eb54946bf9ed56a7d3e3d78fc713e05068
+2026-12-07,goedertrouw-dam,Goedertrouw Dam,W1R001,280.2,93,yes,https://reservoirs.earth/south-africa/reservoirs/goedertrouw-dam,216365dd0e2f2ea60fcc8a672820fd05ee0d61d99503b248a7bbfa431bbea13a
+2026-12-07,grassridge-dam,Grassridge Dam,Q1R001,19.9,44.7,yes,https://reservoirs.earth/south-africa/reservoirs/grassridge-dam,82263dc69d97cc82b5ade2e97a48c0ff98032c272ddeb75ccac80db07df7a6d4
+2026-12-07,groendal-dam,Groendal Dam,M1R001,11.6,99.4,yes,https://reservoirs.earth/south-africa/reservoirs/groendal-dam,cef7fca40449c2cd25912ddeb6014359ef8f6c4b074ae72ccb124574e622371d
+2026-12-07,grootdraai-dam,Grootdraai Dam,C1R002,353.3,101,yes,https://reservoirs.earth/south-africa/reservoirs/grootdraai-dam,d3dc010e453ef2ff5adb6b8f73f20914283da335cf4e8e70a6f51ecfa8366ec6
+2026-12-07,groothoek-dam,Groothoek Dam,C5R005,10.4,87.1,yes,https://reservoirs.earth/south-africa/reservoirs/groothoek-dam,ef96899c318f52cecb2666749d1c1376d179728a7c31afb06ba8ada24b04fad8
+2026-12-07,gubu-dam,Gubu Dam,S6R001,8.5,100.1,yes,https://reservoirs.earth/south-africa/reservoirs/gubu-dam,cf3a76092e15faf106596ddb7e9f5d0c6e7cd4db7140989461119fd93d98ef4c
+2026-12-07,haarlem-dam,Haarlem Dam,L8R002,4.4,95.8,yes,https://reservoirs.earth/south-africa/reservoirs/haarlem-dam,3b29c602369d767b6669b63cd1fbb12c8469b732ab554c8739158ffc2a47159c
+2026-12-07,hans-merensky-dam,Hans Merensky Dam,B8R002,1.2,101.9,yes,https://reservoirs.earth/south-africa/reservoirs/hans-merensky-dam,e9a8965f7bf28d14882142113bd53318eda947d8ea44e6d6c5519e7708e2a6d2
+2026-12-07,hartbeespoort-dam,Hartbeespoort Dam,A2R001,178,95.8,yes,https://reservoirs.earth/south-africa/reservoirs/hartbeespoort-dam,99a163852aa22c965a13db5d49954b773ba863ba226643d3372de1601a330d13
+2026-12-07,hartebeestkuil-dam,Hartebeestkuil Dam,K1R001,6.7,94.4,yes,https://reservoirs.earth/south-africa/reservoirs/hartebeestkuil-dam,58673bea1a3a6aff5c2827205d9d41b04e917623ff43426d07f098b1bc8c5346
+2026-12-07,hazelmere-dam,Hazelmere Dam,U3R001,35.4,95.2,yes,https://reservoirs.earth/south-africa/reservoirs/hazelmere-dam,dbfe105a2440e51c02d941e787b57adab930cf3f0332b9a1df4f4d31b3e155dd
+2026-12-07,heyshope-dam,Heyshope Dam,W5R004,447.2,100.5,yes,https://reservoirs.earth/south-africa/reservoirs/heyshope-dam,53c0a970458af4c0b6d5d086038a3f0cadfb795c3d47d736714f64948ad6a5c7
+2026-12-07,hluhluwe-dam,Hluhluwe Dam,W3R001,25.3,97.5,yes,https://reservoirs.earth/south-africa/reservoirs/hluhluwe-dam,1d1352b2c952f6c5d41dc308c6fbd6f46240cde1b0a7806c7ff2ed8a70e3954d
+2026-12-07,houtrivier-dam,Houtrivier Dam,A7R002,5.3,80.4,yes,https://reservoirs.earth/south-africa/reservoirs/houtrivier-dam,fa6f531580ea3213bd541c30fb7e5801bfdab416212d61c6d9db1a6553548bcb
+2026-12-07,impofu-dam,Impofu Dam,K9R002,105.3,99.5,yes,https://reservoirs.earth/south-africa/reservoirs/impofu-dam,c1d30d9f6636142e69e2feea611a1d0d090cdc1362cc6f138b0da7184ec6ecf9
+2026-12-07,inanda-dam,Inanda Dam,U2R004,241.5,101.7,yes,https://reservoirs.earth/south-africa/reservoirs/inanda-dam,57a997c4ca2ed9beccc7736b4ebd8fc21de435b30b437f24458993b1fb2db7d1
+2026-12-07,inyaka-dam,Inyaka Dam,X3R002,121.7,98.4,yes,https://reservoirs.earth/south-africa/reservoirs/inyaka-dam,f6061df4def3bce295deed450f5ac8d1b4cdd2f39c050ab242253c2fdf554ca7
+2026-12-07,jericho-dam,Jericho Dam,W5R001,51.9,87.9,yes,https://reservoirs.earth/south-africa/reservoirs/jericho-dam,8428f243919f85b347eb85001fedc8841d464c0d2a29c35ff187a08fbb4bf028
+2026-12-07,johan-neser-dam,Johan Neser Dam,C2R002,5.8,101.7,yes,https://reservoirs.earth/south-africa/reservoirs/johan-neser-dam,ce3e7e30e659b584318fa9b88f2cfb1a49adf2b4b5d638d27dc8f668e55f2f2f
+2026-12-07,jozanashoek-dam,Jozanashoek Dam,D1R001,9.4,99,yes,https://reservoirs.earth/south-africa/reservoirs/jozanashoek-dam,8636b31a7e27adf36a848684d0bff269e27ea569c951083bc4d7a910d096f98f
+2026-12-07,kalkfontein-dam,Kalkfontein Dam,C5R002,304.7,93.7,yes,https://reservoirs.earth/south-africa/reservoirs/kalkfontein-dam,5905edddee62717acad576d130a81661ccba72e3fbfd3ff5b432a6b263749887
+2026-12-07,kammanassie-dam,Kammanassie Dam,J3R001,30.8,89.6,yes,https://reservoirs.earth/south-africa/reservoirs/kammanassie-dam,6238202e5d18d5964bf958f17e495b6b12446f6fb3fda1bcbde0ca521cf3d88f
+2026-12-07,karee-dam,Karee Dam,E4R001,0.9,91.8,yes,https://reservoirs.earth/south-africa/reservoirs/karee-dam,9eac2ebe1824f119e14496c025f75a9ce247697e39397242521655b27ae190f8
+2026-12-07,katrivier-dam,Katrivier Dam,Q9R001,24.9,100.2,yes,https://reservoirs.earth/south-africa/reservoirs/katrivier-dam,30f38073f3703199d0789fb86aa136d511fceced30f7c4d021ff186063058c97
+2026-12-07,keerom-dam,Keerom Dam,H4R002,8.6,88.4,yes,https://reservoirs.earth/south-africa/reservoirs/keerom-dam,fbe23c9d67840ab334a539cb6a60a4accf26d7a6d2d01c42401df6b11a0c29f2
+2026-12-07,klaserie-dam,Klaserie Dam,B7R001,5.6,100.6,yes,https://reservoirs.earth/south-africa/reservoirs/klaserie-dam,598793a97a86df09cc2d8ff75f2ce1982b7a2c741bc2f0a5ef951625f6a88c23
+2026-12-07,klein-maricopoort-dam,Klein-Maricopoort Dam,A3R002,7.3,101.5,yes,https://reservoirs.earth/south-africa/reservoirs/klein-maricopoort-dam,36fd566f2cda9da7765450bdae23eb93575f415fa4fefd6fcf426dc8fc8e1944
+2026-12-07,klerkskraal-dam,Klerkskraal Dam,C2R003,8.9,112.3,yes,https://reservoirs.earth/south-africa/reservoirs/klerkskraal-dam,74d11505fc271485561d1a20265bea452b083abba111e0a1c5da8afdaf26a5df
+2026-12-07,klipberg-dam,Klipberg Dam,H4R003,1.8,93.2,yes,https://reservoirs.earth/south-africa/reservoirs/klipberg-dam,7b0041072943d7148c93f75e9c36fc41dfe471676d0564d77147d7969564ad39
+2026-12-07,klipdrift-dam,Klipdrift Dam,C2R005,13.6,102.2,yes,https://reservoirs.earth/south-africa/reservoirs/klipdrift-dam,a7e62dfe14defa77f9679726aac3ce6f4b0ba0d93f6eff713818cdee7e5e6afe
+2026-12-07,klipfontein-dam,Klipfontein Dam,W2R001,18.1,100.2,yes,https://reservoirs.earth/south-africa/reservoirs/klipfontein-dam,c3dfe7febc367336414037e627c59149728ebdababa02d114dc6729e8548ffdb
+2026-12-07,klipheuwel-dam,Klipheuwel Dam,K1R002,0.3,7.7,yes,https://reservoirs.earth/south-africa/reservoirs/klipheuwel-dam,e1aa8cebf79d7084f6a6d4b05f4e4ab1705726339ac00af86668e6eb9763b2d5
+2026-12-07,klipkopjes-dam,Klipkopjes Dam,X2R002,11.7,99.4,yes,https://reservoirs.earth/south-africa/reservoirs/klipkopjes-dam,a1c906168d9889cc98fd5c581f4200455815dc4a2d3b6da1be54eb58394ee057
+2026-12-07,klipvoor-dam,Klipvoor Dam,A2R012,41.6,102,yes,https://reservoirs.earth/south-africa/reservoirs/klipvoor-dam,88b48fef94b02ebbe12564f1dbcc23d044bccd3021702c43bab210059f32a75c
+2026-12-07,knellpoort-dam,Knellpoort Dam,D2R006,128.9,99,yes,https://reservoirs.earth/south-africa/reservoirs/knellpoort-dam,9e760af73ae7aacc4ea1cef1bf85a5360b51af8d2ef1a15d5f43cc84a0872bcc
+2026-12-07,kommandodrift-dam,Kommandodrift Dam,Q4R002,52.5,93.8,yes,https://reservoirs.earth/south-africa/reservoirs/kommandodrift-dam,2ecd6850b0a8faa714e7402b4c332195b9e68e6f108c788c11ada60c7e9f6c62
+2026-12-07,koppies-dam,Koppies Dam,C7R001,42,99,yes,https://reservoirs.earth/south-africa/reservoirs/koppies-dam,b39f07c02e0830069f533c2e7e5d30b391177b434504a3c89c2efac5cba5d288
+2026-12-07,korentepoort-dam,Korentepoort Dam,H9R001,7.2,88.8,yes,https://reservoirs.earth/south-africa/reservoirs/korentepoort-dam,a32f64c79d090a408cd2c51a6d2502e9390235742cd2cfeabe63d63571663d71
+2026-12-07,kosterrivier-dam,Kosterrivier Dam,A2R011,12.4,99.8,yes,https://reservoirs.earth/south-africa/reservoirs/kosterrivier-dam,20baf89948c04668afd363fca4b2280435f60c286178cfdd72ccf3b11f5435cf
+2026-12-07,kouga-dam,Kouga Dam,L8R001,124.7,99,yes,https://reservoirs.earth/south-africa/reservoirs/kouga-dam,87bac4e809e74a37c6b94eb733cf7e64a5b66f271b5ac9b197ffacb0db884703
+2026-12-07,kromellenboog-dam,Kromellenboog Dam,A3R003,8.8,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/kromellenboog-dam,c027f25f59dbb563a65686a437dc1b1cac793d84325517482c2df69123fa90fc
+2026-12-07,kromrivier-dam,Kromrivier Dam,K9R001,34.9,99,yes,https://reservoirs.earth/south-africa/reservoirs/kromrivier-dam,0c989841b67cea6c0871aa7ef948c1633f60daaa0f199a08efe67cf11b66ba52
+2026-12-07,krugersdrift-dam,Krugersdrift Dam,C5R004,65.8,92,yes,https://reservoirs.earth/south-africa/reservoirs/krugersdrift-dam,2fbafd48dc5a9c83b4db97217db869a4f5e8a32bfbff2abc190d829e8576baf4
+2026-12-07,kwaggaskloof-dam,Kwaggaskloof Dam,H4R004,100.9,59.5,yes,https://reservoirs.earth/south-africa/reservoirs/kwaggaskloof-dam,5f58ee0757e0e390a2ea5c4ac3bafcc0f87f144bd150867396d6ede9d04f4d8e
+2026-12-07,kwena-dam,Kwena Dam,X2R005,156.6,98.7,yes,https://reservoirs.earth/south-africa/reservoirs/kwena-dam,c59e3b99938acad6036604e4efda0218024761dccd5b9e335fb12c98350ef2f5
+2026-12-07,laing-dam,Laing Dam,R2R001,19,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/laing-dam,10c2ecb3a349e1c4488e565a4555bbc2b00fb7a458e10675365ccf522608d5a6
+2026-12-07,lake-arthur-dam,Lake Arthur Dam,Q4R001,10.5,93.2,yes,https://reservoirs.earth/south-africa/reservoirs/lake-arthur-dam,db3d7ca977e18bcbdc14552d18e4a84fa166fa86261b392b7077e105e53c8419
+2026-12-07,lakenvallei-dam,Lakenvallei Dam,H2R002,10.4,99.5,yes,https://reservoirs.earth/south-africa/reservoirs/lakenvallei-dam,01f0f79750113a04b4a8221ac706ba576f067082575a8e0bf1482341ebb41ed4
+2026-12-07,leeugamka-dam,Leeugamka Dam,J2R002,11.8,87.7,yes,https://reservoirs.earth/south-africa/reservoirs/leeugamka-dam,73ed8f8fee143d82f780e4e19a9d398d77a431e0caf9a2d91bb8065507013484
+2026-12-07,lindleyspoort-dam,Lindleyspoort Dam,A2R007,13,91.8,yes,https://reservoirs.earth/south-africa/reservoirs/lindleyspoort-dam,e37737fa35ff29f67ee8675e4cf1fa8c0b5921bf1080c50e622299a22c8064ad
+2026-12-07,loerie-dam,Loerie Dam,L9R001,3,99.7,yes,https://reservoirs.earth/south-africa/reservoirs/loerie-dam,b47867479dbf695cd39165dec5b45210b7881ed5c3021417c69b7fca03ac6a69
+2026-12-07,longmere-dam,Longmere Dam,X2R001,3.6,86.6,yes,https://reservoirs.earth/south-africa/reservoirs/longmere-dam,91c8665dada9f1ae4ae017bbebd9a695a60916d3a432a5f1a21e555efdfaebd3
+2026-12-07,loskop-dam,Loskop Dam,B3R002,364.9,100.9,yes,https://reservoirs.earth/south-africa/reservoirs/loskop-dam,6a2325edbb020093c68e84f7b8735c07b46026a2627c8b00214442aab4ec5a92
+2026-12-07,lubisi-dam,Lubisi Dam,S2R001,114.1,100.4,yes,https://reservoirs.earth/south-africa/reservoirs/lubisi-dam,8c240019ab7ad27f3b85a934afffbbd00c0c50f2faca95802d895d5fe685854b
+2026-12-07,luphephe-dam,Luphephe Dam,A8R002,13.7,97.8,yes,https://reservoirs.earth/south-africa/reservoirs/luphephe-dam,e7e60fb1fc82bccc81f38bf13a4e2598b1926af8071647125b31e0a2c25c370c
+2026-12-07,mabeleni-dam,Mabeleni Dam,T2R002,2.1,100,yes,https://reservoirs.earth/south-africa/reservoirs/mabeleni-dam,d1ce13d23151173e86d5e7a6ac02a3f1f89c0793e6d61766889faf07b30b5911
+2026-12-07,macubeni-dam,Macubeni Dam,S1R002,1.1,99.6,yes,https://reservoirs.earth/south-africa/reservoirs/macubeni-dam,3414ffba9f6ec06c1e4b7330fb7e589f08ebf39e9831a99502368f01b0e14602
+2026-12-07,madikwe-dam,Madikwe Dam,A3R006,14.5,90.8,yes,https://reservoirs.earth/south-africa/reservoirs/madikwe-dam,2d730259bbf8fca362f0a60cce3e3085122c8745e0e4483f0ba9fa35dd993b31
+2026-12-07,magoebaskloof-dam,Magoebaskloof Dam,B8R003,4.9,100.5,yes,https://reservoirs.earth/south-africa/reservoirs/magoebaskloof-dam,689d5566c157896ae5217b78e8eddfcdb86ba7ba1f4d799784c858871820a0f7
+2026-12-07,marico-bosveld-dam,Marico-Bosveld Dam,A3R001,26.6,98.6,yes,https://reservoirs.earth/south-africa/reservoirs/marico-bosveld-dam,4b2c22ceb6424d27689b82466753455daf3db6d403f4a604d85c63c6e7e5ca8b
+2026-12-07,mearns-dam,Mearns Dam,V2R002,3.7,70.2,yes,https://reservoirs.earth/south-africa/reservoirs/mearns-dam,2dd74bdc333efd60f357f14d91aa6702f7b5bb3edb37d853faea42b956484314
+2026-12-07,metsi-matsho-dam,Metsi-Matsho Dam,C8R002,4.3,98.1,yes,https://reservoirs.earth/south-africa/reservoirs/metsi-matsho-dam,812b3e2d18e0bda656dfa78ee3103a354b34b0ce7d24301f40d03b70f17590f3
+2026-12-07,middel-letaba-dam,Middel-Letaba Dam,B8R007,158.1,91.9,yes,https://reservoirs.earth/south-africa/reservoirs/middel-letaba-dam,1f40eec0c91c2288fe89225ccbf1f8bf083164c2a0972c5135fedd5fcf7d44df
+2026-12-07,middelburg-dam,Middelburg Dam,B1R002,45.2,93.9,yes,https://reservoirs.earth/south-africa/reservoirs/middelburg-dam,07053417008bc90b8bb67c5db541bc42ed8d9c10e99e490de300c5976340cde5
+2026-12-07,middelkraal-dam,Middelkraal Dam,A2R018,0.7,100,yes,https://reservoirs.earth/south-africa/reservoirs/middelkraal-dam,25c5814600e4be0cd7e5ff20d3728d1edfee7b40b4257399e7f52cd3db352510
+2026-12-07,midmar-dam,Midmar Dam,U2R001,229.8,97.6,yes,https://reservoirs.earth/south-africa/reservoirs/midmar-dam,333abf7ddd5c9729277092ef8e940f45bdef7e709cb3402806ef92aa74c87cc0
+2026-12-07,miertjieskraal-dam,Miertjieskraal Dam,J1R004,1.1,75,yes,https://reservoirs.earth/south-africa/reservoirs/miertjieskraal-dam,6120d6451723f7f157362b76d5ae0496f773edccbe3ea04626d513f7a1639fb5
+2026-12-07,misverstand-dam,Misverstand Dam,G1R003,5.4,93.9,yes,https://reservoirs.earth/south-africa/reservoirs/misverstand-dam,7d6916b268e456905b56453609ee862cbfded73d99ca0bbea80082919924522d
+2026-12-07,mlanga-dam,Mlanga Dam,T7R001,1.5,92.8,yes,https://reservoirs.earth/south-africa/reservoirs/mlanga-dam,ece42966288bbf01c0292300dc0773e8f05c7367f27f5f0a88ff6766b849fca2
+2026-12-07,mnyameni-dam,Mnyameni Dam,R1R004,1.8,100,yes,https://reservoirs.earth/south-africa/reservoirs/mnyameni-dam,f53eaccd7d733eada2b54e2ecd9b669e51a9bf7289af10694b988aff3285fe52
+2026-12-07,modjadji-dam,Modjadji Dam,B8R011,7,97.7,yes,https://reservoirs.earth/south-africa/reservoirs/modjadji-dam,9802daf3d0db63269b692273169db61a6fccf1e6c6f2c912b5494ea158b7a683
+2026-12-07,mokolo-dam,Mokolo Dam,A4R001,146.2,100.3,yes,https://reservoirs.earth/south-africa/reservoirs/mokolo-dam,93c0176cdcffa3548fcacdaa9baf1e61b22483562307bb4a1b13509e071bfd16
+2026-12-07,molatedi-dam,Molatedi Dam,A3R004,196.8,98,yes,https://reservoirs.earth/south-africa/reservoirs/molatedi-dam,3fc70cea8420c548f26b2f7c71bedb2c19c5254d8ea54460730c727287ef31cf
+2026-12-07,morgenstond-dam,Morgenstond Dam,W5R003,99.7,99.7,yes,https://reservoirs.earth/south-africa/reservoirs/morgenstond-dam,5e6875dba028bd72b2a0b261284c03f1c10b643f4fd2f926f40f37e41b607a7a
+2026-12-07,mutshedzi-dam,Mutshedzi Dam,A8R004,2.5,105.7,yes,https://reservoirs.earth/south-africa/reservoirs/mutshedzi-dam,5db3ba37709dd6b1beb63f9c9aac0b9b6564b8e7983455f438821bb88d9cfe4c
+2026-12-07,nagle-dam,Nagle Dam,U2R002,21,90.3,yes,https://reservoirs.earth/south-africa/reservoirs/nagle-dam,3d0b6c71502c1f4291ebe808b64a27b951d86978dcbdb90d39c1d7be8d65738e
+2026-12-07,nahoon-dam,Nahoon Dam,R3R001,18.4,95.2,yes,https://reservoirs.earth/south-africa/reservoirs/nahoon-dam,5b8f3d231b36a5b1ed86a44d17c7d09e7ed04d39e7353815b6339eee5bc8eeb4
+2026-12-07,nandoni-dam,Nandoni Dam,A9R004,165.4,99.5,yes,https://reservoirs.earth/south-africa/reservoirs/nandoni-dam,d3fdd31aed7059d4fda2e7ef2cd97a35b7cc46679e714946b9b6e5b49087f678
+2026-12-07,ncora-dam,Ncora Dam,S5R001,143.7,99.2,yes,https://reservoirs.earth/south-africa/reservoirs/ncora-dam,f7a54f45c6ee0cb32ae220c430671265c5eadc7fc4909aece8fec22af7d92543
+2026-12-07,ngotwane-dam,Ngotwane Dam,A1R001,15.8,82.6,yes,https://reservoirs.earth/south-africa/reservoirs/ngotwane-dam,7f3029de6bf0caf1a3dd94d7a2a5d69262f9b041c9b7e8d84b06b53fc9e15a50
+2026-12-07,nooitgedacht-dam,Nooitgedacht Dam,X1R001,78.7,100.4,yes,https://reservoirs.earth/south-africa/reservoirs/nooitgedacht-dam,e4d64cd9c51fb3932a18fac8a1bca62f61d9bd86482d7bbadf79c4b3e672c587
+2026-12-07,nqadu-dam,Nqadu Dam,T3R004,0.8,64.5,yes,https://reservoirs.earth/south-africa/reservoirs/nqadu-dam,674ae65610b24f969dd1517f401d2783e78db8fd255bfe75a0da92ecf2fabc73
+2026-12-07,nqweba-dam,Nqweba Dam,N1R001,44.8,98.7,yes,https://reservoirs.earth/south-africa/reservoirs/nqweba-dam,eeab2a66b27cdaef357e826f6e9c3aa4c1b5c8566b9c2d81f21cf4fadbdf7fe1
+2026-12-07,nsami-dam,Nsami Dam,B8R009,17.5,79.8,yes,https://reservoirs.earth/south-africa/reservoirs/nsami-dam,81a2ea8cb217fcf3d23af1fa3c8f79cf99d0b9b58fdb3be39f0135334e116ccc
+2026-12-07,ntenetyana-dam,Ntenetyana Dam,T3R003,1.2,75.8,yes,https://reservoirs.earth/south-africa/reservoirs/ntenetyana-dam,75e65c1b952abb60cc5fdcd8a149c819b53418ae8f1566fe52721cfa263b0457
+2026-12-07,ntshingwayo-dam,Ntshingwayo Dam,V3R001,137,70.4,yes,https://reservoirs.earth/south-africa/reservoirs/ntshingwayo-dam,7424b0fb6553e4ac38415666648f1e2ce9f73abb401a6340770bdd704f915863
+2026-12-07,nuwejaars-dam,Nuwejaars Dam,P1R003,4.7,101.1,yes,https://reservoirs.earth/south-africa/reservoirs/nuwejaars-dam,bf81172fe7614b74bb951053dc4f7dc535d3a3f3ca089dd4f3220333c2132d98
+2026-12-07,nwanedzi-dam,Nwanedzi Dam,A8R003,5,97,yes,https://reservoirs.earth/south-africa/reservoirs/nwanedzi-dam,f1564dd1dbb5779352ee0f41ffc5dad8b599d5fe0c185b2853b21fc288c4d297
+2026-12-07,nzhelele-dam,Nzhelele Dam,A8R001,45.9,89.4,yes,https://reservoirs.earth/south-africa/reservoirs/nzhelele-dam,38568e72f178379e38ff7ada8118f8d56413beb57a1b854658efd9429e14117c
+2026-12-07,ohrigstad-dam,Ohrigstad Dam,B6R001,10.3,76.5,yes,https://reservoirs.earth/south-africa/reservoirs/ohrigstad-dam,d2e22d2d81433868afac5b760b2c5c5aeb61867c7462a571df5c410785457562
+2026-12-07,olifantsnek-dam,Olifantsnek Dam,A2R003,13.1,95.7,yes,https://reservoirs.earth/south-africa/reservoirs/olifantsnek-dam,6aeb8b6274e94feeca61132872ecd91de9b93e54e4980835dc5b6fc55c621f9f
+2026-12-07,oukloof-dam,Oukloof Dam,J2R003,4.2,98,yes,https://reservoirs.earth/south-africa/reservoirs/oukloof-dam,e14fce77784d68d9a906f506db3c57d4ff79895d988eb4c854e04c112f700986
+2026-12-07,oxkraal-dam,Oxkraal Dam,S3R003,14.3,94.7,yes,https://reservoirs.earth/south-africa/reservoirs/oxkraal-dam,b74f097a74e3c99305ad51d75ed794068616eae262cd307f04a75a2d946e6a43
+2026-12-07,pella-dam,Pella Dam,A3R007,1.2,58.6,yes,https://reservoirs.earth/south-africa/reservoirs/pella-dam,22a14929c919cde18620d4f7453d5ff0c4edbe710d3800b277c9c096caec9b76
+2026-12-07,pietersfontein-dam,Pietersfontein Dam,H3R002,1.8,95.9,yes,https://reservoirs.earth/south-africa/reservoirs/pietersfontein-dam,5b75f9a0fa578efd7349da2cd160f9899630d4b0371f627bfb2a39b0e0dfb529
+2026-12-07,pongolapoort-dam,Pongolapoort Dam,W4R001,1875.5,78.3,yes,https://reservoirs.earth/south-africa/reservoirs/pongolapoort-dam,8ffe04495709918a0bc4ce27d581b7ad0d9a979d6f5583e9c0ac4d8151b51c9e
+2026-12-07,poortjieskloof-dam,Poortjieskloof Dam,H3R001,9,93.1,yes,https://reservoirs.earth/south-africa/reservoirs/poortjieskloof-dam,98a1f4464ce9986f998b558457f1afde31d881d60e97efa6b949b2429a0b4d9f
+2026-12-07,potchefstroom-dam,Potchefstroom Dam,C2R004,2.1,101.9,yes,https://reservoirs.earth/south-africa/reservoirs/potchefstroom-dam,85e219f7074ff4692fc65f5dcf1de92b852fdf14214020c30181a368a997e2d1
+2026-12-07,primkop-dam,Primkop Dam,X2R004,1.5,81.1,yes,https://reservoirs.earth/south-africa/reservoirs/primkop-dam,409f5476aceb927b2101497978a922b10816f71eff366f2074807cc49a63ccc3
+2026-12-07,prinsrivier-dam,Prinsrivier Dam,J1R001,1.2,52,yes,https://reservoirs.earth/south-africa/reservoirs/prinsrivier-dam,24f05a7d7c6682483613df0dd521dc006f1edccaa2d679be824168c570e51d73
+2026-12-07,rhenosterkop-dam,Rhenosterkop Dam,B3R005,206,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/rhenosterkop-dam,44685504d3accfcc574cf04eb2e72400a66437bd811d5439fae6542b23ae9c82
+2026-12-07,rietvlei-dam,Rietvlei Dam,A2R004,12.3,100.2,yes,https://reservoirs.earth/south-africa/reservoirs/rietvlei-dam,9202947cd7e9cb9a0d43df70a28b1e26849eb823358710e3f7a451e6da872bf6
+2026-12-07,roode-els-berg-dam,Roode Els Berg Dam,H2R001,6.4,82.8,yes,https://reservoirs.earth/south-africa/reservoirs/roode-els-berg-dam,b6673ca2ae4700d7299494763187e47a39c14c17447176124df879ab9e5b856b
+2026-12-07,roodefontein-dam,Roodefontein Dam,K6R001,1.9,95.1,yes,https://reservoirs.earth/south-africa/reservoirs/roodefontein-dam,869dc80fae19d970f540320ec2b09a53d9cdec9854b8df7f668e3ed648eb621c
+2026-12-07,roodekopjes-dam,Roodekopjes Dam,A2R015,92.7,96.2,yes,https://reservoirs.earth/south-africa/reservoirs/roodekopjes-dam,73918c2ba1c112ca2e83f1845db870ad16618cbd3d9057559a3206961faf7849
+2026-12-07,roodeplaat-dam,Roodeplaat Dam,A2R009,41.4,100.5,yes,https://reservoirs.earth/south-africa/reservoirs/roodeplaat-dam,402d9eeaedb23a62d68b68f9ec73f4fd4e696e2d7aa2371e3c94516e73c37eed
+2026-12-07,rooikrans-dam,Rooikrans Dam,R2R002,4.8,99.7,yes,https://reservoirs.earth/south-africa/reservoirs/rooikrans-dam,1f87dd178c81addbd9695b959e9523507ce28eb8f39444a0d47a2af29a5907e7
+2026-12-07,rust-de-winter-dam,Rust De Winter Dam,B3R001,28.4,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/rust-de-winter-dam,7ab9141e1730eea9c77b4a5be2836660395aabe6b51a354a568aad6b128ccdd0
+2026-12-07,rustfontein-dam,Rustfontein Dam,C5R003,63.7,88.2,yes,https://reservoirs.earth/south-africa/reservoirs/rustfontein-dam,b1b9ba7241689b88fea34521fdab00f36c76f4841ea30a89f5a49e77f623f365
+2026-12-07,sandile-dam,Sandile Dam,R1R001,29.8,100.2,yes,https://reservoirs.earth/south-africa/reservoirs/sandile-dam,ab136b981d3ef65a764251bea400b24a1f0e406caf32879b34f7f74c97b1604d
+2026-12-07,saulspoort-dam,Saulspoort Dam,C8R004,14.8,98.9,yes,https://reservoirs.earth/south-africa/reservoirs/saulspoort-dam,f36202ce4a9492712d294cecfec94c1dbd40d2f1e2711aa742295e0844c4b13f
+2026-12-07,sehujwane-dam,Sehujwane Dam,A3R005,2.4,66.9,yes,https://reservoirs.earth/south-africa/reservoirs/sehujwane-dam,3ad5f991ab0ed9f3abd7ebe8fd5fed620a4d8141c019ff40eb1e87322737eb80
+2026-12-07,setumo-dam,Setumo Dam,D4R004,20.6,98.9,yes,https://reservoirs.earth/south-africa/reservoirs/setumo-dam,0d37fc319d6bddc72e98bf8390224af92c87255fa7af8f58124cffa15be2af38
+2026-12-07,spioenkop-dam,Spioenkop Dam,V1R001,271.2,100.2,yes,https://reservoirs.earth/south-africa/reservoirs/spioenkop-dam,084c8075cef3cb8a5774c814e43356b2dc5562278c14ef19e5b940eed3a135b8
+2026-12-07,spitskop-dam,Spitskop Dam,C3R002,56.3,97.3,yes,https://reservoirs.earth/south-africa/reservoirs/spitskop-dam,ff19e21a00352182d0ed56c1418fbd4ca840da97ed02ace7268f331e1c81eea0
+2026-12-07,spring-grove-dam,Spring Grove Dam,V2R003,104.5,75,yes,https://reservoirs.earth/south-africa/reservoirs/spring-grove-dam,3b3d75ec2bf7aca6d65d819260ad32c72292425993d3556852b9e58da885a2e8
+2026-12-07,steenbras-lower-dam,Steenbras-Lower Dam,G4R001,13.8,40.6,yes,https://reservoirs.earth/south-africa/reservoirs/steenbras-lower-dam,05d7fc606d5e1c77a9f104562eb53b5074af43e573bc0f85e1add98c9a4a7077
+2026-12-07,steenbras-upper-dam,Steenbras-Upper Dam,G4R007,30.9,96.8,yes,https://reservoirs.earth/south-africa/reservoirs/steenbras-upper-dam,533a55cacbff01940f1b19bf8e73d7583502f9ff320ff04aa71ba17a6180b329
+2026-12-07,sterkfontein-dam,Sterkfontein Dam,C8R003,2585.6,98.8,yes,https://reservoirs.earth/south-africa/reservoirs/sterkfontein-dam,826a1569ba94accbda48847df054d52f91469f0aafa74696708d849cbe474941
+2026-12-07,stettynskloof-dam,Stettynskloof Dam,H1R002,13.7,92.9,yes,https://reservoirs.earth/south-africa/reservoirs/stettynskloof-dam,1b4bed8b0f3ea9f2030942fca0878e4b5a1f658a35267bb17be4c4671ed53351
+2026-12-07,stompdrift-dam,Stompdrift Dam,J3R002,40.2,86.9,yes,https://reservoirs.earth/south-africa/reservoirs/stompdrift-dam,a630931832f4ffa88c66d8eeb70bf633a2eae1104f6324a90999cba73ad28c8c
+2026-12-07,swartruggens-dam,Swartruggens Dam,A2R013,0.5,100.8,yes,https://reservoirs.earth/south-africa/reservoirs/swartruggens-dam,d2d6ab08f35a8c5fe9ec1371ec8f2bde24ecf1313a0546ff8b60326cedd06289
+2026-12-07,taung-dam,Taung Dam,C3R006,60.2,98,yes,https://reservoirs.earth/south-africa/reservoirs/taung-dam,ebac759ec31593d1a653e26620c1eed23c69002143f2dee2fc41d1e1906c3338
+2026-12-07,thabina-dam,Thabina Dam,B8R012,3.3,97.7,yes,https://reservoirs.earth/south-africa/reservoirs/thabina-dam,7f28c5bceaeec44029acf70c6b5563987a40f3342b6a56714f93a1acfa187a3d
+2026-12-07,theewaterskloof-dam,Theewaterskloof Dam,H6R001,311.5,65,yes,https://reservoirs.earth/south-africa/reservoirs/theewaterskloof-dam,8ac0184862ad09c4124d0354f7b41fdf27b3ff13b02b10ffe936879ce1536df4
+2026-12-07,tierkloof-dam,Tierkloof Dam,J2R008,0,100,yes,https://reservoirs.earth/south-africa/reservoirs/tierkloof-dam,008076aff119f614255920fe6a6b943f84ce804b90f84c8adeef795ca3085504
+2026-12-07,tierpoort-dam,Tierpoort Dam,C5R001,31,91.3,yes,https://reservoirs.earth/south-africa/reservoirs/tierpoort-dam,889b7b0eb40f9d26f1b98ae2b57a40c2720fd783a60b8dbe93a115b487ad8e36
+2026-12-07,tonteldoos-dam,Tonteldoos Dam,B4R001,0.2,100.5,yes,https://reservoirs.earth/south-africa/reservoirs/tonteldoos-dam,23eb86963284f31a449b7ffd560228087a3c7ff5b764af7a5b5328b858281255
+2026-12-07,tours-dam,Tours Dam,B7R003,6,98.2,yes,https://reservoirs.earth/south-africa/reservoirs/tours-dam,2a3935231e65e498094a4af3f4bb64aa91f9f81377107bb7142f25a3e1f04c12
+2026-12-07,tsojana-dam,Tsojana Dam,S5R002,12.3,100,yes,https://reservoirs.earth/south-africa/reservoirs/tsojana-dam,bd58cccd18a8ee691a0b0668b97f7e4a5234471981aa432bd91b3bee6176b063
+2026-12-07,tzaneen-dam,Tzaneen Dam,B8R005,71.4,62.5,yes,https://reservoirs.earth/south-africa/reservoirs/tzaneen-dam,70179e45df5eadffc18764cf5eb49e0f9ffe4a4721d1315d3b5e1334fdcacb29
+2026-12-07,umtata-dam,Umtata Dam,T2R001,246.4,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/umtata-dam,e52a534771d5e1cbd7777ca40d8e9545d0233207bc24548c947aeeb79dd2fe50
+2026-12-07,vaal-dam,Vaal Dam,C1R001,2827.3,110.4,yes,https://reservoirs.earth/south-africa/reservoirs/vaal-dam,573ad9c41166da6ec386b2e066c5749b17ba3fe0d89e47e40a40767721cc42db
+2026-12-07,vaalharts-weir-dam,Vaalharts Weir Dam,C9R001,40.9,80.6,yes,https://reservoirs.earth/south-africa/reservoirs/vaalharts-weir-dam,1dd71b4803f6a07fbb00dbebd90efd891da45bc82ae9446d5433ae88b80c4cd6
+2026-12-07,vaalkop-dam,Vaalkop Dam,A2R014,42.5,82.6,yes,https://reservoirs.earth/south-africa/reservoirs/vaalkop-dam,54bbbf421b4f720cdfa0a354739ea73f500320ce935547d9ae9061917d0d3aaa
+2026-12-07,vaalrivier-barrage-dam,Vaalrivier Barrage Dam,C2R008,51.4,95.8,yes,https://reservoirs.earth/south-africa/reservoirs/vaalrivier-barrage-dam,b20ac028b78d8bcf856317a1eb69f71578f0007115257cdb8418c7da67d20a80
+2026-12-07,vanderkloof-dam,Vanderkloof Dam,D3R003,2977,94.9,yes,https://reservoirs.earth/south-africa/reservoirs/vanderkloof-dam,7574214865ef97f7ebf402b94dafdd9b7a3989f6264fe3f5ddb4a8c4967fa08d
+2026-12-07,vergelegen-dam,Vergelegen Dam,B8R004,0.3,102.3,yes,https://reservoirs.earth/south-africa/reservoirs/vergelegen-dam,d90a5594337ca6b509491bc2cb553d17b5abbfa957574efbb7d79bb648c66250
+2026-12-07,vlugkraal-dam,Vlugkraal Dam,B4R002,0.4,100.3,yes,https://reservoirs.earth/south-africa/reservoirs/vlugkraal-dam,c3413c1c8d00fa43cb7977cf35904b79b00e43c5ee7fc7b84292b27f5019571d
+2026-12-07,voelvlei-dam,Voelvlei Dam,G1R001,71.4,45,yes,https://reservoirs.earth/south-africa/reservoirs/voelvlei-dam,8bdc04341300b9ad8ae1d5b0735103ca01ad00d3436b77803e50587b0b1e74c9
+2026-12-07,vondo-dam,Vondo Dam,A9R002,29.5,96.7,yes,https://reservoirs.earth/south-africa/reservoirs/vondo-dam,d8e260ea77db8d6c7ec638b71170bd13afd2bb209ef8eca903000102730effeb
+2026-12-07,vygeboom-dam,Vygeboom Dam,X1R003,78.6,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/vygeboom-dam,0beb80c4646d6b9eca13bcaa9c3bdcb813d55c187bcdb17fc547753988fed43d
+2026-12-07,wagendrift-dam,Wagendrift Dam,V7R001,56.3,100.7,yes,https://reservoirs.earth/south-africa/reservoirs/wagendrift-dam,0a1135f5c44700c47ab562738a9bab3b71f665ac928e1738a84660109ec9731e
+2026-12-07,warmbad-dam,Warmbad Dam,A2R008,0.6,102.8,yes,https://reservoirs.earth/south-africa/reservoirs/warmbad-dam,f371009f041b18d62def2359218ec1e036e0ab7a930d3fd6c834852dbec195ec
+2026-12-07,waterdown-dam,Waterdown Dam,S3R001,37.5,100,yes,https://reservoirs.earth/south-africa/reservoirs/waterdown-dam,46659e24b18d0fb827059b2ba1fef47ff1e8022bb2976c243595d7537eddd0d7
+2026-12-07,welbedacht-dam,Welbedacht Dam,D2R004,5.2,95.1,yes,https://reservoirs.earth/south-africa/reservoirs/welbedacht-dam,27a8a163bdd910b3c5f4ad3210b186ea5297d0450658b340987f83c570abccf4
+2026-12-07,wemmershoek-dam,Wemmershoek Dam,G1R002,39.1,66.5,yes,https://reservoirs.earth/south-africa/reservoirs/wemmershoek-dam,eb3c4f20f68bcddc66d4f6a2c04d0e2f16b6c106338b1f168ab84dc586cc95b1
+2026-12-07,westoe-dam,Westoe Dam,W5R002,42.4,70.5,yes,https://reservoirs.earth/south-africa/reservoirs/westoe-dam,8f64a0f6d61fa9cc3e5ab1190a5daa2bf44dcf3ab9799a74d0e51904c610915f
+2026-12-07,witbank-dam,Witbank Dam,B1R001,102.1,98.1,yes,https://reservoirs.earth/south-africa/reservoirs/witbank-dam,5932c34dd660deeddc69ac01fe6c289e06383c2f78dd61160dca09e7b4019408
+2026-12-07,witklip-dam,Witklip Dam,X2R003,12.1,96.7,yes,https://reservoirs.earth/south-africa/reservoirs/witklip-dam,19d4a6c9859279834e8b182b25e1db13d909ba7dc166e9407b717793f098444e
+2026-12-07,wolwedans-dam,Wolwedans Dam,K2R002,23.5,95.2,yes,https://reservoirs.earth/south-africa/reservoirs/wolwedans-dam,8171e4b458e80ff092e39dcf41759cf74561e4745d976cdaefcabcf41050bf20
+2026-12-07,woodstock-dam,Woodstock Dam,V1R003,341.6,96.1,yes,https://reservoirs.earth/south-africa/reservoirs/woodstock-dam,8e8b2543861f144f457eb65e4f26a4c1c37b94b616dc8e342a2dbf35ac8b6add
+2026-12-07,wriggleswade-dam,Wriggleswade Dam,S6R002,91.6,100.1,yes,https://reservoirs.earth/south-africa/reservoirs/wriggleswade-dam,3aabc1a87106cef8735b0b68eb59411fabb6956a414edc2de10f4c56160d958e
+2026-12-07,xonxa-dam,Xonxa Dam,S1R001,116.3,99.9,yes,https://reservoirs.earth/south-africa/reservoirs/xonxa-dam,20cef5ad9b1a6d4bd08e2c9ef02d8c293af306b60489fe510a37232430c82722
+2026-12-07,zaaihoek-dam,Zaaihoek Dam,V3R003,182.6,99.1,yes,https://reservoirs.earth/south-africa/reservoirs/zaaihoek-dam,f3fda13d005e9bb1a1331b245f1abb2a50b99de7d2b5fe8b3c756e826bf8255f

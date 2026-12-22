@@ -1,0 +1,309 @@
+{
+  "ran_at_utc": "2026-12-22 13:22:13",
+  "target_date_override": null,
+  "official_pdf_probes": [
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261221.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261221.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261221.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261214.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261214.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261214.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261207.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261207.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261207.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261130.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261130.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261130.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261123.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261123.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261123.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261116.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261116.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261116.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261109.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261109.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261109.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly20261102.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly-20261102.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    },
+    {
+      "url": "https://www.dws.gov.za/drought/docs/Weekly%2020261102.pdf",
+      "result": "rejected",
+      "status_code": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 239,
+      "pdf_signature": false
+    }
+  ],
+  "status": "ok",
+  "bulletin_date": "20261214",
+  "source_type": "dws_derived_mirror",
+  "source_url": "https://reservoirs.earth/data/south-africa.json",
+  "rows": 208,
+  "stations": 208,
+  "mirror_license": "https://creativecommons.org/licenses/by/4.0/",
+  "mirror_diagnostics": {
+    "mirror_generated": "2026-12-22",
+    "mirror_temporal_coverage": "2025-10-19/2026-12-14",
+    "mirror_reservoir_count": 217,
+    "snapshot_age_days": 8,
+    "latest_date_counts": {
+      "2026-10-26": 2,
+      "2026-11-30": 1,
+      "2026-12-07": 5,
+      "2026-12-14": 208
+    },
+    "matched_rows": 208,
+    "targeted_history_backfill": false,
+    "history_lookups": 0,
+    "history_lookup_errors": [],
+    "unmatched_reservoirs": [
+      "Leeubos Dam"
+    ],
+    "missing_at_snapshot_date": [
+      "Bon Accord Dam",
+      "Elandskuil Dam",
+      "Klipdrift Dam",
+      "Klipkopjes Dam",
+      "Lake Arthur Dam",
+      "Longmere Dam",
+      "Primkop Dam",
+      "Rietspruit Dam"
+    ],
+    "duplicate_matches": [],
+    "duplicate_entries": []
+  },
+  "snapshot_path": "data/southafrica/dws_weekly/timeseries/southafrica_dws_weekly_20261214.csv",
+  "history_catch_up": {
+    "sentinels": [
+      "theewaterskloof-dam",
+      "umtata-dam",
+      "de-hoop-dam",
+      "molatedi-dam",
+      "heyshope-dam",
+      "gariep-dam"
+    ],
+    "sentinel_dates": [
+      "2025-10-19",
+      "2025-11-02",
+      "2025-11-16",
+      "2025-11-30",
+      "2025-12-14",
+      "2026-05-31",
+      "2026-06-03",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-16",
+      "2026-06-22",
+      "2026-06-29",
+      "2026-07-06",
+      "2026-07-27",
+      "2026-08-03",
+      "2026-08-10",
+      "2026-08-17",
+      "2026-08-24",
+      "2026-08-31",
+      "2026-09-21",
+      "2026-09-28",
+      "2026-10-05",
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16",
+      "2026-11-23",
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14"
+    ],
+    "candidates": [
+      "2025-12-14",
+      "2026-12-07"
+    ],
+    "decisions": [
+      {
+        "reading_date": "2025-12-14",
+        "dams": 214,
+        "decided_at_utc": "2026-12-22 13:22:28",
+        "missing_at_date": 2,
+        "decision": "backfilled",
+        "evidence": "data/southafrica/dws_weekly/raw/reservoirs_earth_history_20251214.csv",
+        "snapshot_path": "data/southafrica/dws_weekly/timeseries/southafrica_dws_weekly_20251214.csv"
+      },
+      {
+        "reading_date": "2026-12-07",
+        "dams": 213,
+        "decided_at_utc": "2026-12-22 13:22:28",
+        "missing_at_date": 3,
+        "decision": "backfilled",
+        "evidence": "data/southafrica/dws_weekly/raw/reservoirs_earth_history_20261207.csv",
+        "snapshot_path": "data/southafrica/dws_weekly/timeseries/southafrica_dws_weekly_20261207.csv"
+      }
+    ],
+    "history_pages_read": 216,
+    "duplicate_entries": [],
+    "history_lookup_errors": []
+  }
+}
