@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import csv
 import gzip
+import io
 import json
 import os
 import re
@@ -15,7 +16,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, time as dt_time, timedelta, timezone
 from pathlib import Path
 from statistics import fmean
-from typing import Any
+from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
 
@@ -34,6 +35,12 @@ RUN_LOG_DIR = OUTPUT_DIR / "run_logs"
 # last seven days as [local ISO timestamp, level] pairs.
 GRAPH_JSON_URL = "https://inondations.public.lu/content/dam/inondations/ctie/datas/Esch-Sure.json"
 STATION_TS_PATH_PREFIX = "0/40/"
+# The "Measured Water Levels local time - Export by station" resource of the CC0
+# open-data dataset: one column per station, one row per quarter hour, the last seven
+# local days. From 2026-12-16 10:00 every station's graph JSON stopped growing while this
+# export went on, so both are read and a day is complete if they cover it together.
+EXPORT_CSV_URL = "https://inondations.public.lu/dam-assets/ctie/datas/Water-Levels-Localstation.csv"
+EXPORT_STATION = "Esch-Sure"
 STATION_PAGE_URL = "https://inondations.public.lu/fr/sure/sure/barrage-esch-sauer.html"
 # Absolute levels around the lake sit near 315 m; a relative stage would be single metres.
 MIN_PLAUSIBLE_LEVEL_MASL = 100.0
@@ -188,14 +195,14 @@ def describe_non_json(payload: bytes, response: Any) -> str:
     return ", ".join(parts)
 
 
-def fetch_json(url: str, attempts: int = 4) -> tuple[bytes, Any]:
+def fetch(url: str, accept: str, attempts: int, parse: Callable[[bytes, Any], Any]) -> tuple[bytes, Any]:
     error: Exception | None = None
     for attempt in range(attempts):
         try:
             request = urllib.request.Request(
                 url,
                 headers={
-                    "Accept": "application/json",
+                    "Accept": accept,
                     "User-Agent": (
                         "global-reservoir-scrapers/1.0 "
                         "(https://github.com/Yuyang16Z/global-reservoir-scrapers)"
@@ -204,17 +211,26 @@ def fetch_json(url: str, attempts: int = 4) -> tuple[bytes, Any]:
             )
             with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
                 payload = response.read()
-                try:
-                    return payload, json.loads(payload)
-                except ValueError as exc:
-                    raise RuntimeError(
-                        f"not JSON ({exc}): {describe_non_json(payload, response)}"
-                    ) from exc
+                return payload, parse(payload, response)
         except Exception as exc:
             error = exc
             if attempt + 1 < attempts:
                 time.sleep(2**attempt)
     raise RuntimeError(f"Failed after {attempts} attempts: {url}: {error}")
+
+
+def fetch_json(url: str, attempts: int = 4) -> tuple[bytes, Any]:
+    def parse(payload: bytes, response: Any) -> Any:
+        try:
+            return json.loads(payload)
+        except ValueError as exc:
+            raise RuntimeError(f"not JSON ({exc}): {describe_non_json(payload, response)}") from exc
+
+    return fetch(url, "application/json", attempts, parse)
+
+
+def fetch_export(url: str, attempts: int = 4) -> tuple[bytes, list[dict[str, Any]]]:
+    return fetch(url, "text/csv", attempts, lambda payload, _response: levels_from_export(payload))
 
 
 def expected_quarter_hours(local_date: date) -> int:
@@ -376,8 +392,57 @@ def levels_from_series(series: dict[str, Any]) -> list[dict[str, Any]]:
     return points
 
 
-def save_raw(payload: bytes, retrieved_at: datetime) -> Path:
-    path = RAW_DIR / f"station_40_window_{retrieved_at.date().isoformat()}.json.gz"
+def levels_from_export(payload: bytes) -> list[dict[str, Any]]:
+    """Read the station's column of the by-station CSV export.
+
+    Rows are "Name", "Number" and "Unit" headers, then "DD.MM.YYYY HH:MM" in local time
+    without an offset. An empty cell is a reading not (yet) published. In the hour the
+    autumn change repeats, the second row of a time is the later instant.
+    """
+    rows = list(csv.reader(io.StringIO(payload.decode("utf-8-sig", errors="replace"))))
+    if not rows or EXPORT_STATION not in rows[0]:
+        raise RuntimeError(f"AGE CSV export has no {EXPORT_STATION!r} column")
+    column = rows[0].index(EXPORT_STATION)
+    unit = next((row[column] for row in rows if row and row[0] == "Unit"), None)
+    if unit != "m":
+        raise RuntimeError(f"AGE CSV export unit for {EXPORT_STATION} is now {unit!r}, not 'm'")
+    points: list[dict[str, Any]] = []
+    seen: set[datetime] = set()
+    for row in rows[1:]:
+        if not row or row[0] in ("Number", "Unit") or len(row) <= column or not row[column]:
+            continue
+        try:
+            naive = datetime.strptime(row[0], "%d.%m.%Y %H:%M")
+            level = float(row[column])
+        except ValueError:
+            points.append({"simulated": False})
+            continue
+        moment = naive.replace(tzinfo=LOCAL_TZ, fold=1 if naive in seen else 0)
+        seen.add(naive)
+        points.append({"time": moment.timestamp() * 1000, "level": level, "simulated": False})
+    values = sorted(point["level"] for point in points if "level" in point)
+    if not values:
+        raise RuntimeError(f"AGE CSV export contains no {EXPORT_STATION} observations")
+    if values[len(values) // 2] < MIN_PLAUSIBLE_LEVEL_MASL:
+        raise RuntimeError("AGE CSV export levels no longer look like metres over sea level")
+    return points
+
+
+def newest_local(points: list[dict[str, Any]]) -> str:
+    newest = max(point["time"] for point in points if "time" in point)
+    return datetime.fromtimestamp(newest / 1000, tz=LOCAL_TZ).isoformat()
+
+
+def count_disagreements(first: list[dict[str, Any]], second: list[dict[str, Any]]) -> int:
+    levels = {point["time"]: point["level"] for point in first if "time" in point}
+    return sum(
+        1 for point in second
+        if "time" in point and abs(levels.get(point["time"], point["level"]) - point["level"]) > 1e-6
+    )
+
+
+def save_raw(payload: bytes, retrieved_at: datetime, name: str = "window", suffix: str = "json") -> Path:
+    path = RAW_DIR / f"station_40_{name}_{retrieved_at.date().isoformat()}.{suffix}.gz"
     with gzip.open(path, "wb", compresslevel=9) as handle:
         handle.write(payload)
     return path
@@ -387,11 +452,36 @@ def run(max_lag_days: int) -> dict[str, Any]:
     ensure_dirs()
     write_static_metadata()
     retrieved_at = datetime.now(timezone.utc)
-    payload, document = fetch_json(GRAPH_JSON_URL)
-    series = select_series(document)
-    raw_path = save_raw(payload, retrieved_at)
+    raw_files: list[str] = []
+    newest: dict[str, str] = {}
+    source_errors: list[str] = []
+    graph_points: list[dict[str, Any]] = []
+    export_points: list[dict[str, Any]] = []
+    ts_path = None
+    try:
+        payload, document = fetch_json(GRAPH_JSON_URL)
+        series = select_series(document)
+        graph_points = levels_from_series(series)
+        newest["graph_json"] = newest_local(graph_points)
+        ts_path = series.get("ts_path")
+        raw_files.append(str(save_raw(payload, retrieved_at).relative_to(OUTPUT_DIR)))
+    except Exception as exc:
+        source_errors.append(f"graph JSON: {exc}")
+    try:
+        payload, export_points = fetch_export(EXPORT_CSV_URL)
+        newest["csv_export"] = newest_local(export_points)
+        raw_path = save_raw(payload, retrieved_at, "export", "csv")
+        raw_files.append(str(raw_path.relative_to(OUTPUT_DIR)))
+    except Exception as exc:
+        source_errors.append(f"CSV export: {exc}")
+    if not newest:
+        raise RuntimeError("; ".join(source_errors))
+    for message in source_errors:
+        print(f"::warning title=Luxembourg AGE source::{' '.join(message.split())}")
 
-    current_rows, counters = build_complete_daily_rows(levels_from_series(series))
+    # Of two readings for one quarter hour the builder keeps the later in the list, so
+    # the graph JSON, the only source until 2026-12, wins wherever it has a value.
+    current_rows, counters = build_complete_daily_rows(export_points + graph_points)
     if not current_rows:
         raise RuntimeError("AGE rolling window yielded no complete Luxembourg local day")
 
@@ -406,13 +496,17 @@ def run(max_lag_days: int) -> dict[str, Any]:
     if lag_days > max_lag_days:
         raise RuntimeError(
             f"Latest complete day {latest_date} is {lag_days} days old; "
-            f"maximum allowed is {max_lag_days}"
+            f"maximum allowed is {max_lag_days}; newest reading per source: {newest}"
         )
 
     summary: dict[str, Any] = {
         "retrieved_at_utc": retrieved_at.isoformat(),
         "source_api": GRAPH_JSON_URL,
-        "source_ts_path": series.get("ts_path"),
+        "source_export": EXPORT_CSV_URL,
+        "source_ts_path": ts_path,
+        "newest_observation": newest,
+        "source_errors": source_errors,
+        "source_disagreements": count_disagreements(graph_points, export_points),
         "reservoir_id": RESERVOIR_ID,
         "source_points": counters["source_points"],
         "complete_days_in_source_window": counters["accepted_complete_daily_mean"],
@@ -424,7 +518,7 @@ def run(max_lag_days: int) -> dict[str, Any]:
         "latest_complete_day_lag": lag_days,
         "max_lag_days": max_lag_days,
         "counters": dict(counters),
-        "raw_file": str(raw_path.relative_to(OUTPUT_DIR)),
+        "raw_files": raw_files,
         "timeseries_file": str(daily_path.relative_to(OUTPUT_DIR)),
     }
     stamp = retrieved_at.strftime("%Y%m%dT%H%M%SZ")

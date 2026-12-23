@@ -23,6 +23,12 @@ behind, making source or scheduler problems visible in GitHub Actions.
 - Source: the station 40 graph JSON of the AGE flood portal (inondations.public.lu since
   about 2026-09-15; the old inondations.lu graph API before). The series is selected by
   `ts_path` `0/40/...`, parameter `W` and unit `m`, and must hold absolute elevations.
+- Second source: the `Esch-Sure` column of the dataset's own CSV export ("Measured Water
+  Levels local time - Export by station"), the last seven local days at 15 minutes. From
+  2026-12-16 10:00 the graph JSON of every station stopped growing while this export went
+  on. Both are read each run and their readings merged before the daily means; where both
+  have a quarter hour the graph JSON value is kept, and `source_disagreements` counts
+  differences. One source failing is a workflow warning (`source_errors`), both is an error.
 - The old API flagged each point `simulated`; only `simulated=false` was accepted. The
   new JSON has no such flag: it is the portal's measured-level series and no forecast
   series is configured for this station, so its points are taken as measured.
@@ -47,11 +53,12 @@ data/luxembourg/age/
 |   |-- luxembourg_age_reservoirs.csv
 |   `-- luxembourg_age_quality_periods.csv
 |-- timeseries/daily/LUX_AGE_40.csv
-|-- raw/daily/station_40_window_YYYY-MM-DD.json.gz
+|-- raw/daily/station_40_window_YYYY-MM-DD.json.gz   (graph JSON)
+|-- raw/daily/station_40_export_YYYY-MM-DD.csv.gz    (CSV export, all stations)
 `-- run_logs/YYYYMMDDTHHMMSSZ_summary.json
 ```
 
-Only one compressed raw rolling-window response is retained per UTC retrieval date.
+Only one compressed raw response per source is retained per UTC retrieval date.
 This preserves audit evidence without storing two large duplicate snapshots every day.
 The repeated quality explanation is stored once in `luxembourg_age_quality_periods.csv`
 instead of being repeated on every observation row.
@@ -69,6 +76,7 @@ OUTPUT_DIR=/tmp/luxembourg-age \
 - Graph data: https://inondations.public.lu/content/dam/inondations/ctie/datas/Esch-Sure.json
   (read by the new portal's own graph component; until about 2026-09-15 the source was
   https://inondations.lu/api/station/graph-data/40, which now redirects to the new homepage)
+- CSV export: https://inondations.public.lu/dam-assets/ctie/datas/Water-Levels-Localstation.csv
 - Station page: https://inondations.public.lu/fr/sure/sure/barrage-esch-sauer.html
 - Station sheet: http://geoportail.eau.etat.lu/pdf/hydrometrie/FichesStations/40-Esch-Sure.pdf
 - Full historical data request: https://eau.gouvernement.lu/fr/demarches/demande-de-donnees.html
