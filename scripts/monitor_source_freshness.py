@@ -18,6 +18,8 @@ For a source registered with `"publication_weekdays_only": true` the age counts
 only Monday-Friday hours, so a Friday reading is not overdue on Monday. Dates
 after the source's own current date (in its registry timezone) are reported as
 `dates_after_today` but do not count as the newest observation.
+A source may register `freshness_components`, each judged on its own: a data path, or
+with `column` and `value` the rows of one site in a table that several sites share.
 
 Exit codes:
   0  every source fresh (or explicitly excused)
@@ -106,9 +108,10 @@ EXCUSED: dict[str, str] = {
     ),
     "ghana/vra": (
         "No reading since 2026-11-11. Since 2026-11-16 GitHub runners have been refused, "
-        "first with HTTP 403 from openresty on every URL. www.vra.com did serve one runner on "
-        "2026-11-20, but on 2026-11-27 it refused eight requests whatever the Accept / Accept-Language headers, so it is not about "
-        "request headers. The bare host vra.com refused the TLS handshake from 2026-11-20; "
+        "first with HTTP 403 from openresty on every URL. www.vra.com did serve "
+        "one runner on 2026-11-20, but on 2026-11-27 it refused eight requests whatever "
+        "the Accept / Accept-Language headers, so it is not about request headers. "
+        "The bare host vra.com refused the TLS handshake from 2026-11-20; "
         "since the run of 2026-12-05 it completes it, on a certificate issued that day, "
         "but answers 403, while www.vra.com fails certificate verification or resets the "
         "connection. Whether runner addresses or everyone is refused is not established. "
@@ -193,7 +196,8 @@ def local_today(tz_name: str | None, now: datetime) -> str:
 
 
 def newest_observation(data_dir: Path, today: str | None = None,
-                       ahead: set[str] | None = None) -> str | None:
+                       ahead: set[str] | None = None,
+                       match: tuple[str, str] | None = None) -> str | None:
     """Newest ISO date visible in this source's committed data.
 
     Reads CSV date-ish columns where possible and falls back to dated
@@ -201,6 +205,8 @@ def newest_observation(data_dir: Path, today: str | None = None,
     Dates after `today`, the source's own date, are not counted: CNDC Bolivia
     serves programmed values for the coming days, and a reading stamped in the
     future would make a stopped source look fresh. They are collected in `ahead`.
+    With `match`, a (column, value) pair, only rows holding that value count, and
+    filenames do not: they cannot tell one site of a shared table from another.
     """
     best: str | None = None
 
@@ -231,14 +237,16 @@ def newest_observation(data_dir: Path, today: str | None = None,
                              if re.search(r"date|day|time|observed_at", c or "", re.I)
                              and not re.search(r"fetched|post_date|retrieved|updated",
                                                c or "", re.I)]
-                if not date_cols:
+                if not date_cols or (match and match[0] not in fields):
                     continue
                 for row in reader:
+                    if match and row.get(match[0]) != match[1]:
+                        continue
                     for c in date_cols:
                         consider(cell_date(row.get(c) or ""))
         except (OSError, csv.Error, UnicodeDecodeError):
             continue
-    if best is None:
+    if best is None and match is None:
         # Filename fallback. run_logs are named after the RUN, not the
         # observation, so including them would report a dead source as fresh.
         for p in data_dir.rglob("*"):
@@ -281,6 +289,8 @@ def freshness_targets(source: dict) -> list[dict]:
                 "source_id": f"{source['source_id']}:{component['name']}",
                 "base_source_id": source["source_id"],
                 "data_path": component["data_path"],
+                "match": ((component["column"], component["value"])
+                          if "column" in component else None),
                 "publication_cadence_hours": component.get(
                     "publication_cadence_hours",
                     source.get("publication_cadence_hours"),
@@ -336,7 +346,8 @@ def main() -> int:
             budget_h = max(cadence * STALE_CADENCE_FACTOR + grace, DATE_RESOLUTION_FLOOR_HOURS)
 
             ahead: set[str] = set()
-            obs = newest_observation(data_dir, local_today(target.get("timezone"), now), ahead)
+            obs = newest_observation(data_dir, local_today(target.get("timezone"), now), ahead,
+                                     target.get("match"))
             obs_dt = parse_iso(obs) if obs else None
             obs_age_h = (now - obs_dt).total_seconds() / 3600 if obs_dt else None
             weekdays_only = bool(target.get("publication_weekdays_only"))

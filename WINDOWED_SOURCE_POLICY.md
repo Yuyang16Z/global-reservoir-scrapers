@@ -94,6 +94,8 @@ Each deployment must expose enough evidence to detect silent failure:
 When one workflow produces independently useful products (for example daily
 and intraday tables), register `freshness_components` and evaluate every product
 separately. A fresh high-frequency snapshot must not hide a stale daily series.
+When several sites share one table, give each its own component with `column` and
+`value`, so that one silent site is not hidden by the others.
 
 When the latest archived observation is older than the expected publication
 cadence plus the documented grace period, treat the source as stale and repair

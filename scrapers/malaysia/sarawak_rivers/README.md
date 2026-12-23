@@ -29,7 +29,7 @@ paginated `latest-waterlevel.jsp` because it has more fields (incl. lat/lon) in 
 
 ## Schedule
 
-Cron: **02:00 + 14:00 UTC** (= 10:00 + 22:00 Malaysia). Source refreshes roughly every 15 min,
+Cron: **22:05, 02:05, 06:05 and 10:05 UTC** (= 06:05 to 18:05 Malaysia). Source refreshes roughly every 15 min,
 two snapshots per day is enough to build a series.
 
 ## Running locally

@@ -61,6 +61,10 @@ def audit_source(source: dict) -> list[str]:
                     issues.append(f"{source_id}: duplicate freshness component {name}")
                 else:
                     seen_components.add(name)
+                if ("column" in component) != ("value" in component):
+                    issues.append(
+                        f"{source_id}: freshness component {name!r} needs both column and value"
+                    )
                 if not isinstance(data_path, str) or not data_path:
                     issues.append(
                         f"{source_id}: freshness component {name!r} requires data_path"

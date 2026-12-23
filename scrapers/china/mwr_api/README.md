@@ -50,9 +50,9 @@ python scrapers/china/mwr_api/china_mwr_api_scraper.py --output-dir /tmp/china_m
 
 ## Cadence
 
-The GitHub Actions workflow starts at 04:20 and 12:20 UTC, then waits a random
-0-20 minutes before requesting MWR. Requests therefore normally fall in
-12:20-12:40 and 20:20-20:40 Beijing time, with possible additional GitHub
-scheduler delay. Manual recovery runs skip this delay. The source is a current
-snapshot rather than a historical API, so both daily runs provide two chances
-to archive the table before replacement.
+The GitHub Actions workflow starts at 00:20, 04:20, 08:20 and 12:20 UTC (08:20 to
+20:20 Beijing time), then waits a random 0-20 minutes before requesting MWR. GitHub
+usually starts runs hours late. Manual recovery runs skip the random wait. The source
+is a current snapshot rather than a historical API, so the runs are chances to archive
+the table before it is replaced the next morning. With two starts a day, until
+2026-12-23, late runs missed the tables of 2026-12-02 and 2026-12-15.
