@@ -1,9 +1,13 @@
 name: China MWR API scrape
 
 # The MWR page is a current realtime table, but its report time is normally
-# 08:00 Beijing. Start at 12:20 and 20:20 Beijing time, then add a random
-# 0-20 minute delay. This gives two capture opportunities centered near 12:30
-# and 20:30 without sending the request at the same minute every day.
+# 08:00 Beijing, and it is replaced the next morning. Start at 08:20, 12:20, 16:20
+# and 20:20 Beijing time, then add a random 0-20 minute delay, so requests do not
+# go out at the same minute every day.
+#
+# Four starts, not two, because GitHub runs them late: from 2026-11-23 to 12-16 the
+# 04:20 and 12:20 UTC starts came 8-12 hours late and mostly as one run a day, and
+# the tables of 2026-12-02 and 2026-12-15 were replaced before any run saw them.
 #
 # The jitter reduces the chance of colliding with other synchronised jobs. It is
 # NOT a countermeasure to bot detection, and this source has never shown any.
@@ -25,7 +29,7 @@ name: China MWR API scrape
 # site's custom-font obfuscation.
 on:
   schedule:
-    - cron: "20 4,12 * * *"
+    - cron: "20 0,4,8,12 * * *"
   workflow_dispatch: {}
 
 permissions:

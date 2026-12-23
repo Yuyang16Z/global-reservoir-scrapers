@@ -51,13 +51,13 @@ subfolders. Output formats follow [`schema.md`](./schema.md).
 │   ├── taiwan/wra/
 │   └── thailand/rid/
 └── .github/workflows/
-    ├── china_mwr_api.yml           # cron 12:30 UTC
+    ├── china_mwr_api.yml           # cron 00:20, 04:20, 08:20 + 12:20 UTC
     ├── india_apwrims.yml           # cron 03:00 + 12:00 UTC
     ├── japan_opengov.yml           # cron 01:20 UTC
     ├── luxembourg_age.yml          # cron 04:17 + 16:17 UTC
     ├── malaysia_luas.yml           # cron 02:00 + 14:00 UTC
     ├── malaysia_mywater.yml        # manual trigger only
-    ├── malaysia_sarawak_rivers.yml # cron 02:05 + 14:05 UTC
+    ├── malaysia_sarawak_rivers.yml # cron 22:05, 02:05, 06:05 + 10:05 UTC
     ├── morocco_abhsm.yml           # cron 07:30 + 15:30 UTC
     ├── southafrica_dws_weekly.yml  # cron 06:00 UTC every Tuesday
     ├── taiwan_wra.yml              # cron 01:45 + 13:45 UTC

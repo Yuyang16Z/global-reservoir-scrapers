@@ -11,12 +11,12 @@
       "publication_cadence_hours": 24,
       "timezone": "Asia/Shanghai",
       "cron": [
-        "20 4,12 * * *"
+        "20 0,4,8,12 * * *"
       ],
       "max_schedule_gap_hours": 16,
       "minimum_capture_opportunities": 2,
-      "overlap_strategy": "Fetch the current official table twice after its normal 08:00 report time, archive the source JSON, and overwrite only the same source-date CSV on an idempotent rerun.",
-      "schedule_rationale": "Jobs start at 12:20 and 20:20 Beijing time and wait a random 0-20 minutes, so requests normally fall in 12:20-12:40 and 20:20-20:40. This gives two post-publication capture opportunities without a fixed request minute. GitHub scheduler delays can move a run later. The source has no historical query, so a missed replacement day cannot be reconstructed from the official endpoint.",
+      "overlap_strategy": "Fetch the current official table up to four times after its normal 08:00 report time, archive the source JSON, and overwrite only the same source-date CSV on an idempotent rerun.",
+      "schedule_rationale": "Jobs start at 08:20, 12:20, 16:20 and 20:20 Beijing time and wait a random 0-20 minutes, so there is no fixed request minute. Two starts a day (12:20 and 20:20, until 2026-12-23) were not enough: GitHub started them 8-12 hours late from 2026-11-23 to 2026-12-16, mostly as one run a day, and the tables of 2026-12-02 and 2026-12-15 were missed. The source has no historical query, so a missed replacement day cannot be reconstructed from the official endpoint.",
       "workflow": ".github/workflows/china_mwr_api.yml",
       "scraper": "scrapers/china/mwr_api/china_mwr_api_scraper.py",
       "data_path": "data/china/mwr_api",
@@ -228,6 +228,56 @@
       "workflow": ".github/workflows/japan_prefectural.yml",
       "scraper": "scrapers/japan/prefectural/japan_prefectural_scraper.py",
       "data_path": "data/japan/prefectural",
+      "freshness_components": [
+        {
+          "name": "Niigata",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Niigata"
+        },
+        {
+          "name": "Yamagata",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Yamagata"
+        },
+        {
+          "name": "Fukui",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Fukui"
+        },
+        {
+          "name": "Miyazaki",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Miyazaki"
+        },
+        {
+          "name": "Aomori",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Aomori"
+        },
+        {
+          "name": "Oita",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Oita"
+        },
+        {
+          "name": "Tokushima",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Tokushima"
+        },
+        {
+          "name": "Nara",
+          "data_path": "data/japan/prefectural",
+          "column": "prefecture",
+          "value": "Nara"
+        }
+      ],
       "deployment_status": "active",
       "licence_gate": "undeclared_review. The dam subsites publish no terms and the parent prefectural portals yielded no machine-readable licence on 2026-09-09. Public commit to this world-readable repository was authorised by the project owner on 2026-09-09 after the exposure was stated explicitly; attribution to the eight prefectural river/flood information systems is recorded in the scraper README."
     },
@@ -248,6 +298,35 @@
       "workflow": ".github/workflows/japan_prefectural_static.yml",
       "scraper": "scrapers/japan/prefectural_static/japan_prefectural_static_scraper.py",
       "data_path": "data/japan/prefectural_static",
+      "freshness_components": [
+        {
+          "name": "Fukushima",
+          "data_path": "data/japan/prefectural_static",
+          "column": "site",
+          "value": "Fukushima"
+        },
+        {
+          "name": "Yamaguchi",
+          "data_path": "data/japan/prefectural_static",
+          "column": "site",
+          "value": "Yamaguchi"
+        },
+        {
+          "name": "JWA_ToneArakawa",
+          "data_path": "data/japan/prefectural_static",
+          "column": "site",
+          "value": "JWA_ToneArakawa",
+          "publication_cadence_hours": 48,
+          "publication_weekdays_only": true
+        },
+        {
+          "name": "Hyogo",
+          "data_path": "data/japan/prefectural_static",
+          "column": "site",
+          "value": "Hyogo",
+          "publication_cadence_hours": 168
+        }
+      ],
       "deployment_status": "active",
       "licence_gate": "undeclared_review. Public commit to this world-readable repository was authorised by the project owner on 2026-09-09 after the exposure was stated explicitly; attribution recorded in the scraper README."
     },
@@ -343,12 +422,12 @@
       "publication_cadence_hours": 24,
       "timezone": "Asia/Kuching",
       "cron": [
-        "5 2,10 * * *"
+        "5 2,6,10,22 * * *"
       ],
       "max_schedule_gap_hours": 16,
       "minimum_capture_opportunities": 2,
       "overlap_strategy": "Each run writes the whole network's latest readings into the per-day file for the source's own observation date, keyed by station_id, so a rerun replaces rather than duplicates; station metadata merges by station_id.",
-      "schedule_rationale": "10:05 and 18:05 Asia/Kuching. The map page exposes only the latest reading per gauge (refreshed about every 15 minutes), so two separated snapshots a day build the series with one-run failure tolerance; the former 22:05 slot hit a near-midnight source quiet window. River and rainfall gauges, not reservoirs: registered 2026-09-24 so this cross-reference layer is freshness-monitored like the rest.",
+      "schedule_rationale": "06:05, 10:05, 14:05 and 18:05 Asia/Kuching. The map page exposes only the latest reading per gauge (refreshed about every 15 minutes), so each day needs a run before its local midnight. Two starts a day (10:05 and 18:05, until 2026-12-23) missed 2026-12-01, 12-10 and 12-14 when GitHub started them 8-12 hours late, mostly as one run a day; the former 22:05 slot hit a near-midnight source quiet window. River and rainfall gauges, not reservoirs: registered 2026-09-24 so this cross-reference layer is freshness-monitored like the rest.",
       "workflow": ".github/workflows/malaysia_sarawak_rivers.yml",
       "scraper": "scrapers/malaysia/sarawak_rivers/sarawak_ihydro_scraper.py",
       "data_path": "data/malaysia/sarawak_rivers",

@@ -1012,6 +1012,25 @@ class FreshnessComponentTests(unittest.TestCase):
         )
 
 
+    def test_one_site_of_a_shared_table_can_be_stale(self):
+        """Nara stood still for two months in a table seven other prefectures kept fresh."""
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "accumulated_2026-12-23.csv").write_text(
+                "prefecture,observed_at\nNara,2026-10-22T14:10\nOita,2026-12-23T10:00\n",
+                encoding="utf-8")
+            for value, expected in (("Nara", "2026-10-22"), ("Oita", "2026-12-23"), ("Kochi", None)):
+                self.assertEqual(
+                    freshness.newest_observation(Path(tmp), match=("prefecture", value)), expected)
+            self.assertEqual(freshness.newest_observation(Path(tmp)), "2026-12-23")
+
+    def test_every_scraped_prefecture_is_watched(self):
+        registry = json.loads((ROOT / "config" / "windowed_sources.json").read_text(encoding="utf-8"))
+        watched = {s["source_id"]: {t["match"][1] for t in freshness.freshness_targets(s)}
+                   for s in registry["sources"] if s["source_id"].startswith("japan/prefectural")}
+        self.assertEqual(watched, {"japan/prefectural": set(prefectural.SITES),
+                                   "japan/prefectural_static": set(prefectural_static.SITES)})
+
+
 class FreshnessWeekdayTests(unittest.TestCase):
     """ABHT publishes on working days only, so a weekend is not an outage."""
 

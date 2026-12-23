@@ -8,7 +8,11 @@ on:
     #   which hit a near-midnight source quiet window and failed ~13% of
     #   runs. 18:05 still catches an evening snapshot while the source is
     #   fully active.
-    - cron: "5 2,10 * * *"
+    # 22:05 and 06:05 UTC (06:05 and 14:05 Malaysia) were added 2026-12-23. The map
+    #   shows only the latest reading, so a day needs a run before its midnight
+    #   (16:00 UTC); with starts 8-12 hours late and one run a day, 2026-12-01,
+    #   12-10 and 12-14 had none.
+    - cron: "5 2,6,10,22 * * *"
   workflow_dispatch: {}
 
 permissions:
