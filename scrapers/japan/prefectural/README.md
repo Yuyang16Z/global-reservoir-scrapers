@@ -25,6 +25,12 @@ Retention is `current_snapshot`. Verified 2026-09-09:
 There is no backfill path of any kind. Every observation not captured on schedule is
 lost permanently, which is why the cadence is hourly rather than daily.
 
+Nara has a gap from 2026-10-22 14:10 until this was fixed in December 2026: its site
+stopped answering plain http and moved the same servlet to https, with a cipher suite
+Python does not offer by default (`EXTRA_CIPHERS`). A prefecture that cannot be fetched
+does not fail the run; it is a workflow warning and an `error` with the reason in
+`runlog_latest.json`.
+
 ## Parsing notes (do not "simplify" these away)
 
 - **Column order differs per prefecture** even though the servlet is shared.
