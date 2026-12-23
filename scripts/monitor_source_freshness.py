@@ -91,8 +91,9 @@ EXCUSED: dict[str, str] = {
         "api/operations-dashboard.php with no parameters, so there is no newer public "
         "path. The scraper keeps reading it twice daily, so a new workbook shows up here "
         "as a fresh date. Owner decision 2026-10-12: mark as known-stale. Reported but "
-        "not failed. Excused 2026-10-12. Reviewed 2026-10-22 and 2026-11-20. "
-        "Review by 2026-12-21 (owner decision 2026-12-01)."
+        "not failed. Excused 2026-10-12. Reviewed 2026-10-22, "
+        "2026-11-20 and 2026-12-23 (still the workbook of 2026-11-09). "
+        "Review by 2027-01-21 (owner decision 2026-12-23)."
     ),
     "japan/opengov": (
         "opengov.jp has not updated since 2026-11-03: the list page still reads 'Last "
@@ -100,30 +101,32 @@ EXCUSED: dict[str, str] = {
         "127 detail pages end on that date. The site answers normally; the data stopped "
         "upstream. Each run fills any day the source later backfills (PR #38), so a "
         "resumed source shows up here as a fresh date. Reported but not failed. Excused "
-        "2026-11-15. Review by 2026-12-15."
+        "2026-11-15. Reviewed 2026-12-23: the list page still reads 2026-11-03. Review by "
+        "2027-01-15 (owner decision 2026-12-23)."
     ),
     "ghana/vra": (
-        "No reading since 2026-11-11. Since 2026-11-16 GitHub runners get HTTP 403 from "
-        "openresty on every URL, plain and www, http and https. The bare host vra.com is "
-        "broken for everyone: since 2026-11-20 it refuses the TLS handshake, and on "
-        "2026-11-26 a phone on a mobile network could not open it either. www.vra.com did "
-        "serve one runner on 2026-11-20, but on 2026-11-27 it refused eight requests "
-        "from a runner whatever the Accept / Accept-Language headers, so the 403 is not "
-        "about request headers; whether www.vra.com refuses runner addresses or everyone "
-        "is not established. The twice-daily run keeps probing, so a returning site shows "
-        "up here as a fresh date. Reported but not failed. Excused 2026-11-26. Review by "
-        "2026-12-26."
+        "No reading since 2026-11-11. Since 2026-11-16 GitHub runners have been refused, "
+        "first with HTTP 403 from openresty on every URL. www.vra.com did serve one runner on "
+        "2026-11-20, but on 2026-11-27 it refused eight requests whatever the Accept / Accept-Language headers, so it is not about "
+        "request headers. The bare host vra.com refused the TLS handshake from 2026-11-20; "
+        "since the run of 2026-12-05 it completes it, on a certificate issued that day, "
+        "but answers 403, while www.vra.com fails certificate verification or resets the "
+        "connection. Whether runner addresses or everyone is refused is not established. "
+        "The twice-daily run keeps probing, so a returning site shows up here as a fresh "
+        "date. Reported but not failed. Excused 2026-11-26. Reviewed 2026-12-23. Review by "
+        "2027-01-26 (owner decision 2026-12-23)."
     ),
     "taiwan/wra": (
         "Newest daily table 2026-11-26, newest intraday 2026-11-27. From the run of "
         "2026-11-28 06:22 Taiwan time, opendata.wra.gov.tw answers every request from a "
         "GitHub runner, site root included, with its firewall's 'Request Rejected' page "
         "(HTTP 200). A 2026-12-01 probe got it for every dataset, format and User-Agent, "
-        "so it is the runner's address, not the request. As the page asks, WRA is being "
+        "so it is the runner's address, not the request. Since the run of 2026-12-07 the "
+        "host closes the connection without an answer instead. As the page asks, WRA is being "
         "asked at webroot@ms2.wra.gov.tw to lift it. The dataset holds one day, so each day "
         "the block lasts is lost. The twice-daily run keeps trying, so a lifted block "
         "shows up here as a fresh date. Reported but not failed. Excused 2026-12-01. "
-        "Review by 2026-12-31 (owner decision 2026-12-01, moved from 2026-12-15)."
+        "Reviewed 2026-12-23. Review by 2027-01-31 (owner decision 2026-12-23)."
     ),
 }
 
