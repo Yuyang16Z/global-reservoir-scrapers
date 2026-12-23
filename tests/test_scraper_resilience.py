@@ -735,6 +735,76 @@ class LuxembourgPortalJsonTests(unittest.TestCase):
                 self.assertIn(expected, str(raised.exception))
 
 
+def esch_sure_export(day="16.12.2026", level="315.75", unit="m", times=None):
+    """The dataset's by-station CSV export, trimmed to two stations."""
+    times = times or [f"{h:02d}:{m:02d}" for h in range(24) for m in (0, 15, 30, 45)]
+    lines = ['"Name","Perl","Esch-Sure"', '"Number","",""', f'"Unit","cm","{unit}"']
+    lines += [f'"{day} {t}","218.0","{level}"' for t in times]
+    return ("\n".join(lines) + "\n").encode()
+
+
+class LuxembourgCsvExportTests(unittest.TestCase):
+    """From 2026-12-16 10:00 the graph JSON stood still while the CSV export went on."""
+
+    def frozen_graph(self):
+        rows = [[f"2026-12-16T{h:02d}:{m:02d}:00.000+01:00", 315.74]
+                for h in range(10) for m in (0, 15, 30, 45)]
+        return esch_sure_series(data=rows)
+
+    def run_with(self, graph, export, now=datetime(2026, 12, 17, 5, tzinfo=timezone.utc)):
+        def urlopen(request, timeout):
+            body = graph if request.full_url == luxembourg.GRAPH_JSON_URL else export
+            if isinstance(body, Exception):
+                raise body
+            return FakeUrlopenResponse(body, "", request.full_url)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            clock = mock.Mock(wraps=datetime)
+            clock.now.return_value = now
+            with mock.patch.multiple(
+                luxembourg, OUTPUT_DIR=out, METADATA_DIR=out / "metadata", DAILY_DIR=out / "daily",
+                RAW_DIR=out / "raw", RUN_LOG_DIR=out / "run_logs", datetime=clock,
+            ), mock.patch.object(luxembourg.urllib.request, "urlopen", side_effect=urlopen), \
+                    mock.patch.object(luxembourg.time, "sleep"):
+                summary = luxembourg.run(3)
+                return summary, luxembourg.read_csv(out / "daily" / "LUX_AGE_40.csv")
+
+    def test_export_completes_the_day_the_graph_stopped_in(self):
+        summary, rows = self.run_with(json.dumps([self.frozen_graph()]).encode(), esch_sure_export())
+        self.assertEqual([r["date"] for r in rows], ["2026-12-16"])
+        self.assertEqual(rows[0]["source_observation_count"], "96")
+        self.assertEqual(rows[0]["water_level_masl (m NN)"], f"{(40 * 315.74 + 56 * 315.75) / 96:.5f}")
+        self.assertEqual(summary["source_disagreements"], 40)
+        self.assertEqual(summary["newest_observation"], {
+            "graph_json": "2026-12-16T09:45:00+01:00", "csv_export": "2026-12-16T23:45:00+01:00"})
+        self.assertEqual(len(summary["raw_files"]), 2)
+
+    def test_one_source_down_is_reported_and_both_down_fails(self):
+        summary, rows = self.run_with(OSError("down"), esch_sure_export())
+        self.assertEqual(len(rows), 1)
+        self.assertIn("graph JSON", summary["source_errors"][0])
+        with self.assertRaisesRegex(RuntimeError, "graph JSON.*CSV export"):
+            self.run_with(OSError("down"), OSError("down"))
+
+    def test_changed_export_is_rejected(self):
+        for payload, expected in (
+            (esch_sure_export(unit="cm"), "is now 'cm'"),
+            (esch_sure_export(level="2.4"), "no longer look like metres"),
+            (esch_sure_export(level=""), "contains no Esch-Sure"),
+            (b"<html>moved</html>", "no 'Esch-Sure' column"),
+        ):
+            with self.subTest(expected=expected), self.assertRaisesRegex(RuntimeError, expected):
+                luxembourg.levels_from_export(payload)
+
+    def test_repeated_autumn_hour_is_two_instants(self):
+        quarter = ("00", "15", "30", "45")
+        times = [f"{h:02d}:{m}" for h in (0, 1, 2, 2, *range(3, 24)) for m in quarter]
+        points = luxembourg.levels_from_export(esch_sure_export("25.10.2026", times=times))
+        rows, _ = luxembourg.build_complete_daily_rows(points)
+        self.assertEqual(rows[0]["source_observation_count"], "100")
+
+
 class AraCentroRetryTests(unittest.TestCase):
     def test_transient_failures_are_retried_and_404s_are_not(self):
         base = "https://aracentroip.gov.mz/wp-content/uploads/2024/02/"
