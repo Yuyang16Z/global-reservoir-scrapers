@@ -1,43 +1,43 @@
-"""Throwaway probe: what do the WRA open-data endpoints return instead of JSON?"""
+"""Throwaway probe: Luxembourg AGE graph JSON freshness; LUAS IWRIMS 403."""
+import json, re
 import requests
-
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36")
-H = {"User-Agent": UA, "Accept": "application/json, text/plain, */*"}
-IDS = {
-    "daily_ops": "51023e88-4c76-4dbc-bbb9-470da690d539",
-    "water_level": "2be9044c-6e44-4856-aad5-dd108c2e6679",
-    "basic_info": "708a43b0-24dc-40b7-9ed2-fca6a291e7ae",
-}
-BASE = "https://opendata.wra.gov.tw/api/v2/"
-
-
-def show(label, url, headers=H):
-    print("=" * 100)
-    print(label, url)
+UA = "global-reservoir-scrapers/1.0 (https://github.com/Yuyang16Z/global-reservoir-scrapers)"
+def get(label, url, headers=None, body=500):
+    print("=" * 90); print(label, url)
     try:
-        r = requests.get(url, headers=headers, timeout=60, allow_redirects=True)
-    except Exception as exc:
-        print("  EXC", type(exc).__name__, exc)
-        return
-    print("  status", r.status_code, "final", r.url, "history", [h.status_code for h in r.history])
-    for k in ("Content-Type", "Content-Length", "Server", "Location", "Retry-After", "Date", "Set-Cookie"):
-        if k in r.headers:
-            print(f"  {k}: {r.headers[k][:200]}")
-    body = r.content
-    print("  bytes", len(body))
-    print("  head:", body[:700].decode("utf-8", "replace").replace("\n", " ")[:700])
-    if len(body) > 700:
-        print("  tail:", body[-300:].decode("utf-8", "replace").replace("\n", " "))
-
-
-for name, ds in IDS.items():
-    show(f"{name} (as scraper)", f"{BASE}{ds}?format=JSON&sort=_importdate+asc")
-show("daily_ops no sort", f"{BASE}{IDS['daily_ops']}?format=JSON")
-show("daily_ops lowercase json", f"{BASE}{IDS['daily_ops']}?format=json")
-show("daily_ops csv", f"{BASE}{IDS['daily_ops']}?format=CSV")
-show("daily_ops paged", f"{BASE}{IDS['daily_ops']}?format=JSON&page=1&size=5")
-show("daily_ops plain requests UA", f"{BASE}{IDS['daily_ops']}?format=JSON&sort=_importdate+asc", headers={})
-show("site root", "https://opendata.wra.gov.tw/")
-show("dataset page", f"https://opendata.wra.gov.tw/openapi/swagger/index.html")
-show("data.gov.tw dataset", "https://data.gov.tw/api/v2/rest/dataset/45501")
+        r = requests.get(url, headers=headers, timeout=30)
+    except Exception as e:
+        print("  EXC", type(e).__name__, str(e)[:300]); return None
+    print("  status", r.status_code, "final", r.url, "bytes", len(r.content))
+    for k in ("Date", "Last-Modified", "Age", "Cache-Control", "X-Cache", "Content-Type", "Server", "cf-mitigated", "CF-RAY", "ETag"):
+        if k in r.headers: print(f"  {k}: {r.headers[k]}")
+    if body: print("  body:", " ".join(re.sub(r"<style.*?</style>|<script.*?</script>", " ", r.text, flags=re.S).split())[:body])
+    return r
+def series(r):
+    try: d = r.json()
+    except Exception as e: print("  not json", e); return
+    for s in (d if isinstance(d, list) else [d]):
+        data = s.get("data") or []
+        print("  ", s.get("ts_path"), s.get("station_name"), len(data), data[:1], data[-2:], {k: v for k, v in s.items() if k not in ("data",)} if len(str(s)) < 0 else "")
+B = "https://inondations.public.lu"
+H = {"User-Agent": UA}
+r = get("LUX graph json", B + "/content/dam/inondations/ctie/datas/Esch-Sure.json", H, 0)
+if r is not None and r.ok: series(r)
+p = get("LUX station page", B + "/fr/sure/sure/barrage-esch-sauer.html", H, 0)
+if p is not None:
+    print("  refs", sorted(set(re.findall(r"[^\"'\s]*datas/[^\"'\s]*", p.text)))[:20])
+    t = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", " ", p.text, flags=re.S)).split())
+    i = t.find("Esch"); print("  text", t[:1500])
+# another station on the same portal: is the freeze station-wide or portal-wide?
+o = get("LUX sure overview", B + "/fr/sure/sure.html", H, 0)
+links = sorted(set(re.findall(r'href="(/fr/[^"]+\.html)"', (o.text if o is not None else "") + (p.text if p is not None else ""))))
+links = [l for l in links if l.count("/") == 4 and "esch-sauer" not in l][:4]
+for l in links:
+    q = get("LUX other", B + l, H, 0)
+    if q is not None:
+        for ref in sorted(set(re.findall(r"/content/dam/[^\"'\s&]*datas/[^\"'\s&]*\.json", q.text)))[:2]:
+            j = get("LUX other json", B + ref, H, 0)
+            if j is not None and j.ok: series(j)
+L = "https://iwrims.luas.gov.my"
+get("LUAS as scraper", L + "/getMapData_JSON.cfm?data=damstation", {"Accept": "application/json, text/javascript, */*", "X-Requested-With": "XMLHttpRequest", "Referer": L + "/main.cfm"}, 900)
+get("LUAS root", L + "/", None, 900)
