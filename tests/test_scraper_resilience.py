@@ -1295,7 +1295,7 @@ class PrefecturalNaraTests(unittest.TestCase):
     def test_failed_prefecture_says_why(self):
         with tempfile.TemporaryDirectory() as tmp, \
                 mock.patch.multiple(prefectural, OUT=Path(tmp), RAW=Path(tmp) / "raw"), \
-                mock.patch.object(prefectural.sys, "argv", ["x", "--only", "Nara"]), \
+                mock.patch.object(sys, "argv", ["x", "--only", "Nara"]), \
                 mock.patch.object(prefectural.time, "sleep"), \
                 mock.patch.object(prefectural.urllib.request, "urlopen",
                                   side_effect=ConnectionResetError(104, "reset by peer")):
