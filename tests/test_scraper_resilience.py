@@ -1278,6 +1278,32 @@ class JapanDayFileTests(unittest.TestCase):
 
 
 
+class PrefecturalNaraTests(unittest.TestCase):
+    """After 2026-10-22 Nara reset plain http; https needs a suite Python leaves out."""
+
+    def test_only_nara_gets_the_extra_suite_and_certificates_stay_verified(self):
+        nara = prefectural.SITES["Nara"][1]
+        self.assertTrue(nara.startswith("https://"))
+        context = prefectural.tls_context(nara)
+        self.assertIn("AES128-SHA", {c["name"] for c in context.get_ciphers()})
+        self.assertEqual(context.verify_mode, prefectural.ssl.CERT_REQUIRED)
+        self.assertTrue(context.check_hostname)
+        for key, (_, base) in prefectural.SITES.items():
+            if key != "Nara":
+                self.assertIsNone(prefectural.tls_context(base))
+
+    def test_failed_prefecture_says_why(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.multiple(prefectural, OUT=Path(tmp), RAW=Path(tmp) / "raw"), \
+                mock.patch.object(sys, "argv", ["x", "--only", "Nara"]), \
+                mock.patch.object(prefectural.time, "sleep"), \
+                mock.patch.object(prefectural.urllib.request, "urlopen",
+                                  side_effect=ConnectionResetError(104, "reset by peer")):
+            self.assertEqual(prefectural.main(), 0)
+            log = json.loads((Path(tmp) / "runlog_latest.json").read_text())
+        self.assertIn("ConnectionResetError", log["per_site"][0]["error"])
+
+
 class JapanTruncatedBodyTests(unittest.TestCase):
     """A page cut off mid-transfer is one failed site, not a failed run."""
 

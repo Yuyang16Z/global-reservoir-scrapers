@@ -29,12 +29,13 @@ import http.client
 import os
 import json
 import re
-import sys
+import ssl
 import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 BASE_DIR = Path(__file__).resolve().parent
 # OUTPUT_DIR is supplied by the workflow; the local default keeps a developer run
@@ -59,8 +60,14 @@ SITES = {
     "Aomori":    ("青森県",  "https://www.kasensabo.bousai.pref.aomori.jp/bousai"),
     "Oita":      ("大分県",  "https://river.pref.oita.jp/bousai_c"),
     "Tokushima": ("徳島県",  "https://www.kasen.pref.tokushima.lg.jp/pc"),
-    "Nara":      ("奈良県",  "http://www.kasen.pref.nara.jp/river_pub"),
+    "Nara":      ("奈良県",  "https://www.kasen.pref.nara.jp/river_pub"),
 }
+
+# Nara stopped answering plain http after 2026-10-22 (the connection is reset) and serves
+# the same servlet over https, where AES128-SHA with RSA key exchange is the one cipher
+# suite it was seen to accept. Python does not offer that suite by default, so it is added
+# for this host only; the certificate is verified as usual.
+EXTRA_CIPHERS = {"www.kasen.pref.nara.jp": "DEFAULT:AES128-SHA"}
 
 # Header label -> (delivered variable, unit factor). Matched against the TABLE HEADER,
 # never by column position: the eight sites share a servlet but NOT a column order.
@@ -97,19 +104,32 @@ ROWTIME = re.compile(r"(?:(\d{4})\s+)?(\d{1,2})/(\d{1,2})\s+(\d{1,2}):(\d{2})")
 PAGETIME = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日\s*(\d{1,2})時(\d{1,2})分")
 
 
-def fetch(base: str, attempts: int = 3) -> str | None:
+def tls_context(base: str) -> ssl.SSLContext | None:
+    ciphers = EXTRA_CIPHERS.get(urlsplit(base).hostname or "")
+    if ciphers is None:
+        return None
+    context = ssl.create_default_context()
+    context.set_ciphers(ciphers)
+    return context
+
+
+def fetch(base: str, attempts: int = 3, failures: list[str] | None = None) -> str | None:
+    """The status page, or None; `failures` receives what the last attempt ran into."""
     url = f"{base}/servlet/bousaiweb.servletBousaiTableStatus?{QUERY}&unq={int(time.time())}"
+    context = tls_context(base)
     for i in range(attempts):
         try:
             req = urllib.request.Request(url, headers={
                 "User-Agent": UA, "Referer": f"{base}/main.html"})
-            with urllib.request.urlopen(req, timeout=45) as r:
+            with urllib.request.urlopen(req, timeout=45, context=context) as r:
                 return r.read().decode("shift_jis", errors="replace")
         # A truncated body raises http.client.IncompleteRead, which is not an OSError;
         # uncaught it would end the run for every prefecture instead of this one.
-        except (urllib.error.URLError, http.client.HTTPException, OSError, TimeoutError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError, TimeoutError) as exc:
             if i < attempts - 1:
                 time.sleep(3 * (i + 1))
+            elif failures is not None:
+                failures.append(f"{type(exc).__name__}: {exc}")
     return None
 
 
@@ -214,10 +234,12 @@ def main() -> int:
     RAW.mkdir(parents=True, exist_ok=True)
     all_rows, log = [], []
     for key, (jp, base) in targets.items():
-        html = fetch(base)
+        failures: list[str] = []
+        html = fetch(base, failures=failures)
         if html is None:
-            log.append({"prefecture": key, "error": "fetch failed"})
-            print(f"  {key:<11} FETCH FAILED", file=sys.stderr)
+            reason = "; ".join(failures) or "no detail"
+            log.append({"prefecture": key, "error": f"fetch failed: {reason}"})
+            print(f"::warning title=Japan prefectural {key}::fetch failed: {reason}")
             continue
         # Latest-only raw, overwritten each run. At a 30-minute cadence a timestamped
         # raw file per prefecture would add ~384 files/day (~140k/year) to a public
