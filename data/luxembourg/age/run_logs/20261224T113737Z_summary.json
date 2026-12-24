@@ -1,0 +1,34 @@
+{
+  "retrieved_at_utc": "2026-12-24T11:37:37.137312+00:00",
+  "source_api": "https://inondations.public.lu/content/dam/inondations/ctie/datas/Esch-Sure.json",
+  "source_export": "https://inondations.public.lu/dam-assets/ctie/datas/Water-Levels-Localstation.csv",
+  "source_ts_path": "0/40/W_out_LAC/15m.Cmd.RelAbs.P",
+  "newest_observation": {
+    "graph_json": "2026-12-16T10:00:00+01:00",
+    "csv_export": "2026-12-24T12:30:00+01:00"
+  },
+  "source_errors": [],
+  "source_disagreements": 0,
+  "reservoir_id": "LUX_AGE_40",
+  "source_points": 1344,
+  "complete_days_in_source_window": 12,
+  "new_dates": [
+    "2026-12-23"
+  ],
+  "revised_dates": [],
+  "accumulated_rows": 160,
+  "coverage_start": "2026-07-14",
+  "coverage_end": "2026-12-23",
+  "latest_complete_day_lag": 1,
+  "max_lag_days": 3,
+  "counters": {
+    "source_points": 1344,
+    "excluded_incomplete_local_day": 4,
+    "accepted_complete_daily_mean": 12
+  },
+  "raw_files": [
+    "raw/daily/station_40_window_2026-12-24.json.gz",
+    "raw/daily/station_40_export_2026-12-24.csv.gz"
+  ],
+  "timeseries_file": "timeseries/daily/LUX_AGE_40.csv"
+}
