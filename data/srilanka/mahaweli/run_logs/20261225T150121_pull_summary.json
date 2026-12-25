@@ -1,0 +1,13 @@
+{
+  "command": "pull",
+  "status": "already_have_this_issue",
+  "bulletin_date": "2026-12-24",
+  "pdfs_parsed": 72,
+  "pdfs_failed": 0,
+  "station_days": 2998,
+  "reservoirs": 47,
+  "same_day_value_conflicts": 1,
+  "date_min": "2026-08-24",
+  "date_max": "2026-12-24",
+  "finished_at": "2026-12-25T15:01:21"
+}
