@@ -14471,3 +14471,447 @@ obs_date,dam,variable,value
 2026-12-18,ZIMUNYA,storage_mcm,0.553
 2026-12-18,ZIMUNYA,storage_pct,99.6
 2026-12-18,ZIMUNYA,storage_pct_change_week,0
+2026-12-23,AMAPONGOKWE,full_supply_capacity_mcm,37.587
+2026-12-23,AMAPONGOKWE,storage_mcm,30.995
+2026-12-23,AMAPONGOKWE,storage_pct,82.5
+2026-12-23,ANTELOPE,full_supply_capacity_mcm,12.525
+2026-12-23,ANTELOPE,storage_mcm,6.102
+2026-12-23,ANTELOPE,storage_pct,48.7
+2026-12-23,ARCADIA,full_supply_capacity_mcm,55.293
+2026-12-23,ARCADIA,storage_mcm,43.391
+2026-12-23,ARCADIA,storage_pct,78.5
+2026-12-23,BANGA,full_supply_capacity_mcm,0.902
+2026-12-23,BANGA,storage_mcm,0.484
+2026-12-23,BANGA,storage_pct,53.7
+2026-12-23,BANGALA,full_supply_capacity_mcm,126.588
+2026-12-23,BANGALA,storage_mcm,84.432
+2026-12-23,BANGALA,storage_pct,66.7
+2026-12-23,BANGAZAAN,full_supply_capacity_mcm,2.825
+2026-12-23,BANGAZAAN,storage_mcm,2.741
+2026-12-23,BANGAZAAN,storage_pct,97
+2026-12-23,BEIT BRIDGE 1,full_supply_capacity_mcm,1.368
+2026-12-23,BEIT BRIDGE 1,storage_mcm,1.088
+2026-12-23,BEIT BRIDGE 1,storage_pct,79.5
+2026-12-23,BEIT BRIDGE 2,full_supply_capacity_mcm,5.315
+2026-12-23,BEIT BRIDGE 2,storage_mcm,0.569
+2026-12-23,BEIT BRIDGE 2,storage_pct,10.7
+2026-12-23,BHIRI-MANYAME,full_supply_capacity_mcm,172.485
+2026-12-23,BHIRI-MANYAME,storage_mcm,133.233
+2026-12-23,BHIRI-MANYAME,storage_pct,77.2
+2026-12-23,BIRI,full_supply_capacity_mcm,2.286
+2026-12-23,BIRI,storage_mcm,1.559
+2026-12-23,BIRI,storage_pct,68.2
+2026-12-23,BLOCKLEY,full_supply_capacity_mcm,4.868
+2026-12-23,BLOCKLEY,storage_mcm,3.489
+2026-12-23,BLOCKLEY,storage_pct,71.7
+2026-12-23,BUBI LUPANE,full_supply_capacity_mcm,39.09
+2026-12-23,BUBI LUPANE,storage_mcm,28.189
+2026-12-23,BUBI LUPANE,storage_pct,72.1
+2026-12-23,BULLIMA,full_supply_capacity_mcm,1.333
+2026-12-23,BULLIMA,storage_mcm,1.333
+2026-12-23,BULLIMA,storage_pct,100
+2026-12-23,CACTUS POORT,full_supply_capacity_mcm,3.009
+2026-12-23,CACTUS POORT,storage_mcm,2.456
+2026-12-23,CACTUS POORT,storage_pct,81.6
+2026-12-23,CHAKO,full_supply_capacity_mcm,0.295
+2026-12-23,CHAKO,storage_mcm,0.295
+2026-12-23,CHAKO,storage_pct,100
+2026-12-23,CHEDOZVO,full_supply_capacity_mcm,2.865
+2026-12-23,CHEDOZVO,storage_mcm,2.865
+2026-12-23,CHEDOZVO,storage_pct,100
+2026-12-23,CHESA,full_supply_capacity_mcm,0.477
+2026-12-23,CHESA,storage_mcm,0.477
+2026-12-23,CHESA,storage_pct,100
+2026-12-23,CHIBERO,full_supply_capacity_mcm,3.12
+2026-12-23,CHIBERO,storage_mcm,1.137
+2026-12-23,CHIBERO,storage_pct,36.4
+2026-12-23,CHIKOMBA,full_supply_capacity_mcm,5.461
+2026-12-23,CHIKOMBA,storage_mcm,5.461
+2026-12-23,CHIKOMBA,storage_pct,100
+2026-12-23,CHIMHANDA,full_supply_capacity_mcm,3.469
+2026-12-23,CHIMHANDA,storage_mcm,1.501
+2026-12-23,CHIMHANDA,storage_pct,43.3
+2026-12-23,CHIMWE,full_supply_capacity_mcm,6.416
+2026-12-23,CHIMWE,storage_mcm,6.037
+2026-12-23,CHIMWE,storage_pct,94.1
+2026-12-23,CHINYAMATUMWA,full_supply_capacity_mcm,2.319
+2026-12-23,CHINYAMATUMWA,storage_mcm,2.088
+2026-12-23,CHINYAMATUMWA,storage_pct,90
+2026-12-23,CHITISA,full_supply_capacity_mcm,1.524
+2026-12-23,CHITISA,storage_mcm,1.151
+2026-12-23,CHITISA,storage_pct,75.5
+2026-12-23,CHIVAKE,full_supply_capacity_mcm,4.639
+2026-12-23,CHIVAKE,storage_mcm,4.639
+2026-12-23,CHIVAKE,storage_pct,100
+2026-12-23,CHIVERO,full_supply_capacity_mcm,247.181
+2026-12-23,CHIVERO,storage_mcm,169.09
+2026-12-23,CHIVERO,storage_pct,68.4
+2026-12-23,CHWAKE,full_supply_capacity_mcm,2.036
+2026-12-23,CHWAKE,storage_mcm,1.019
+2026-12-23,CHWAKE,storage_pct,50
+2026-12-23,CLAW STAGE II,full_supply_capacity_mcm,65.455
+2026-12-23,CLAW STAGE II,storage_mcm,20.121
+2026-12-23,CLAW STAGE II,storage_pct,30.7
+2026-12-23,CLIFTON,full_supply_capacity_mcm,10.807
+2026-12-23,CLIFTON,storage_mcm,0.76
+2026-12-23,CLIFTON,storage_pct,7
+2026-12-23,EASTWOLDS,full_supply_capacity_mcm,14.713
+2026-12-23,EASTWOLDS,storage_mcm,13.215
+2026-12-23,EASTWOLDS,storage_pct,89.8
+2026-12-23,EXCHANGE,full_supply_capacity_mcm,14.506
+2026-12-23,EXCHANGE,storage_mcm,9.149
+2026-12-23,EXCHANGE,storage_pct,63.1
+2026-12-23,GONYE,full_supply_capacity_mcm,2
+2026-12-23,GONYE,storage_mcm,2
+2026-12-23,GONYE,storage_pct,100
+2026-12-23,GOZHO,full_supply_capacity_mcm,1.325
+2026-12-23,GOZHO,storage_mcm,1.325
+2026-12-23,GOZHO,storage_pct,100
+2026-12-23,GWENORO,full_supply_capacity_mcm,29.554
+2026-12-23,GWENORO,storage_mcm,22.729
+2026-12-23,GWENORO,storage_pct,76.9
+2026-12-23,HAMA,full_supply_capacity_mcm,1.725
+2026-12-23,HAMA,storage_mcm,1.191
+2026-12-23,HAMA,storage_pct,69
+2026-12-23,HARAVA,full_supply_capacity_mcm,9.026
+2026-12-23,HARAVA,storage_mcm,0.532
+2026-12-23,HARAVA,storage_pct,5.9
+2026-12-23,INGWESI,full_supply_capacity_mcm,67.183
+2026-12-23,INGWESI,storage_mcm,56.218
+2026-12-23,INGWESI,storage_pct,83.7
+2026-12-23,INSIZA,full_supply_capacity_mcm,173.491
+2026-12-23,INSIZA,storage_mcm,130.546
+2026-12-23,INSIZA,storage_pct,75.2
+2026-12-23,INSUKAMINI,full_supply_capacity_mcm,7.792
+2026-12-23,INSUKAMINI,storage_mcm,5.853
+2026-12-23,INSUKAMINI,storage_pct,75.1
+2026-12-23,INYANKUNI,full_supply_capacity_mcm,74.52
+2026-12-23,INYANKUNI,storage_mcm,19.512
+2026-12-23,INYANKUNI,storage_pct,26.2
+2026-12-23,JIRI,full_supply_capacity_mcm,20
+2026-12-23,JIRI,storage_mcm,20
+2026-12-23,JIRI,storage_pct,100
+2026-12-23,KALOPE,full_supply_capacity_mcm,1.802
+2026-12-23,KALOPE,storage_mcm,0.32
+2026-12-23,KALOPE,storage_pct,17.8
+2026-12-23,KARIBA,full_supply_capacity_mcm,64800
+2026-12-23,KARIBA,storage_mcm,16427.5
+2026-12-23,KARIBA,storage_pct,25.4
+2026-12-23,KAROI,full_supply_capacity_mcm,1.352
+2026-12-23,KAROI,storage_mcm,0.767
+2026-12-23,KAROI,storage_pct,56.7
+2026-12-23,KHAMI,full_supply_capacity_mcm,3.256
+2026-12-23,KHAMI,storage_mcm,3.123
+2026-12-23,KHAMI,storage_pct,95.9
+2026-12-23,KOTWA,full_supply_capacity_mcm,0.733
+2026-12-23,KOTWA,storage_mcm,0.733
+2026-12-23,KOTWA,storage_pct,100
+2026-12-23,KUDZWE,full_supply_capacity_mcm,2.077
+2026-12-23,KUDZWE,storage_mcm,2.077
+2026-12-23,KUDZWE,storage_pct,100
+2026-12-23,KUSHINGA PHIKELELA,full_supply_capacity_mcm,7.721
+2026-12-23,KUSHINGA PHIKELELA,storage_mcm,4.384
+2026-12-23,KUSHINGA PHIKELELA,storage_pct,56.8
+2026-12-23,LOWER MGUSA,full_supply_capacity_mcm,1.517
+2026-12-23,LOWER MGUSA,storage_mcm,1.213
+2026-12-23,LOWER MGUSA,storage_pct,80
+2026-12-23,LOWER MUJENI,full_supply_capacity_mcm,10.126
+2026-12-23,LOWER MUJENI,storage_mcm,5.815
+2026-12-23,LOWER MUJENI,storage_pct,57.4
+2026-12-23,LOWER NCEMA,full_supply_capacity_mcm,14.876
+2026-12-23,LOWER NCEMA,storage_mcm,4.342
+2026-12-23,LOWER NCEMA,storage_pct,29.2
+2026-12-23,LOWER ZIVAGWE,full_supply_capacity_mcm,6.993
+2026-12-23,LOWER ZIVAGWE,storage_mcm,6.228
+2026-12-23,LOWER ZIVAGWE,storage_pct,89.1
+2026-12-23,LUNGWALA,full_supply_capacity_mcm,9.647
+2026-12-23,LUNGWALA,storage_mcm,6.04
+2026-12-23,LUNGWALA,storage_pct,62.6
+2026-12-23,MABVUTE,full_supply_capacity_mcm,3.219
+2026-12-23,MABVUTE,storage_mcm,2.682
+2026-12-23,MABVUTE,storage_pct,83.3
+2026-12-23,MABWEMATEMA,full_supply_capacity_mcm,2.798
+2026-12-23,MABWEMATEMA,storage_mcm,2.798
+2026-12-23,MABWEMATEMA,storage_pct,100
+2026-12-23,MAGUDU,full_supply_capacity_mcm,5.845
+2026-12-23,MAGUDU,storage_mcm,4.005
+2026-12-23,MAGUDU,storage_pct,68.5
+2026-12-23,MAHUSEKWA,full_supply_capacity_mcm,2.992
+2026-12-23,MAHUSEKWA,storage_mcm,1.505
+2026-12-23,MAHUSEKWA,storage_pct,50.3
+2026-12-23,MAKONESE,full_supply_capacity_mcm,2
+2026-12-23,MAKONESE,storage_mcm,2
+2026-12-23,MAKONESE,storage_pct,100
+2026-12-23,MAMINA,full_supply_capacity_mcm,11.361
+2026-12-23,MAMINA,storage_mcm,7.435
+2026-12-23,MAMINA,storage_pct,65.4
+2026-12-23,MANANDA,full_supply_capacity_mcm,11.736
+2026-12-23,MANANDA,storage_mcm,7.614
+2026-12-23,MANANDA,storage_pct,64.9
+2026-12-23,MANGWE,full_supply_capacity_mcm,8.713
+2026-12-23,MANGWE,storage_mcm,7.59
+2026-12-23,MANGWE,storage_pct,87.1
+2026-12-23,MANJIRENJI,full_supply_capacity_mcm,274.179
+2026-12-23,MANJIRENJI,storage_mcm,209.4
+2026-12-23,MANJIRENJI,storage_pct,76.4
+2026-12-23,MANYAME,full_supply_capacity_mcm,480.236
+2026-12-23,MANYAME,storage_mcm,297.986
+2026-12-23,MANYAME,storage_pct,62
+2026-12-23,MANYUCHI,full_supply_capacity_mcm,309.066
+2026-12-23,MANYUCHI,storage_mcm,263.241
+2026-12-23,MANYUCHI,storage_pct,85.2
+2026-12-23,MAROVANYATI,full_supply_capacity_mcm,47.439
+2026-12-23,MAROVANYATI,storage_mcm,37.576
+2026-12-23,MAROVANYATI,storage_pct,79.2
+2026-12-23,MASEMBURA,full_supply_capacity_mcm,25.775
+2026-12-23,MASEMBURA,storage_mcm,21.195
+2026-12-23,MASEMBURA,storage_pct,82.2
+2026-12-23,MASHOKO,full_supply_capacity_mcm,1.512
+2026-12-23,MASHOKO,storage_mcm,1.129
+2026-12-23,MASHOKO,storage_pct,74.7
+2026-12-23,MASHOLOMOSHE,full_supply_capacity_mcm,1.068
+2026-12-23,MASHOLOMOSHE,storage_mcm,1.068
+2026-12-23,MASHOLOMOSHE,storage_pct,100
+2026-12-23,MATEZVA,full_supply_capacity_mcm,12.057
+2026-12-23,MATEZVA,storage_mcm,12.057
+2026-12-23,MATEZVA,storage_pct,100
+2026-12-23,MAZOWE,full_supply_capacity_mcm,39.357
+2026-12-23,MAZOWE,storage_mcm,4.082
+2026-12-23,MAZOWE,storage_pct,10.4
+2026-12-23,MAZVIKADEI,full_supply_capacity_mcm,343.815
+2026-12-23,MAZVIKADEI,storage_mcm,189.434
+2026-12-23,MAZVIKADEI,storage_pct,55.1
+2026-12-23,MBEMBESWANE,full_supply_capacity_mcm,1.6
+2026-12-23,MBEMBESWANE,storage_mcm,1.495
+2026-12-23,MBEMBESWANE,storage_pct,93.4
+2026-12-23,MBINDANGOMBE,full_supply_capacity_mcm,22.583
+2026-12-23,MBINDANGOMBE,storage_mcm,22.489
+2026-12-23,MBINDANGOMBE,storage_pct,99.6
+2026-12-23,MGULULU,full_supply_capacity_mcm,1.966
+2026-12-23,MGULULU,storage_mcm,1.389
+2026-12-23,MGULULU,storage_pct,70.7
+2026-12-23,MHAKWE,full_supply_capacity_mcm,0.524
+2026-12-23,MHAKWE,storage_mcm,0.35
+2026-12-23,MHAKWE,storage_pct,66.8
+2026-12-23,MHENDE,full_supply_capacity_mcm,3.642
+2026-12-23,MHENDE,storage_mcm,3.642
+2026-12-23,MHENDE,storage_pct,100
+2026-12-23,MHLANGWA,full_supply_capacity_mcm,4.239
+2026-12-23,MHLANGWA,storage_mcm,2.349
+2026-12-23,MHLANGWA,storage_pct,55.4
+2026-12-23,MOZA,full_supply_capacity_mcm,3.213
+2026-12-23,MOZA,storage_mcm,1.352
+2026-12-23,MOZA,storage_pct,42.1
+2026-12-23,MPOPOMA,full_supply_capacity_mcm,2.159
+2026-12-23,MPOPOMA,storage_mcm,2.159
+2026-12-23,MPOPOMA,storage_pct,100
+2026-12-23,MTSHABEZI,full_supply_capacity_mcm,51.996
+2026-12-23,MTSHABEZI,storage_mcm,49.691
+2026-12-23,MTSHABEZI,storage_pct,95.6
+2026-12-23,MUCHEKERANWA,full_supply_capacity_mcm,66.08
+2026-12-23,MUCHEKERANWA,storage_mcm,49.454
+2026-12-23,MUCHEKERANWA,storage_pct,74.8
+2026-12-23,MUFURUDZI,full_supply_capacity_mcm,9.619
+2026-12-23,MUFURUDZI,storage_mcm,6.487
+2026-12-23,MUFURUDZI,storage_pct,67.4
+2026-12-23,MUNDI MATAGA,full_supply_capacity_mcm,38.827
+2026-12-23,MUNDI MATAGA,storage_mcm,37.302
+2026-12-23,MUNDI MATAGA,storage_pct,96.1
+2026-12-23,MUNJANGANJA,full_supply_capacity_mcm,1.969
+2026-12-23,MUNJANGANJA,storage_mcm,1.461
+2026-12-23,MUNJANGANJA,storage_pct,74.2
+2026-12-23,MUPFURE WEIRS,full_supply_capacity_mcm,3.835
+2026-12-23,MUPFURE WEIRS,storage_mcm,3.835
+2026-12-23,MUPFURE WEIRS,storage_pct,100
+2026-12-23,MUSAWEREMA,full_supply_capacity_mcm,7.316
+2026-12-23,MUSAWEREMA,storage_mcm,5.15
+2026-12-23,MUSAWEREMA,storage_pct,70.4
+2026-12-23,MUSHANDIKE,full_supply_capacity_mcm,37.252
+2026-12-23,MUSHANDIKE,storage_mcm,27.569
+2026-12-23,MUSHANDIKE,storage_pct,74
+2026-12-23,MUTERI,full_supply_capacity_mcm,74.214
+2026-12-23,MUTERI,storage_mcm,74.214
+2026-12-23,MUTERI,storage_pct,100
+2026-12-23,MUTIRIKWI,full_supply_capacity_mcm,1378.08
+2026-12-23,MUTIRIKWI,storage_mcm,1182.54
+2026-12-23,MUTIRIKWI,storage_pct,85.8
+2026-12-23,MUZHWI,full_supply_capacity_mcm,106.961
+2026-12-23,MUZHWI,storage_mcm,101.497
+2026-12-23,MUZHWI,storage_pct,94.9
+2026-12-23,MWARAZI,full_supply_capacity_mcm,5.893
+2026-12-23,MWARAZI,storage_mcm,5.893
+2026-12-23,MWARAZI,storage_pct,100
+2026-12-23,MWENJE NOAKES-STAGE II,full_supply_capacity_mcm,36.117
+2026-12-23,MWENJE NOAKES-STAGE II,storage_mcm,12.11
+2026-12-23,MWENJE NOAKES-STAGE II,storage_pct,33.5
+2026-12-23,MZINGWANE,full_supply_capacity_mcm,42.179
+2026-12-23,MZINGWANE,storage_mcm,10.077
+2026-12-23,MZINGWANE,storage_pct,23.9
+2026-12-23,NEGOMO,full_supply_capacity_mcm,4.968
+2026-12-23,NEGOMO,storage_mcm,4.952
+2026-12-23,NEGOMO,storage_pct,99.7
+2026-12-23,NERUTANGA,full_supply_capacity_mcm,1.775
+2026-12-23,NERUTANGA,storage_mcm,1.744
+2026-12-23,NERUTANGA,storage_pct,98.3
+2026-12-23,NGESI,full_supply_capacity_mcm,22.686
+2026-12-23,NGESI,storage_mcm,9.571
+2026-12-23,NGESI,storage_pct,42.2
+2026-12-23,NGEZI,full_supply_capacity_mcm,72.32
+2026-12-23,NGEZI,storage_mcm,66.175
+2026-12-23,NGEZI,storage_pct,91.5
+2026-12-23,NGONDOMA,full_supply_capacity_mcm,7.487
+2026-12-23,NGONDOMA,storage_mcm,3.724
+2026-12-23,NGONDOMA,storage_pct,49.7
+2026-12-23,NGWANE,full_supply_capacity_mcm,1.1
+2026-12-23,NGWANE,storage_mcm,0.789
+2026-12-23,NGWANE,storage_pct,71.7
+2026-12-23,NGWENYA,full_supply_capacity_mcm,2.541
+2026-12-23,NGWENYA,storage_mcm,1.488
+2026-12-23,NGWENYA,storage_pct,58.6
+2026-12-23,NYADIRE,full_supply_capacity_mcm,1.067
+2026-12-23,NYADIRE,storage_mcm,0.089
+2026-12-23,NYADIRE,storage_pct,8.3
+2026-12-23,NYAHANGARE,full_supply_capacity_mcm,0.275
+2026-12-23,NYAHANGARE,storage_mcm,0.275
+2026-12-23,NYAHANGARE,storage_pct,100
+2026-12-23,NYAJENA,full_supply_capacity_mcm,4.667
+2026-12-23,NYAJENA,storage_mcm,4.79
+2026-12-23,NYAJENA,storage_pct,102.6
+2026-12-23,NYAKAMBIRI,full_supply_capacity_mcm,0.664
+2026-12-23,NYAKAMBIRI,storage_mcm,0.664
+2026-12-23,NYAKAMBIRI,storage_pct,100
+2026-12-23,NYAMAFUFU,full_supply_capacity_mcm,9.113
+2026-12-23,NYAMAFUFU,storage_mcm,7.532
+2026-12-23,NYAMAFUFU,storage_pct,82.7
+2026-12-23,NYAMAPUNGA,full_supply_capacity_mcm,1
+2026-12-23,NYAMAPUNGA,storage_mcm,1
+2026-12-23,NYAMAPUNGA,storage_pct,100
+2026-12-23,NYAMAROPA,full_supply_capacity_mcm,1.622
+2026-12-23,NYAMAROPA,storage_mcm,1.622
+2026-12-23,NYAMAROPA,storage_pct,100
+2026-12-23,NYAMBUYA,full_supply_capacity_mcm,2.102
+2026-12-23,NYAMBUYA,storage_mcm,2.102
+2026-12-23,NYAMBUYA,storage_pct,100
+2026-12-23,NYANGOMBE,full_supply_capacity_mcm,1
+2026-12-23,NYANGOMBE,storage_mcm,1
+2026-12-23,NYANGOMBE,storage_pct,100
+2026-12-23,NYATARE,full_supply_capacity_mcm,2.597
+2026-12-23,NYATARE,storage_mcm,2.597
+2026-12-23,NYATARE,storage_pct,100
+2026-12-23,NYAWA,full_supply_capacity_mcm,2.734
+2026-12-23,NYAWA,storage_mcm,2.639
+2026-12-23,NYAWA,storage_pct,96.5
+2026-12-23,ODZANI,full_supply_capacity_mcm,6.422
+2026-12-23,ODZANI,storage_mcm,2.392
+2026-12-23,ODZANI,storage_pct,37.2
+2026-12-23,OSBORNE,full_supply_capacity_mcm,401.646
+2026-12-23,OSBORNE,storage_mcm,284.856
+2026-12-23,OSBORNE,storage_pct,70.9
+2026-12-23,PADRE'S POOL,full_supply_capacity_mcm,2.987
+2026-12-23,PADRE'S POOL,storage_mcm,2.918
+2026-12-23,PADRE'S POOL,storage_pct,97.7
+2026-12-23,PEMBI,full_supply_capacity_mcm,2.029
+2026-12-23,PEMBI,storage_mcm,1.645
+2026-12-23,PEMBI,storage_pct,81.1
+2026-12-23,POLLARDS,full_supply_capacity_mcm,3.22
+2026-12-23,POLLARDS,storage_mcm,2.133
+2026-12-23,POLLARDS,storage_pct,66.2
+2026-12-23,ROSWA,full_supply_capacity_mcm,2.819
+2026-12-23,ROSWA,storage_mcm,2.819
+2026-12-23,ROSWA,storage_pct,100
+2026-12-23,RUFARO,full_supply_capacity_mcm,4.84
+2026-12-23,RUFARO,storage_mcm,3.871
+2026-12-23,RUFARO,storage_pct,80
+2026-12-23,RUSAPE,full_supply_capacity_mcm,66.964
+2026-12-23,RUSAPE,storage_mcm,48.92
+2026-12-23,RUSAPE,storage_pct,73.1
+2026-12-23,RUTI,full_supply_capacity_mcm,152.308
+2026-12-23,RUTI,storage_mcm,80.015
+2026-12-23,RUTI,storage_pct,52.5
+2026-12-23,SADZA,full_supply_capacity_mcm,1.315
+2026-12-23,SADZA,storage_mcm,1.259
+2026-12-23,SADZA,storage_pct,95.7
+2026-12-23,SEBAKWE STAGE II,full_supply_capacity_mcm,265.733
+2026-12-23,SEBAKWE STAGE II,storage_mcm,199.371
+2026-12-23,SEBAKWE STAGE II,storage_pct,75
+2026-12-23,SEKE,full_supply_capacity_mcm,3.38
+2026-12-23,SEKE,storage_mcm,0.443
+2026-12-23,SEKE,storage_pct,13.1
+2026-12-23,SHANGANI,full_supply_capacity_mcm,13.388
+2026-12-23,SHANGANI,storage_mcm,8.185
+2026-12-23,SHANGANI,storage_pct,61.1
+2026-12-23,SHASHANI,full_supply_capacity_mcm,27.338
+2026-12-23,SHASHANI,storage_mcm,24.645
+2026-12-23,SHASHANI,storage_pct,90.1
+2026-12-23,SHURUGWI,full_supply_capacity_mcm,2.116
+2026-12-23,SHURUGWI,storage_mcm,1.501
+2026-12-23,SHURUGWI,storage_pct,70.9
+2026-12-23,SILALABUHWA,full_supply_capacity_mcm,23.22
+2026-12-23,SILALABUHWA,storage_mcm,16.118
+2026-12-23,SILALABUHWA,storage_pct,69.4
+2026-12-23,SIWAZE,full_supply_capacity_mcm,2.325
+2026-12-23,SIWAZE,storage_mcm,1.694
+2026-12-23,SIWAZE,storage_pct,72.9
+2026-12-23,SIYA,full_supply_capacity_mcm,105.455
+2026-12-23,SIYA,storage_mcm,105.455
+2026-12-23,SIYA,storage_pct,100
+2026-12-23,SMALL BRIDGE,full_supply_capacity_mcm,14.785
+2026-12-23,SMALL BRIDGE,storage_mcm,14.785
+2026-12-23,SMALL BRIDGE,storage_pct,100
+2026-12-23,SOMALALA,full_supply_capacity_mcm,1.7
+2026-12-23,SOMALALA,storage_mcm,1.7
+2026-12-23,SOMALALA,storage_pct,100
+2026-12-23,SUKWE,full_supply_capacity_mcm,1.7
+2026-12-23,SUKWE,storage_mcm,1.7
+2026-12-23,SUKWE,storage_pct,100
+2026-12-23,SURI SURI,full_supply_capacity_mcm,9.971
+2026-12-23,SURI SURI,storage_mcm,3.102
+2026-12-23,SURI SURI,storage_pct,31.1
+2026-12-23,TOKWANE,full_supply_capacity_mcm,14.454
+2026-12-23,TOKWANE,storage_mcm,3.004
+2026-12-23,TOKWANE,storage_pct,20.8
+2026-12-23,TSHANGWA,full_supply_capacity_mcm,2.52
+2026-12-23,TSHANGWA,storage_mcm,2.326
+2026-12-23,TSHANGWA,storage_pct,92.3
+2026-12-23,TUGWANE,full_supply_capacity_mcm,3.055
+2026-12-23,TUGWANE,storage_mcm,2.056
+2026-12-23,TUGWANE,storage_pct,67.3
+2026-12-23,TUGWI MUKOSI,full_supply_capacity_mcm,1802.6
+2026-12-23,TUGWI MUKOSI,storage_mcm,1779.75
+2026-12-23,TUGWI MUKOSI,storage_pct,98.7
+2026-12-23,TULI MAKWE,full_supply_capacity_mcm,6.122
+2026-12-23,TULI MAKWE,storage_mcm,5.097
+2026-12-23,TULI MAKWE,storage_pct,83.3
+2026-12-23,TURRAMURA,full_supply_capacity_mcm,0.324
+2026-12-23,TURRAMURA,storage_mcm,0.156
+2026-12-23,TURRAMURA,storage_pct,48.1
+2026-12-23,UPPER INSIZA,full_supply_capacity_mcm,7.818
+2026-12-23,UPPER INSIZA,storage_mcm,3.3
+2026-12-23,UPPER INSIZA,storage_pct,42.2
+2026-12-23,UPPER MGUSA,full_supply_capacity_mcm,3.134
+2026-12-23,UPPER MGUSA,storage_mcm,2.049
+2026-12-23,UPPER MGUSA,storage_pct,65.4
+2026-12-23,UPPER NCEMA,full_supply_capacity_mcm,43.574
+2026-12-23,UPPER NCEMA,storage_mcm,16.936
+2026-12-23,UPPER NCEMA,storage_pct,38.9
+2026-12-23,VALLEY,full_supply_capacity_mcm,5.427
+2026-12-23,VALLEY,storage_mcm,3.634
+2026-12-23,VALLEY,storage_pct,67
+2026-12-23,WENIMBI,full_supply_capacity_mcm,21.932
+2026-12-23,WENIMBI,storage_mcm,6.043
+2026-12-23,WENIMBI,storage_pct,27.6
+2026-12-23,WHITEWATERS,full_supply_capacity_mcm,4.895
+2026-12-23,WHITEWATERS,storage_mcm,4.372
+2026-12-23,WHITEWATERS,storage_pct,89.3
+2026-12-23,WILLIAM LAURIE,full_supply_capacity_mcm,16.874
+2026-12-23,WILLIAM LAURIE,storage_mcm,2.77
+2026-12-23,WILLIAM LAURIE,storage_pct,16.4
+2026-12-23,WOODLANDS,full_supply_capacity_mcm,2.454
+2026-12-23,WOODLANDS,storage_mcm,1.157
+2026-12-23,WOODLANDS,storage_pct,47.1
+2026-12-23,ZHOVHE,full_supply_capacity_mcm,130.46
+2026-12-23,ZHOVHE,storage_mcm,98.922
+2026-12-23,ZHOVHE,storage_pct,75.8
+2026-12-23,ZIMUNYA,full_supply_capacity_mcm,0.555
+2026-12-23,ZIMUNYA,storage_mcm,0.553
+2026-12-23,ZIMUNYA,storage_pct,99.6
