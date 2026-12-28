@@ -1,0 +1,37 @@
+{
+  "source": "zambia/zra_kariba",
+  "started_at": "2026-12-28T171411Z",
+  "daily_rows_seen": 14,
+  "monthly_rows_seen": 28,
+  "status": "ok",
+  "daily_added": 7,
+  "monthly_added": 7,
+  "daily_filled": 0,
+  "monthly_filled": 3,
+  "filled": [
+    {
+      "table": "monthly",
+      "measurement_date": "2026-12-21",
+      "column": "turbine_discharge_m3s",
+      "value": "1404",
+      "capture": "2026-12-28T171411Z"
+    },
+    {
+      "table": "monthly",
+      "measurement_date": "2026-12-21",
+      "column": "spillage_m3s",
+      "value": "0",
+      "capture": "2026-12-28T171411Z"
+    },
+    {
+      "table": "monthly",
+      "measurement_date": "2026-12-21",
+      "column": "total_outflow_m3s",
+      "value": "1404",
+      "capture": "2026-12-28T171411Z"
+    }
+  ],
+  "revisions_listed": 0,
+  "captures_replayed": 80,
+  "finished_at": "2026-12-28T171502Z"
+}
