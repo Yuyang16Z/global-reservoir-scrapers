@@ -1,0 +1,50 @@
+{
+ "source": "turkey/koski",
+ "agency": "KOSKİ (Konya Su ve Kanalizasyon İdaresi Genel Müdürlüğü), Konya, Turkey",
+ "started_utc": "2026-12-28T21:41:37+00:00",
+ "mode": "fetch",
+ "http_status": {
+  "altinapa": 200,
+  "bagbasi": 200,
+  "bozkir": 200,
+  "afsar": 200
+ },
+ "pages_ok": 4,
+ "unchanged": 0,
+ "new_raw_pages": [
+  "2026/altinapa_20261228T214142Z__84c01ebddcba.html.gz",
+  "2026/bagbasi_20261228T214152Z__3e5b62df0b4a.html.gz",
+  "2026/bozkir_20261228T214158Z__b90f7955ecd3.html.gz",
+  "2026/afsar_20261228T214204Z__1991aa4a6251.html.gz"
+ ],
+ "errors": [],
+ "blocked": false,
+ "stored_pages": 94,
+ "reading_rows": 4931,
+ "revisions": 3,
+ "dams": {
+  "afsar": {
+   "readings": 254,
+   "first": "2022-01-01",
+   "last": "2026-12-28"
+  },
+  "altinapa": {
+   "readings": 1898,
+   "first": "2017-04-24",
+   "last": "2026-12-28"
+  },
+  "bagbasi": {
+   "readings": 2526,
+   "first": "2019-12-01",
+   "last": "2026-12-28"
+  },
+  "bozkir": {
+   "readings": 253,
+   "first": "2022-01-01",
+   "last": "2026-12-28"
+  }
+ },
+ "latest_observation_date": "2026-12-28",
+ "finished_utc": "2026-12-28T21:42:06+00:00",
+ "status": "ok"
+}
