@@ -250,6 +250,7 @@ Arenal,2026-12-27T11:00,,541.01,2026-12-27T18:31:04+00:00,hourly_readings.jsonl
 Arenal,2026-12-27T18:00,,540.99,2026-12-28T01:22:52+00:00,hourly_readings.jsonl
 Arenal,2026-12-28T07:00,,540.98,2026-12-28T14:20:59+00:00,hourly_readings.jsonl
 Arenal,2026-12-28T16:00,540.94,540.95,2026-12-28T23:26:34+00:00,hourly_readings.jsonl
+Arenal,2026-12-28T20:00,540.92,540.94,2026-12-29T03:47:33+00:00,hourly_readings.jsonl
 Cachí,2026-09-30T20:00,989.81,989.86,2026-10-01T02:00:00+00:00,hourly_readings.jsonl
 Cachí,2026-10-01T01:00,,989.91,2026-10-01T08:50:42+00:00,hourly_readings.jsonl
 Cachí,2026-10-01T11:00,990.0,989.89,2026-10-01T18:57:01+00:00,hourly_readings.jsonl
@@ -509,6 +510,7 @@ Cachí,2026-12-27T11:00,,989.21,2026-12-27T18:31:04+00:00,hourly_readings.jsonl
 Cachí,2026-12-27T18:00,,989.31,2026-12-28T01:22:52+00:00,hourly_readings.jsonl
 Cachí,2026-12-28T07:00,,989.45,2026-12-28T14:20:59+00:00,hourly_readings.jsonl
 Cachí,2026-12-28T16:00,989.68,989.6,2026-12-28T23:26:34+00:00,hourly_readings.jsonl
+Cachí,2026-12-28T20:00,989.61,989.6,2026-12-29T03:47:33+00:00,hourly_readings.jsonl
 Pirrís,2026-09-30T20:00,1203.88,1204.27,2026-10-01T02:00:00+00:00,hourly_readings.jsonl
 Pirrís,2026-10-01T01:00,,1204.31,2026-10-01T08:50:42+00:00,hourly_readings.jsonl
 Pirrís,2026-10-01T11:00,1203.94,1204.18,2026-10-01T18:57:01+00:00,hourly_readings.jsonl
@@ -770,6 +772,7 @@ Pirrís,2026-12-27T11:00,,1204.82,2026-12-27T18:31:04+00:00,hourly_readings.json
 Pirrís,2026-12-27T18:00,,1204.84,2026-12-28T01:22:52+00:00,hourly_readings.jsonl
 Pirrís,2026-12-28T07:00,,1204.92,2026-12-28T14:20:59+00:00,hourly_readings.jsonl
 Pirrís,2026-12-28T16:00,1204.88,1204.92,2026-12-28T23:26:34+00:00,hourly_readings.jsonl
+Pirrís,2026-12-28T20:00,1204.82,1204.85,2026-12-29T03:47:33+00:00,hourly_readings.jsonl
 Reventazón,2026-09-30T20:00,254.37,255.06,2026-10-01T02:00:00+00:00,hourly_readings.jsonl
 Reventazón,2026-10-01T01:00,,255.08,2026-10-01T08:50:42+00:00,hourly_readings.jsonl
 Reventazón,2026-10-01T11:00,254.83,254.59,2026-10-01T18:57:01+00:00,hourly_readings.jsonl
@@ -1031,3 +1034,4 @@ Reventazón,2026-12-27T11:00,,253.38,2026-12-27T18:31:04+00:00,hourly_readings.j
 Reventazón,2026-12-27T18:00,,253.24,2026-12-28T01:22:52+00:00,hourly_readings.jsonl
 Reventazón,2026-12-28T07:00,,253.2,2026-12-28T14:20:59+00:00,hourly_readings.jsonl
 Reventazón,2026-12-28T16:00,253.01,253.13,2026-12-28T23:26:34+00:00,hourly_readings.jsonl
+Reventazón,2026-12-28T20:00,253.13,253.26,2026-12-29T03:47:33+00:00,hourly_readings.jsonl
