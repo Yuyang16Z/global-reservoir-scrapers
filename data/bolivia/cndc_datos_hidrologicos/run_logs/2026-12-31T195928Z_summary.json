@@ -1,0 +1,304 @@
+{
+ "source": "bolivia/cndc_datos_hidrologicos",
+ "agency": "CNDC (Comite Nacional de Despacho de Carga), Bolivia",
+ "started_utc": "2026-12-31T19:59:28+00:00",
+ "endpoint": "https://www.cndc.bo/wp-json/cndc/v1/datos-hidrologicos",
+ "http_200": 30,
+ "new_raw_files": [
+  "20270101__196c6aafcb4c.json",
+  "20270102__f57c0040ec77.json",
+  "20270103__5ca156e56004.json"
+ ],
+ "sin_datos": [],
+ "date_mismatches": [],
+ "errors": [],
+ "blocked": false,
+ "available_dates": [
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03"
+ ],
+ "fetch_log": [
+  {
+   "requested_date": "2026-12-05",
+   "http_status": 200,
+   "bytes": 4198,
+   "data_sha256": "67bb47e7d01e",
+   "fetched_at_utc": "2026-12-31T19:59:30+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-06",
+   "http_status": 200,
+   "bytes": 4129,
+   "data_sha256": "12b76c7f001c",
+   "fetched_at_utc": "2026-12-31T19:59:33+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-07",
+   "http_status": 200,
+   "bytes": 4126,
+   "data_sha256": "1192dba5ef23",
+   "fetched_at_utc": "2026-12-31T19:59:36+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-08",
+   "http_status": 200,
+   "bytes": 4125,
+   "data_sha256": "8281b37278f4",
+   "fetched_at_utc": "2026-12-31T19:59:39+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-09",
+   "http_status": 200,
+   "bytes": 4166,
+   "data_sha256": "466305aea2a5",
+   "fetched_at_utc": "2026-12-31T19:59:42+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-10",
+   "http_status": 200,
+   "bytes": 4123,
+   "data_sha256": "447973fafc6f",
+   "fetched_at_utc": "2026-12-31T19:59:45+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-11",
+   "http_status": 200,
+   "bytes": 4196,
+   "data_sha256": "99480b1d59c1",
+   "fetched_at_utc": "2026-12-31T19:59:48+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-12",
+   "http_status": 200,
+   "bytes": 4150,
+   "data_sha256": "d104aa93e2b5",
+   "fetched_at_utc": "2026-12-31T19:59:51+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-13",
+   "http_status": 200,
+   "bytes": 4121,
+   "data_sha256": "e3e92c46c4f1",
+   "fetched_at_utc": "2026-12-31T19:59:54+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-14",
+   "http_status": 200,
+   "bytes": 4121,
+   "data_sha256": "c298eff90351",
+   "fetched_at_utc": "2026-12-31T19:59:57+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-15",
+   "http_status": 200,
+   "bytes": 4148,
+   "data_sha256": "cec5d4cf2735",
+   "fetched_at_utc": "2026-12-31T20:00:00+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-16",
+   "http_status": 200,
+   "bytes": 4170,
+   "data_sha256": "cd7d71c030be",
+   "fetched_at_utc": "2026-12-31T20:00:02+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-17",
+   "http_status": 200,
+   "bytes": 4196,
+   "data_sha256": "1d00199cf6f6",
+   "fetched_at_utc": "2026-12-31T20:00:05+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-18",
+   "http_status": 200,
+   "bytes": 4165,
+   "data_sha256": "d7d0221883ad",
+   "fetched_at_utc": "2026-12-31T20:00:08+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-19",
+   "http_status": 200,
+   "bytes": 4184,
+   "data_sha256": "996b561276e8",
+   "fetched_at_utc": "2026-12-31T20:00:11+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-20",
+   "http_status": 200,
+   "bytes": 4128,
+   "data_sha256": "717f562e1038",
+   "fetched_at_utc": "2026-12-31T20:00:14+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-21",
+   "http_status": 200,
+   "bytes": 4126,
+   "data_sha256": "98197307ee87",
+   "fetched_at_utc": "2026-12-31T20:00:17+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-22",
+   "http_status": 200,
+   "bytes": 4205,
+   "data_sha256": "034c3d6ca4b0",
+   "fetched_at_utc": "2026-12-31T20:00:20+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-23",
+   "http_status": 200,
+   "bytes": 4202,
+   "data_sha256": "75dc4063dfcc",
+   "fetched_at_utc": "2026-12-31T20:00:23+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-24",
+   "http_status": 200,
+   "bytes": 4184,
+   "data_sha256": "f2c25a134993",
+   "fetched_at_utc": "2026-12-31T20:00:25+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-25",
+   "http_status": 200,
+   "bytes": 4192,
+   "data_sha256": "c1d2f6d047a3",
+   "fetched_at_utc": "2026-12-31T20:00:28+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-26",
+   "http_status": 200,
+   "bytes": 4190,
+   "data_sha256": "d5fb39f98103",
+   "fetched_at_utc": "2026-12-31T20:00:31+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-27",
+   "http_status": 200,
+   "bytes": 4191,
+   "data_sha256": "d55bda98e6ed",
+   "fetched_at_utc": "2026-12-31T20:00:34+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-28",
+   "http_status": 200,
+   "bytes": 4189,
+   "data_sha256": "a3f86de37ef8",
+   "fetched_at_utc": "2026-12-31T20:00:36+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-29",
+   "http_status": 200,
+   "bytes": 4213,
+   "data_sha256": "a37f9836d332",
+   "fetched_at_utc": "2026-12-31T20:00:39+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-30",
+   "http_status": 200,
+   "bytes": 4189,
+   "data_sha256": "59fcd9e9050d",
+   "fetched_at_utc": "2026-12-31T20:00:42+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2026-12-31",
+   "http_status": 200,
+   "bytes": 4204,
+   "data_sha256": "1edbe4e3bef0",
+   "fetched_at_utc": "2026-12-31T20:00:44+00:00",
+   "stored_as": "unchanged"
+  },
+  {
+   "requested_date": "2027-01-01",
+   "http_status": 200,
+   "bytes": 4204,
+   "data_sha256": "196c6aafcb4c",
+   "fetched_at_utc": "2026-12-31T20:00:47+00:00",
+   "stored_as": "20270101__196c6aafcb4c.json"
+  },
+  {
+   "requested_date": "2027-01-02",
+   "http_status": 200,
+   "bytes": 4212,
+   "data_sha256": "f57c0040ec77",
+   "fetched_at_utc": "2026-12-31T20:00:50+00:00",
+   "stored_as": "20270102__f57c0040ec77.json"
+  },
+  {
+   "requested_date": "2027-01-03",
+   "http_status": 200,
+   "bytes": 4212,
+   "data_sha256": "5ca156e56004",
+   "fetched_at_utc": "2026-12-31T20:00:52+00:00",
+   "stored_as": "20270103__5ca156e56004.json"
+  }
+ ],
+ "raw_files": 114,
+ "record_dates": 111,
+ "earliest_record_date": "2026-09-15",
+ "latest_record_date": "2027-01-03",
+ "rows": 3219,
+ "reservoirs": 29,
+ "dates_with_revisions": [
+  "20261103",
+  "20261117",
+  "20261130"
+ ],
+ "stored_date_mismatches": [],
+ "finished_utc": "2026-12-31T20:00:53+00:00",
+ "status": "ok"
+}
