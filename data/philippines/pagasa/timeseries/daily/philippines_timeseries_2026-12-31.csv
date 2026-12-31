@@ -1,0 +1,10 @@
+﻿reservoir_id,reservoir_name,date,observation_time,"Reservoir Water Level (RWL, m)","Water Level Deviation (24hr, m)","Normal High Water Level (NHWL, m)",Deviation from NHWL (m),Rule Curve Elevation (m),Deviation from Rule Curve (m),Gate Opening (gates),Gate Opening (meters),Inflow (cms),Outflow (cms)
+PH_PAGASA_ambuklao,Ambuklao Dam,2026-12-31,08:00 AM,748.80,0.00,752.00,-3.20,752.00,-3.20,,,,
+PH_PAGASA_angat,Angat Dam,2026-12-31,08:00 AM,214.13,-0.07,212.00,2.13,207.30,6.83,,,,
+PH_PAGASA_binga,Binga Dam,2026-12-31,08:00 AM,570.01,-0.09,575.00,-4.99,574.00,-3.99,,,,
+PH_PAGASA_caliraya,Caliraya Dam,2026-12-31,08:00 AM,286.15,-0.06,0.00,0.00,0.00,0.00,,,,
+PH_PAGASA_ipo,Ipo Dam,2026-12-31,08:00 AM,100.83,-0.01,101.10,-0.27,0.00,0.00,,,,
+PH_PAGASA_la_mesa,La Mesa Dam,2026-12-31,08:00 AM,79.78,0.00,80.15,-0.37,0.00,0.00,,,,
+PH_PAGASA_magat,Magat Dam,2026-12-31,08:00 AM,181.87,-0.25,193.00,-11.13,192.98,-11.11,,,,
+PH_PAGASA_pantabangan,Pantabangan Dam,2026-12-31,08:00 AM,208.52,-0.16,221.00,-12.48,217.61,-9.09,,,,
+PH_PAGASA_san_roque,San Roque Dam,2026-12-31,08:00 AM,269.16,-0.29,280.00,-10.84,274.58,-5.42,,,,
