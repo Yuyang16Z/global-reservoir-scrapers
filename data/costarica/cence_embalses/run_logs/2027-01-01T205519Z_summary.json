@@ -1,0 +1,41 @@
+{
+ "source": "costarica/cence_embalses",
+ "agency": "ICE - Centro Nacional de Control de Energia (CENCE), DOCSE",
+ "url": "https://apps.grupoice.com/CenceWeb/CenceBoletinIntraDiario.jsf?init=true",
+ "started_utc": "2027-01-01T20:55:19+00:00",
+ "http_status": 200,
+ "unchanged": 1,
+ "new_raw_pages": [],
+ "errors": [],
+ "new_hourly_readings": 1,
+ "stored_pages": 156,
+ "daily_rows": 1464,
+ "planned_rows": 1464,
+ "real_level_rows": 1464,
+ "revisions": 64,
+ "reservoirs": {
+  "Arenal": {
+   "days": 366,
+   "first": "2026-01-01",
+   "last": "2027-01-01"
+  },
+  "Cachí": {
+   "days": 366,
+   "first": "2026-01-01",
+   "last": "2027-01-01"
+  },
+  "Pirrís": {
+   "days": 366,
+   "first": "2026-01-01",
+   "last": "2027-01-01"
+  },
+  "Reventazón": {
+   "days": 366,
+   "first": "2026-01-01",
+   "last": "2027-01-01"
+  }
+ },
+ "latest_observation_date": "2027-01-01",
+ "finished_utc": "2027-01-01T20:55:36+00:00",
+ "status": "ok"
+}
